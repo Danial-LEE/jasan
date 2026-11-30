@@ -13,7 +13,7 @@ const CONFIG = window.JASAN_CONFIG || {};
 const ROLES = SET.ROLES, RK = ROLES.map(r => r.k), RM = Object.fromEntries(ROLES.map(r => [r.k, r]));
 const ACCTS = SET.ACCOUNTS, TAXADV = ["ISA", "연금저축", "IRP", "DC/DB"];
 const DEF = SET.PRESETS[SET.DEFAULT_PRESET] ? SET.DEFAULT_PRESET : Object.keys(SET.PRESETS)[0];
-const APP_VERSION = "v20"; // 화면 위에 표시되는 앱 버전. 업데이트가 반영됐는지 확인용
+const APP_VERSION = "v21"; // 화면 위에 표시되는 앱 버전. 업데이트가 반영됐는지 확인용
 const LS = "jasan-v1", FILE = "자산관리_데이터.json";
 const DRIVE = "https://www.googleapis.com/drive/v3", UPLOAD = "https://www.googleapis.com/upload/drive/v3", SHEETS = "https://sheets.googleapis.com/v4/spreadsheets";
 const REFRESH_MIN = Math.max(3, +SET.PRICE_REFRESH_MINUTES || 10);
@@ -97,7 +97,11 @@ function norm(s){
   s.holdings = (Array.isArray(s.holdings) ? s.holdings : []).map(h => ({ id: h.id || uid(), inst: String(h.inst || ""), acct: ACCTS.includes(h.acct) ? h.acct : "기타", name: String(h.name || ""), role: RK.includes(h.role) ? h.role : RK[0], cost: +h.cost || 0, value: +h.value || 0,
     code: normCode(h.code), qty: +h.qty || 0, price: +h.price || 0, cur: String(h.cur || ""), perr: !!h.perr, fxerr: !!h.fxerr, autoName: !!h.autoName })).map(h => /^CASH:/.test(h.code) ? Object.assign(h, { price: 1, cur: h.code.slice(5), perr: false }) : h);
   s.divs = (Array.isArray(s.divs) ? s.divs : []).filter(d => d && d.d && +d.amt).map(d => ({ id: d.id || uid(), d: String(d.d), hid: String(d.hid || ""), name: String(d.name || ""), inst: String(d.inst || ""), acct: String(d.acct || ""), amt: +d.amt, cur: d.cur === "USD" ? "USD" : "KRW", amtCur: +d.amtCur || +d.amt, fx: +d.fx || 1, how: d.how === "wd" ? "wd" : "dep", cashId: String(d.cashId || "") }));
-  s.mom = s.mom && typeof s.mom === "object" && s.mom.d ? s.mom : null; s.tx = (Array.isArray(s.tx) ? s.tx : []).filter(t => t && t.t && t.key); s.off = Array.isArray(s.off) ? s.off.map(String) : []; s.fx = s.fx && typeof s.fx === "object" ? s.fx : {}; s.fxManual = s.fxManual && typeof s.fxManual === "object" ? s.fxManual : {}; s.priceSheet = String(s.priceSheet || ""); s.pricedAt = +s.pricedAt || 0;
+  s.mom = s.mom && typeof s.mom === "object" && s.mom.d ? s.mom : null;
+  { const okM = a => (Array.isArray(a) ? a : []).filter(x => x && /^\d{4}-\d{2}$/.test(x.m) && isFinite(+x.v)).map(x => ({ m: x.m, v: +x.v, ...(x.y != null && x.y !== "" && isFinite(+x.y) ? { y: +x.y } : {}) }));
+    s.macro = s.macro && typeof s.macro === "object" ? { cli: okM(s.macro.cli), exp: okM(s.macro.exp) } : { // 처음 한 번: 발표 자료로 확인한 값만 넣어 둠
+      cli: [{ m: "2025-10", v: 102.5 }],
+      exp: [{ m: "2025-11", v: 27.1, y: 13.3 }, { m: "2026-06", v: 45.3 }, { m: "2026-08", v: 44.7 }, { m: "2026-09", v: 56.3 }] }; } s.tx = (Array.isArray(s.tx) ? s.tx : []).filter(t => t && t.t && t.key); s.off = Array.isArray(s.off) ? s.off.map(String) : []; s.fx = s.fx && typeof s.fx === "object" ? s.fx : {}; s.fxManual = s.fxManual && typeof s.fxManual === "object" ? s.fxManual : {}; s.priceSheet = String(s.priceSheet || ""); s.pricedAt = +s.pricedAt || 0;
   s.snaps = (Array.isArray(s.snaps) ? s.snaps : []).filter(x => x && x.d).map(x => { const o = { d: String(x.d), c: +x.c || 0, v: +x.v || 0 }; if (x.r && typeof x.r === "object") o.r = x.r; if (x.a && typeof x.a === "object") o.a = x.a; if (x.pp) o.pp = 1; return o; });
   s.savedAt = +s.savedAt || 0; return s;
 }
@@ -972,12 +976,60 @@ function renderSignals(){ if (!$("recWrap")) return; segSet("momSet", momSet);
     const tr = Math.abs(row.trade) >= 1e4 ? `<span class="tp ${row.trade > 0 ? "buy" : "sell"}" style="min-width:0">${row.trade > 0 ? "매수" : "매도"} ${short(Math.abs(row.trade))}</span>` : '<span class="tp" style="min-width:0">조정 없음</span>';
     return `<div class="sgrp${open ? " open" : ""}" data-r="${r.k}"><button class="sgh" aria-expanded="${open}"><span class="tw">${open ? "▾" : "▸"}</span><i style="background:${r.c}"></i><b>${esc(r.n)}</b><span class="sgm">현재 ${(row.w * 100).toFixed(1)}% · 목표 ${(row.t * 100).toFixed(1)}%</span>${tr}<span class="sgb2">${best ? `모멘텀 1위 <b>${esc(best.it[1])}</b> ${qchip(best.m)}` : `<span class="dim">${bs.reduce((a, b) => a + b.items.length, 0)}개 후보</span>`}</span></button>
       <div class="sgbody"${open ? "" : " hidden"}><table class="rt"><thead><tr><th>순위</th><th>종목</th><th>사는 곳</th><th class="n">3개월</th><th class="n">12개월</th><th>모멘텀</th><th>보유</th></tr></thead><tbody>${body}${oBody}</tbody></table></div></div>`; }).join("");
+  renderMacro();
   const n = $("recWrap").querySelectorAll(".sgrp").length, no = $("recWrap").querySelectorAll(".sgrp.open").length; $("sigFold").textContent = no ? "모두 접기" : "모두 펼치기"; $("sigFold").hidden = !n; }
+/* ---------- 경기 보조지표: 선행지수 순환변동치 · 일평균 수출액 ---------- */
+const MACRO = { cli: { n: "선행지수 순환변동치", u: "p", src: "https://kosis.kr/visual/economyBoard/economyDash.do", srcN: "KOSIS 경제상황판", when: "매달 말 「산업활동동향」(국가데이터처)" },
+  exp: { n: "일평균 수출액", u: "억 달러", src: "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c", srcN: "산업통상부 수출입동향", when: "매달 1일 「수출입동향」, 10·20일 관세청 잠정치" } };
+const mSorted = k => (S.macro && S.macro[k] ? S.macro[k] : []).slice().sort((a, b) => a.m.localeCompare(b.m));
+const mPrev = (m, n) => { const [y, mo] = m.split("-").map(Number), d = new Date(y, mo - 1 - n, 1); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0"); };
+function cliState(L){ if (!L.length) return null; const z = L[L.length - 1], p = L.find(x => x.m === mPrev(z.m, 1)), d = p ? z.v - p.v : null;
+  let run = 0; for (let i = L.length - 1; i > 0; i--) { const a = L[i], b = L[i - 1]; if (b.m !== mPrev(a.m, 1)) break; const s2 = Math.sign(a.v - b.v); if (!s2 || (run && Math.sign(run) !== s2)) break; run += s2; }
+  const up = d == null ? null : d > 0, ph = d == null ? "na" : z.v >= 100 ? (up ? "exp" : "slow") : (up ? "rcv" : "rec");
+  return { z, d, run, ph, n: { exp: "확장", slow: "둔화", rec: "수축", rcv: "회복", na: "판단 보류" }[ph] }; }
+function expState(L){ if (!L.length) return null; const z = L[L.length - 1], ly = L.find(x => x.m === mPrev(z.m, 12)), p = L.find(x => x.m === mPrev(z.m, 1));
+  const y = z.y != null ? z.y / 100 : ly ? z.v / ly.v - 1 : null, mm = p ? z.v / p.v - 1 : null; return { z, y, mm, ph: y == null ? "na" : y >= 0 ? "exp" : "rec" }; }
+function mChart(L, k){ const pts = L.slice(-24); if (pts.length < 2) return `<div class="mempty" style="min-height:120px">값이 2개 이상 있어야 그래프가 그려집니다</div>`;
+  const box = $(k === "cli" ? "mcCli" : "mcExp"), W = Math.max(280, Math.min(720, (box && box.clientWidth ? box.clientWidth - 34 : 560))), H = Math.round(Math.max(150, Math.min(200, W * .32))), pl = 36, pr = 10, pt = 10, pb = 22;
+  const mi = m => { const [y, mo] = m.split("-").map(Number); return y * 12 + mo; }, m0 = mi(pts[0].m), span = Math.max(1, mi(pts[pts.length - 1].m) - m0); // 달 사이 간격을 그대로 반영
+  const vs = pts.map(x => x.v), ref = k === "cli" ? 100 : null; let lo = Math.min(...vs, ref ?? Infinity), hi = Math.max(...vs, ref ?? -Infinity); if (k === "exp") lo = 0; const pad = (hi - lo) * .12 || 1; hi += pad; if (k === "cli") lo -= pad;
+  const bw = k === "exp" ? Math.max(4, Math.min(22, (W - pl - pr) / (span + 1) * .7)) : 0, x0 = pl + bw / 2 + 2, x1 = W - pr - bw / 2 - 2;
+  const X = m => x0 + (mi(m) - m0) / span * (x1 - x0), Y = v => pt + (hi - v) / (hi - lo) * (H - pt - pb);
+  let g = ""; for (let q = 0; q <= 3; q++) { const v = lo + (hi - lo) * q / 3; g += `<line class="gl" x1="${pl}" x2="${W - pr}" y1="${Y(v)}" y2="${Y(v)}"/><text class="tk" x="${pl - 5}" y="${Y(v) + 3.5}" text-anchor="end">${v.toFixed(k === "cli" ? 1 : 0)}</text>`; }
+  if (ref != null) g += `<line class="ref" x1="${pl}" x2="${W - pr}" y1="${Y(ref)}" y2="${Y(ref)}"/><text class="tk" x="${W - pr}" y="${Y(ref) - 4}" text-anchor="end">기준 100</text>`;
+  if (k === "exp") pts.forEach(x => { const ly = L.find(y => y.m === mPrev(x.m, 12)), yy = x.y != null ? x.y : ly ? (x.v / ly.v - 1) * 100 : null;
+      g += `<rect x="${X(x.m) - bw / 2}" y="${Y(x.v)}" width="${bw}" height="${Y(lo) - Y(x.v)}" rx="2" fill="${yy == null ? "var(--faint)" : yy >= 0 ? "var(--up)" : "var(--down)"}" opacity=".8"><title>${x.m} · ${x.v}억 달러${yy != null ? ` · 전년 대비 ${yy >= 0 ? "+" : ""}${yy.toFixed(1)}%` : ""}</title></rect>`; });
+  else { let path = ""; pts.forEach((x, i) => { path += (i && mi(x.m) - mi(pts[i - 1].m) === 1 ? " L" : " M") + `${X(x.m)},${Y(x.v)}`; }); // 빠진 달은 선을 끊음
+    g += `<path d="${path}" fill="none" stroke="var(--navy,#0f1b33)" stroke-width="2.2" stroke-linejoin="round"/>` + pts.map(x => `<circle cx="${X(x.m)}" cy="${Y(x.v)}" r="3" fill="${x.v >= 100 ? "var(--up)" : "var(--down)"}"><title>${x.m} · ${x.v}</title></circle>`).join(""); }
+  const lab = x => `<text class="tk" x="${X(x.m)}" y="${H - 6}" text-anchor="middle">${x.m.slice(2, 4)}.${+x.m.slice(5)}</text>`;
+  g += [pts[0], pts[Math.floor((pts.length - 1) / 2)], pts[pts.length - 1]].filter((v, i, a) => a.indexOf(v) === i).map(lab).join("");
+  return `<svg class="msvg" viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="${MACRO[k].n} 추이">${g}</svg>`; }
+function mInput(k){ const L = mSorted(k).slice().reverse();
+  return `<div class="min"><label class="f">월<input type="month" data-mm="${k}" value="${new Date().toISOString().slice(0, 7)}"></label><label class="f">${k === "cli" ? "순환변동치(p)" : "일평균 수출(억 달러)"}<input type="number" step="any" data-mv="${k}" placeholder="${k === "cli" ? "예: 102.5" : "예: 56.3"}"></label>${k === "exp" ? `<label class="f">전년 대비 %(선택)<input type="number" step="any" data-my="exp" placeholder="자동 계산"></label>` : ""}<button class="a" data-madd="${k}">저장</button></div>
+    <details class="mlog"><summary>입력한 값 ${L.length}개 보기 · 고치기</summary><table>${L.map(x => `<tr><td>${x.m}</td><td class="n">${x.v}${k === "exp" ? " 억$" : ""}${x.y != null ? ` (전년 ${x.y >= 0 ? "+" : ""}${x.y}%)` : ""}</td><td class="n"><button class="x" data-mdel="${k}|${x.m}" aria-label="삭제">✕</button></td></tr>`).join("") || '<tr><td class="note">아직 없습니다</td></tr>'}</table></details>`; }
+function renderMacro(){ if (!$("mcCli")) return;
+  const C = mSorted("cli"), E = mSorted("exp"), cs = cliState(C), es = expState(E), mp = (c, t) => `<span class="mph ${c}">${t}</span>`;
+  $("mcCli").innerHTML = `<div class="mch"><div><h3>선행지수 순환변동치</h3><span class="note">앞으로 3~6개월 경기 방향 · 100 위는 추세보다 좋음</span></div><a href="${MACRO.cli.src}" target="_blank" rel="noopener">${MACRO.cli.srcN} ↗</a></div>
+    ${cs ? `<div class="mval"><b>${cs.z.v.toFixed(1)}</b><span class="u">${cs.z.m.replace("-", "년 ")}월</span>${cs.d != null ? `<span class="chg ${cs.d > 0 ? "up" : cs.d < 0 ? "dn" : "eq"}">${cs.d > 0 ? "▲" : cs.d < 0 ? "▼" : ""}${Math.abs(cs.d).toFixed(1)}p</span>` : ""}${mp(cs.ph, cs.n)}</div>` : '<div class="mval"><span class="u">값을 입력하세요</span></div>'}
+    ${mChart(C, "cli")}
+    <div class="mread">${cs ? (cs.d == null ? "전월 값이 있어야 방향(상승·하락)을 판단합니다." : `<b>${Math.abs(cs.run)}개월 연속 ${cs.run > 0 ? "상승" : "하락"}</b> · 100 ${cs.z.v >= 100 ? "위" : "아래"}에서 ${cs.d > 0 ? "오르는" : "내리는"} 중 → <b>${cs.n}</b> 국면.`) : ""} 확장(100↑·상승) · 둔화(100↑·하락) · 수축(100↓·하락) · 회복(100↓·상승). ${MACRO.cli.when} 발표.</div>${mInput("cli")}`;
+  $("mcExp").innerHTML = `<div class="mch"><div><h3>일평균 수출액</h3><span class="note">조업일수 영향을 뺀 수출 · 코스피와 함께 움직이는 경향</span></div><a href="${MACRO.exp.src}" target="_blank" rel="noopener">${MACRO.exp.srcN} ↗</a></div>
+    ${es ? `<div class="mval"><b>${es.z.v}</b><span class="u">억 달러 · ${es.z.m.replace("-", "년 ")}월</span>${es.y != null ? `<span class="chg ${es.y >= 0 ? "up" : "dn"}">전년 대비 ${es.y >= 0 ? "▲" : "▼"}${Math.abs(es.y * 100).toFixed(1)}%</span>` : ""}${mp(es.ph, es.y == null ? "판단 보류" : es.y >= 0 ? "증가" : "감소")}</div>` : '<div class="mval"><span class="u">값을 입력하세요</span></div>'}
+    ${mChart(E, "exp")}
+    <div class="mread">${es ? (es.y == null ? "12개월 전 값(또는 전년 대비 %)이 있어야 증감을 판단합니다." : `전년 같은 달보다 <b>${es.y >= 0 ? "늘어" : "줄어"}</b> 수출 경기가 ${es.y >= 0 ? "좋아지는" : "나빠지는"} 쪽입니다.`) : ""} 막대 색: 빨강 전년 대비 증가 · 파랑 감소 · 회색 비교값 없음. ${MACRO.exp.when}.</div>${mInput("exp")}`;
+  const a = cs && cs.d != null ? (cs.d > 0 ? 1 : -1) : 0, b = es && es.y != null ? (es.y >= 0 ? 1 : -1) : 0;
+  $("macroSig").innerHTML = !a && !b ? '<span class="mph na">값 입력 필요</span>' : a + b === 2 ? '<span class="mph exp">경기 개선 신호 · 두 지표 모두 좋아짐</span>' : a + b === -2 ? '<span class="mph rec">경기 둔화 신호 · 두 지표 모두 나빠짐</span>' : `<span class="mph slow">혼조 · ${a > 0 ? "선행지수 상승" : a < 0 ? "선행지수 하락" : "선행지수 판단 보류"}, ${b > 0 ? "수출 증가" : b < 0 ? "수출 감소" : "수출 판단 보류"}</span>`; }
+$("v-signals").addEventListener("click", e => {
+  const add = e.target.closest("[data-madd]"); if (add) { const k = add.dataset.madd, box = add.closest(".mcard"), m = box.querySelector(`[data-mm="${k}"]`).value, v = box.querySelector(`[data-mv="${k}"]`).value, yEl = box.querySelector('[data-my="exp"]');
+    if (!/^\d{4}-\d{2}$/.test(m) || v === "" || !isFinite(+v)) { toast("월과 값을 넣으세요"); return; }
+    const L = S.macro[k].filter(x => x.m !== m), o = { m, v: +v }; if (yEl && yEl.value !== "" && isFinite(+yEl.value)) o.y = +yEl.value; L.push(o); S.macro[k] = L; touch(); renderMacro(); toast(`${MACRO[k].n} ${m} 값을 저장했습니다`); return; }
+  const del = e.target.closest("[data-mdel]"); if (del) { const [k, m] = del.dataset.mdel.split("|"); S.macro[k] = S.macro[k].filter(x => x.m !== m); touch(); renderMacro(); }
+});
 $("recWrap").addEventListener("click", e => { const b = e.target.closest(".sgh"); if (!b) return; const k = b.closest(".sgrp").dataset.r; sigOpen.has(k) ? sigOpen.delete(k) : sigOpen.add(k); saveSig(); renderSignals(); });
 $("sigFold").onclick = () => { const ks = [...$("recWrap").querySelectorAll(".sgrp")].map(x => x.dataset.r), any = ks.some(k => sigOpen.has(k)); ks.forEach(k => any ? sigOpen.delete(k) : sigOpen.add(k)); saveSig(); renderSignals(); };
 $("momSet").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; momSet = b.dataset.v; renderSignals(); });
 $("momBtn").onclick = () => refreshMomentum(true);
-if (window.ResizeObserver) new ResizeObserver(() => { if ($("v-signals").classList.contains("on")) drawMomMap(); }).observe($("momMap"));
+if (window.ResizeObserver) new ResizeObserver(() => { if ($("v-signals").classList.contains("on")) { drawMomMap(); renderMacro(); } }).observe($("momMap"));
 async function ensureSheet(){
   if (S.priceSheet) { try { await gfetch(`${SHEETS}/${S.priceSheet}?fields=spreadsheetId`); return S.priceSheet; } catch (e) { if (!e.notFound) throw e; } }
   const j = await (await gfetch(SHEETS, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ properties: { title: "자산관리_시세", locale: "en_US" }, sheets: [{ properties: { title: "P" } }] }) })).json();
