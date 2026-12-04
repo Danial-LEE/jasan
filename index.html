@@ -131,8 +131,20 @@ button:disabled{opacity:.5;cursor:default}
 .rt .best{font-size:11px;font-weight:800;color:#fff;background:var(--acc);border-radius:5px;padding:1px 6px;margin-left:6px;white-space:nowrap}.lg0{flex:none;display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--soft);color:var(--mute);font-size:11px;font-weight:700}
 .hold{font-size:12px;color:var(--ink);white-space:nowrap}.hold.bad{color:var(--warn);font-weight:600}
 @media(max-width:600px){.qleg{grid-template-columns:minmax(0,1fr)}.mmap{min-height:280px}.sgb2{margin-left:22px;flex-basis:100%}.sgbody{padding:0 10px 8px}.rt thead{display:none}.rt tr{display:grid;grid-template-columns:1.6em 1fr 1fr;gap:4px 8px;padding:10px 4px;border-bottom:1px solid var(--line);align-items:center}.rt tr.bk{display:block;padding:12px 0 6px}.rt tr.bk td{display:block;padding:0;border:0}.rt td{border:0;padding:0}.rt td.rk{grid-row:1/5;align-self:start}.rt td:nth-child(2),.rt td:nth-child(3){grid-column:2/4}.rt td:nth-child(4){grid-column:2;text-align:left}.rt td:nth-child(5){grid-column:3;text-align:left}.rt td:nth-child(4)::before{content:"3개월 ";color:var(--faint);font-size:11px}.rt td:nth-child(5)::before{content:"12개월 ";color:var(--faint);font-size:11px}.rt td:nth-child(6){grid-column:2}.rt td:nth-child(7){grid-column:3}.rt tr.rtop td{background:none}.rt tr.rtop{background:color-mix(in srgb,var(--band) 45%,transparent);border-radius:8px}.rt .wh{max-width:none}}
-/* 계좌 안 순서 이동 (v22) */
-.ht td.act{white-space:nowrap;text-align:right}.ht td.act{padding-left:2px;padding-right:2px}.mvb{display:inline-flex;flex-direction:column;vertical-align:middle;margin-right:2px}.mvb .x{min-width:24px;min-height:17px;height:17px;padding:0 4px;font-size:9px;line-height:1;color:var(--mute);border-radius:4px}.ht td.act>.x{min-width:28px;padding:0 6px}.mvb .x:hover:not(:disabled){color:var(--ink);background:var(--soft)}.mvb .x:disabled{opacity:.25;cursor:default}
+/* 거래 입력 강조 (v23) */
+.txp{position:relative;border:1.5px solid color-mix(in srgb,var(--acc) 40%,var(--line));background:linear-gradient(180deg,color-mix(in srgb,var(--acc) 8%,var(--panel)) 0,var(--panel) 120px);box-shadow:0 6px 22px -10px color-mix(in srgb,var(--acc) 45%,transparent);overflow:hidden}
+.txp::before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:var(--acc)}
+.txhead{display:flex;align-items:center;gap:12px;margin:2px 0 16px}.txhead h2{margin:0;font-size:19px;letter-spacing:-.01em}.txhead p{margin:3px 0 0;font-size:12.5px;color:var(--mute)}
+.txic{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:11px;background:var(--acc);color:#fff;box-shadow:0 4px 10px -4px var(--acc)}
+#txType{background:var(--panel);border-color:color-mix(in srgb,var(--acc) 30%,var(--line))}#txType button{min-width:3.6em;font-size:14.5px}
+#txType button.on{background:var(--acc);color:#fff;box-shadow:0 2px 6px -2px var(--acc)}#txType button[data-v="sell"].on{background:var(--down);box-shadow:0 2px 6px -2px var(--down)}#txType button[data-v="buy"].on{background:var(--up);box-shadow:0 2px 6px -2px var(--up)}#txType button[data-v="out"].on{background:var(--mute)}
+.txp input,.txp select{background:var(--panel)}#txGo{min-height:42px;font-size:15px;padding:0 18px;box-shadow:0 4px 12px -6px var(--acc)}
+.txinfo{background:var(--panel);border:1px dashed color-mix(in srgb,var(--acc) 35%,var(--line));border-radius:10px;padding:10px 14px}.txinfo:empty{display:none}
+/* 종목 끌어서 옮기기 (v23) */
+.ht td.act{white-space:nowrap;text-align:right;padding-left:2px;padding-right:2px}
+.grip{display:inline-grid;place-items:center;width:26px;height:32px;border:0;border-radius:6px;background:transparent;color:var(--faint);cursor:grab;touch-action:none;vertical-align:middle;font-size:15px;letter-spacing:-2px}.grip:hover,.grip:focus-visible{color:var(--ink);background:var(--soft)}
+.ht tr.drag{position:relative;z-index:5;box-shadow:0 10px 26px rgba(15,27,51,.22);background:var(--panel);opacity:.96;cursor:grabbing}.ht tr.drag td{background:var(--panel)}
+.ht tr.dropb td{box-shadow:inset 0 3px 0 var(--acc)}.ht tr.dropa td{box-shadow:inset 0 -3px 0 var(--acc)}body.dragging,body.dragging *{cursor:grabbing!important;user-select:none!important}
 /* 거래 입력 (v18) */
 .txp{margin-bottom:14px}.txrow{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 12px}.txrow label.f{min-width:7em;flex:1 1 8em}.txrow label.f.wide{flex:2 1 14em}.txrow label.f.dt{flex:0 0 10.5em}.txrow label.f.ac{flex:1.5 1 13em}.txrow input,.txrow select{width:100%}.txrow .seg{align-self:flex-end}.txrow #txGo{min-width:6.5em}
 .txinfo{margin-top:12px;font-size:13.5px;color:var(--mute);display:flex;flex-wrap:wrap;gap:6px 18px;min-height:1.4em}.txinfo b{color:var(--ink);font-variant-numeric:tabular-nums}.txinfo b.up{color:var(--up)}.txinfo b.dn{color:var(--down)}.txinfo .bad{color:var(--warn);font-weight:600}
@@ -329,7 +341,7 @@ table.hm.mh td{min-width:38px}table.hm tfoot th{color:var(--ink)}
 
   <section class="view" id="v-holdings">
     <div class="panel txp" id="txPanel">
-      <div class="ph"><h2>거래 입력</h2><span class="note">입금·출금만 순수 원금을 바꿉니다 · 매수·매도·배당은 계좌 예수금으로 오갑니다</span></div>
+      <div class="txhead"><span class="txic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h11l-3-3"/><path d="M17 17H6l3 3"/></svg></span><div><h2>거래 입력</h2><p>사고팔고 넣고 뺀 돈은 여기에 기록하세요 · 입금·출금만 순수 원금을 바꾸고, 매수·매도·배당은 계좌 예수금으로 오갑니다</p></div></div>
       <div class="txrow">
         <span class="seg" id="txType"><button data-v="buy" class="on">매수</button><button data-v="sell">매도</button><button data-v="in">입금</button><button data-v="out">출금</button></span>
         <label class="f dt">날짜<input type="date" id="txDate"></label>
@@ -499,10 +511,10 @@ table.hm.mh td{min-width:38px}table.hm tfoot th{color:var(--ink)}
 /* 내 설정 파일(settings.js, config.js)에 오타가 있으면 알려 주기 위한 감시. 파일이 없어도 앱은 기본값으로 작동합니다. */
 window.__cfgErr = []; addEventListener("error", e => { const f = (e.filename || "").split("/").pop(); if (/^(settings|config)\.js/.test(f)) window.__cfgErr.push(f.split("?")[0]); }, true);
 </script>
-<script src="defaults.js?v=22"></script>
+<script src="defaults.js?v=23"></script>
 <script src="settings.js"></script>
 <script src="config.js"></script>
 <script src="https://accounts.google.com/gsi/client" async></script>
-<script src="app.js?v=22"></script>
+<script src="app.js?v=23"></script>
 </body>
 </html>
