@@ -131,6 +131,8 @@ button:disabled{opacity:.5;cursor:default}
 .rt .best{font-size:11px;font-weight:800;color:#fff;background:var(--acc);border-radius:5px;padding:1px 6px;margin-left:6px;white-space:nowrap}.lg0{flex:none;display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--soft);color:var(--mute);font-size:11px;font-weight:700}
 .hold{font-size:12px;color:var(--ink);white-space:nowrap}.hold.bad{color:var(--warn);font-weight:600}
 @media(max-width:600px){.qleg{grid-template-columns:minmax(0,1fr)}.mmap{min-height:280px}.sgb2{margin-left:22px;flex-basis:100%}.sgbody{padding:0 10px 8px}.rt thead{display:none}.rt tr{display:grid;grid-template-columns:1.6em 1fr 1fr;gap:4px 8px;padding:10px 4px;border-bottom:1px solid var(--line);align-items:center}.rt tr.bk{display:block;padding:12px 0 6px}.rt tr.bk td{display:block;padding:0;border:0}.rt td{border:0;padding:0}.rt td.rk{grid-row:1/5;align-self:start}.rt td:nth-child(2),.rt td:nth-child(3){grid-column:2/4}.rt td:nth-child(4){grid-column:2;text-align:left}.rt td:nth-child(5){grid-column:3;text-align:left}.rt td:nth-child(4)::before{content:"3개월 ";color:var(--faint);font-size:11px}.rt td:nth-child(5)::before{content:"12개월 ";color:var(--faint);font-size:11px}.rt td:nth-child(6){grid-column:2}.rt td:nth-child(7){grid-column:3}.rt tr.rtop td{background:none}.rt tr.rtop{background:color-mix(in srgb,var(--band) 45%,transparent);border-radius:8px}.rt .wh{max-width:none}}
+/* 계좌 안 순서 이동 (v22) */
+.ht td.act{white-space:nowrap;text-align:right}.ht td.act{padding-left:2px;padding-right:2px}.mvb{display:inline-flex;flex-direction:column;vertical-align:middle;margin-right:2px}.mvb .x{min-width:24px;min-height:17px;height:17px;padding:0 4px;font-size:9px;line-height:1;color:var(--mute);border-radius:4px}.ht td.act>.x{min-width:28px;padding:0 6px}.mvb .x:hover:not(:disabled){color:var(--ink);background:var(--soft)}.mvb .x:disabled{opacity:.25;cursor:default}
 /* 거래 입력 (v18) */
 .txp{margin-bottom:14px}.txrow{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 12px}.txrow label.f{min-width:7em;flex:1 1 8em}.txrow label.f.wide{flex:2 1 14em}.txrow label.f.dt{flex:0 0 10.5em}.txrow label.f.ac{flex:1.5 1 13em}.txrow input,.txrow select{width:100%}.txrow .seg{align-self:flex-end}.txrow #txGo{min-width:6.5em}
 .txinfo{margin-top:12px;font-size:13.5px;color:var(--mute);display:flex;flex-wrap:wrap;gap:6px 18px;min-height:1.4em}.txinfo b{color:var(--ink);font-variant-numeric:tabular-nums}.txinfo b.up{color:var(--up)}.txinfo b.dn{color:var(--down)}.txinfo .bad{color:var(--warn);font-weight:600}
@@ -182,7 +184,7 @@ button:disabled{opacity:.5;cursor:default}
 /* 표 */
 table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
 th{font-size:12px;color:var(--faint);font-weight:600}td.n,th.n{text-align:right;white-space:nowrap}tbody tr:last-child td{border-bottom:0}
-.scroll{overflow-x:auto}.ht{min-width:1180px}.ht input,.ht select{width:100%;min-height:36px;padding:6px 8px;font-size:14px;border-color:transparent;background:var(--soft)}
+.scroll{overflow-x:auto}.ht{min-width:1080px}.ht input,.ht select{width:100%;min-height:36px;padding:6px 8px;font-size:14px;border-color:transparent;background:var(--soft)}
 .ht input:hover,.ht select:hover{border-color:var(--line)}.ht input.n{text-align:right}
 .ht input[readonly]{background:transparent;border-color:transparent;color:var(--ink);font-weight:600}
 .ht .px{font-size:11.5px;color:var(--faint);white-space:nowrap;text-align:right}.ht .px.err{color:var(--warn)}
@@ -332,6 +334,8 @@ table.hm.mh td{min-width:38px}table.hm tfoot th{color:var(--ink)}
         <span class="seg" id="txType"><button data-v="buy" class="on">매수</button><button data-v="sell">매도</button><button data-v="in">입금</button><button data-v="out">출금</button></span>
         <label class="f dt">날짜<input type="date" id="txDate"></label>
         <label class="f ac">계좌<select id="txAcct"></select></label>
+        <label class="f" data-tx="newacct">증권사(새 계좌)<input id="txNI" list="insts" placeholder="예: 키움증권"></label>
+        <label class="f" data-tx="newacct">계좌 종류<select id="txNA"></select></label>
         <label class="f wide" data-tx="buy">종목<input id="txSec" list="secs" placeholder="종목명 또는 종목코드" autocomplete="off"></label>
         <label class="f wide" data-tx="sell">종목<select id="txHold"></select></label>
         <label class="f" data-tx="role">역할 (새 종목)<select id="txRole"></select></label>
@@ -351,7 +355,7 @@ table.hm.mh td{min-width:38px}table.hm tfoot th{color:var(--ink)}
     </div>
     <div class="panel scroll" id="secPanel" hidden style="padding:8px 12px"><table class="st"><thead><tr><th style="width:28px"></th><th>종목</th><th style="width:8%">종목코드</th><th style="width:8%">역할</th><th class="n" style="width:7%">총 수량</th><th class="n" style="width:9%">평균단가(원)</th><th class="n" style="width:9%">현재가</th><th class="n" style="width:11%">투자원금</th><th class="n" style="width:11%">평가금액</th><th class="n" style="width:6%">비중</th><th class="n" style="width:7%">수익률</th><th style="width:64px"></th></tr></thead><tbody id="secBody"></tbody><tfoot id="secFoot"></tfoot></table>
       <p class="note" style="margin:8px 4px 4px">증권사·계좌가 달라도 종목코드가 같으면(코드가 없으면 상품명이 같으면) 한 종목으로 합칩니다. 줄을 누르면 계좌별 내역이 펼쳐집니다. 평균단가는 ‘투자원금 합계 ÷ 총 수량’입니다.</p></div>
-    <div class="panel scroll" id="acctPanel" style="padding:8px 12px"><table class="ht"><thead><tr><th style="width:11%">증권사·기관</th><th style="width:9%">계좌</th><th>상품명</th><th style="width:10%">종목코드</th><th style="width:10%">역할</th><th class="n" style="width:8%">수량</th><th class="n" style="width:11%">투자원금(원)</th><th class="n" style="width:12%">평가금액(원)</th><th class="n" style="width:7%">수익률</th><th style="width:40px"></th></tr></thead><tbody id="hbody"></tbody><tfoot id="hfoot"></tfoot></table></div>
+    <div class="panel scroll" id="acctPanel" style="padding:8px 12px"><table class="ht"><thead><tr><th style="width:10%">증권사·기관</th><th style="width:8%">계좌</th><th>상품명</th><th style="width:10%">종목코드</th><th style="width:10%">역할</th><th class="n" style="width:8%">수량</th><th class="n" style="width:11%">투자원금(원)</th><th class="n" style="width:12%">평가금액(원)</th><th class="n" style="width:7%">수익률</th><th style="width:62px"></th></tr></thead><tbody id="hbody"></tbody><tfoot id="hfoot"></tfoot></table></div>
     <div id="undoHost"></div>
     <p class="note" style="margin:-6px 0 16px">종목코드 예: 국내 주식·ETF 6자리 <code>069500</code>(코스닥 자동 판별), 미국 <code>AAPL</code>·<code>SPY</code>(거래소 자동 판별), 가상자산 <code>BTC</code>, 달러 예수금 <code>CASH:USD</code>(수량에 달러 금액). 종목코드를 넣으면 상품명이 비어 있을 때 종목명을 자동으로 불러옵니다(구글 로그인 필요). 종목코드와 수량이 있으면 평가금액은 ‘수량 × 현재가(× 환율)’로 자동 계산됩니다. CMA·예금·펀드·금현물처럼 시세가 없는 상품은 종목코드를 비우고 평가금액을 직접 입력하세요.</p>
     <div class="g2">
@@ -495,10 +499,10 @@ table.hm.mh td{min-width:38px}table.hm tfoot th{color:var(--ink)}
 /* 내 설정 파일(settings.js, config.js)에 오타가 있으면 알려 주기 위한 감시. 파일이 없어도 앱은 기본값으로 작동합니다. */
 window.__cfgErr = []; addEventListener("error", e => { const f = (e.filename || "").split("/").pop(); if (/^(settings|config)\.js/.test(f)) window.__cfgErr.push(f.split("?")[0]); }, true);
 </script>
-<script src="defaults.js?v=21"></script>
+<script src="defaults.js?v=22"></script>
 <script src="settings.js"></script>
 <script src="config.js"></script>
 <script src="https://accounts.google.com/gsi/client" async></script>
-<script src="app.js?v=21"></script>
+<script src="app.js?v=22"></script>
 </body>
 </html>

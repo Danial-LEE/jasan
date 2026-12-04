@@ -13,7 +13,7 @@ const CONFIG = window.JASAN_CONFIG || {};
 const ROLES = SET.ROLES, RK = ROLES.map(r => r.k), RM = Object.fromEntries(ROLES.map(r => [r.k, r]));
 const ACCTS = SET.ACCOUNTS, TAXADV = ["ISA", "연금저축", "IRP", "DC/DB"];
 const DEF = SET.PRESETS[SET.DEFAULT_PRESET] ? SET.DEFAULT_PRESET : Object.keys(SET.PRESETS)[0];
-const APP_VERSION = "v21"; // 화면 위에 표시되는 앱 버전. 업데이트가 반영됐는지 확인용
+const APP_VERSION = "v22"; // 화면 위에 표시되는 앱 버전. 업데이트가 반영됐는지 확인용
 const LS = "jasan-v1", FILE = "자산관리_데이터.json";
 const DRIVE = "https://www.googleapis.com/drive/v3", UPLOAD = "https://www.googleapis.com/upload/drive/v3", SHEETS = "https://sheets.googleapis.com/v4/spreadsheets";
 const REFRESH_MIN = Math.max(3, +SET.PRICE_REFRESH_MINUTES || 10);
@@ -274,7 +274,7 @@ function renderHoldings(){
   const vis = order.filter(k => gm.get(k).some(i => inFilter(S.holdings[i], f))), fold = vis.length > 1, o = offSet(), pm = prinMap();
   const row = (h, i, hid) => { const au = isAuto(h);
     const px = isCash(h) ? `<div class="px">외화 현금 ${esc(h.cur)} · 1달러 ${Math.round(fxOf(h.cur)).toLocaleString("ko-KR") || "?"}원</div>` : h.code ? (h.perr ? '<div class="px err">시세 없음 · 직접 입력</div>' : h.fxerr ? `<div class="px err">${esc(h.cur)} 환율 없음 · 위에서 직접 입력</div>` : h.price && !(h.qty > 0) ? '<div class="px err">수량을 넣어 주세요</div>' : h.price ? `<div class="px">현재가 ${h.price.toLocaleString("ko-KR", { maximumFractionDigits: h.cur === "KRW" ? 0 : 2 })} ${esc(h.cur)}</div>` : '<div class="px">시세 갱신 대기</div>') : "";
-    return `<tr data-i="${i}" data-g="${esc(acctKey(h))}" class="${isOff(h, o) ? "off" : ""}" ${hid ? "hidden" : ""}><td><input data-k="inst" list="insts" value="${esc(h.inst)}" aria-label="증권사"></td><td><select data-k="acct" aria-label="계좌">${ACCTS.map(a => `<option${a === h.acct ? " selected" : ""}>${esc(a)}</option>`).join("")}</select></td><td><div class="nmc">${logo(h.code, h.name, h.role)}<input data-k="name" list="secs" value="${esc(h.name)}" aria-label="상품명" placeholder="${h.code ? "시세 갱신 때 자동 입력" : "종목명 또는 종목코드 입력"}"></div></td><td><input data-k="code" value="${esc(h.code)}" placeholder="없음" aria-label="종목코드" autocapitalize="characters"></td><td><select data-k="role" aria-label="역할">${ROLES.map(x => `<option value="${x.k}"${x.k === h.role ? " selected" : ""}>${esc(x.n)}</option>`).join("")}</select></td><td><input class="n" data-k="qty" type="number" min="0" step="any" value="${h.qty || ""}" aria-label="수량"></td><td><input class="n" data-k="cost" type="number" min="0" step="10000" value="${h.cost}" aria-label="투자원금"></td><td><input class="n" data-k="value" type="number" min="0" step="10000" value="${Math.round(h.value)}" aria-label="평가금액" ${au ? 'readonly title="수량 × 현재가로 자동 계산"' : ""}>${px}</td><td class="n ${cls(ret(h))}" id="r-${h.id}">${pct(ret(h))}</td><td><button class="x" data-del="${i}" aria-label="삭제">✕</button></td></tr>`; };
+    return `<tr data-i="${i}" data-g="${esc(acctKey(h))}" class="${isOff(h, o) ? "off" : ""}" ${hid ? "hidden" : ""}><td><input data-k="inst" list="insts" value="${esc(h.inst)}" aria-label="증권사"></td><td><select data-k="acct" aria-label="계좌">${ACCTS.map(a => `<option${a === h.acct ? " selected" : ""}>${esc(a)}</option>`).join("")}</select></td><td><div class="nmc">${logo(h.code, h.name, h.role)}<input data-k="name" list="secs" value="${esc(h.name)}" aria-label="상품명" placeholder="${h.code ? "시세 갱신 때 자동 입력" : "종목명 또는 종목코드 입력"}"></div></td><td><input data-k="code" value="${esc(h.code)}" placeholder="없음" aria-label="종목코드" autocapitalize="characters"></td><td><select data-k="role" aria-label="역할">${ROLES.map(x => `<option value="${x.k}"${x.k === h.role ? " selected" : ""}>${esc(x.n)}</option>`).join("")}</select></td><td><input class="n" data-k="qty" type="number" min="0" step="any" value="${h.qty || ""}" aria-label="수량"></td><td><input class="n" data-k="cost" type="number" min="0" step="10000" value="${h.cost}" aria-label="투자원금"></td><td><input class="n" data-k="value" type="number" min="0" step="10000" value="${Math.round(h.value)}" aria-label="평가금액" ${au ? 'readonly title="수량 × 현재가로 자동 계산"' : ""}>${px}</td><td class="n ${cls(ret(h))}" id="r-${h.id}">${pct(ret(h))}</td><td class="act">${(() => { const gi = gm.get(acctKey(h)), f0 = gi[0] === i, l0 = gi[gi.length - 1] === i; return `<span class="mvb"><button class="x" data-mv="-1" data-i="${i}" aria-label="위로 이동" title="계좌 안에서 위로" ${f0 ? "disabled" : ""}>▲</button><button class="x" data-mv="1" data-i="${i}" aria-label="아래로 이동" title="계좌 안에서 아래로" ${l0 ? "disabled" : ""}>▼</button></span>`; })()}<button class="x" data-del="${i}" aria-label="삭제">✕</button></td></tr>`; };
   $("hbody").innerHTML = order.map(k => { const ix = gm.get(k).filter(i => inFilter(S.holdings[i], f)); if (!ix.length) return ""; const shut = fold && grpClosed.has(k), [gi, ga] = k.split("|");
     return (fold ? `<tr class="grp${shut ? "" : " open"}${o.has(k) ? " isoff" : ""}" data-gk="${esc(k)}"><td colspan="6"><button class="x tog" aria-expanded="${!shut}">${shut ? "▸" : "▾"}</button>${swHTML([k], !o.has(k), gi + " " + ga)}<b>${esc(gi)}</b> <span class="gacct">${esc(ga)}</span> <span class="note">${ix.length}개 자산 · 원금 ${short(pm[k] || 0)} · 예수금 ${short(cashBal(k, "KRW"))}${cashBal(k, "USD") ? " + $" + cashBal(k, "USD").toLocaleString() : ""}</span>${o.has(k) ? '<span class="tag o offtag">분석 제외</span>' : ""}</td><td class="n gc"></td><td class="n gv"></td><td class="n gr2"></td><td></td></tr>` : "")
       + ix.map(i => row(S.holdings[i], i, shut)).join(""); }).join("")
@@ -510,7 +510,8 @@ function txFind(key, txt){ const v = String(txt || "").trim(); if (!v) return { 
   const k = secKey(probe, byName), h = S.holdings.find(x => acctKey(x) === key && !isKcash(x) && x.code !== "CASH:USD" && secKey(x, byName) === k), any = S.holdings.find(x => secKey(x, byName) === k && !isKcash(x));
   return { h, any, probe }; }
 function txCalc(){ // 입력값으로 이번 거래를 계산(기록 전 미리보기와 기록에 같이 씀)
-  const key = $("txAcct").value, q = +$("txQty").value || 0, px = +$("txPrice").value || 0, fee = +$("txFee").value || 0, amtIn = +$("txAmt").value || 0, payCur = $("txCur").value, fxU = fxOf("USD") || 0;
+  let key = $("txAcct").value; if (key === "__new") { const ni = $("txNI").value.trim(); if (txT !== "in") return { ok: false, msg: "새 계좌는 입금으로 시작하세요", t: txT }; if (!ni) return { ok: false, msg: "증권사 이름을 넣으세요", t: txT }; key = ni + "|" + $("txNA").value; }
+  const q = +$("txQty").value || 0, px = +$("txPrice").value || 0, fee = +$("txFee").value || 0, amtIn = +$("txAmt").value || 0, payCur = $("txCur").value, fxU = fxOf("USD") || 0;
   const r = { key, ok: false, msg: "", t: txT, payCur };
   if (!key) { r.msg = "계좌를 고르세요"; return r; }
   if (txT === "in" || txT === "out") { if (!amtIn) { r.msg = "금액을 넣으세요"; return r; }
@@ -536,6 +537,7 @@ function txShow(){ const sh = (sel, on) => document.querySelectorAll(`#txPanel [
   let mode = "qty", usd = false, isNew = false;
   if (txT === "buy") { const f = txFind(key, $("txSec").value), c = f.probe ? (f.h || f.any || f.probe).code : ""; mode = !f.probe || c ? "qty" : "amt"; usd = hCur(c) === "USD"; isNew = !!f.probe && !f.h && !f.any; }
   if (txT === "sell") { const h = S.holdings.find(x => x.id === $("txHold").value); mode = h && h.qty > 0 ? "qty" : "amt"; usd = h && h.cur === "USD"; }
+  sh("newacct", txT === "in" && $("txAcct").value === "__new");
   sh("buy", txT === "buy"); sh("sell", txT === "sell"); sh("role", txT === "buy" && isNew); sh("qty", trade && mode === "qty"); sh("amt", !trade || mode === "amt"); sh("fee", trade);
   const curOn = !trade || usd || !!cashBal(key, "USD"); sh("cur", curOn); if (!curOn) $("txCur").value = "KRW";
   $("txAmtL").textContent = txT === "in" ? "입금액" : txT === "out" ? "출금액" : txT === "sell" ? "매도 금액(원)" : "매수 금액(원)";
@@ -549,8 +551,9 @@ function txShow(){ const sh = (sel, on) => document.querySelectorAll(`#txPanel [
   else info = `<span>예수금 <b>${cs(r.bal)}</b> → <b>${cs(r.bal + (txT === "in" ? 1 : -1) * r.amtC)}</b></span><span>순수 원금 <b>${txT === "in" ? "+" : "−"}${won(r.amt)}</b></span>`;
   $("txInfo").innerHTML = info; }
 function renderTx(){ const keys = txKeys(), cur = $("txAcct").value;
-  $("txAcct").innerHTML = keys.map(k => `<option value="${esc(k)}">${esc(k.replace("|", " · "))}</option>`).join("") || '<option value="">계좌 없음 · 먼저 자산을 추가하세요</option>';
-  if (keys.includes(cur)) $("txAcct").value = cur; else if (fval().startsWith("a:") && keys.includes(fval().slice(2))) $("txAcct").value = fval().slice(2);
+  $("txAcct").innerHTML = (keys.map(k => `<option value="${esc(k)}">${esc(k.replace("|", " · "))}</option>`).join("") || (txT === "in" ? "" : '<option value="">계좌 없음 · 먼저 입금하거나 자산을 추가하세요</option>')) + (txT === "in" ? '<option value="__new">+ 새 계좌에 입금…</option>' : "");
+  if (!$("txNA").options.length) $("txNA").innerHTML = ACCTS.map(a => `<option>${esc(a)}</option>`).join("");
+  if (keys.includes(cur) || (cur === "__new" && txT === "in")) $("txAcct").value = cur; else if (fval().startsWith("a:") && keys.includes(fval().slice(2))) $("txAcct").value = fval().slice(2);
   const key = $("txAcct").value, hs = S.holdings.filter(h => acctKey(h) === key && !isKcash(h) && h.code !== "CASH:USD" && (h.qty > 0 || h.value > 0)), hv = $("txHold").value;
   $("txHold").innerHTML = hs.map(h => `<option value="${h.id}">${esc(h.name || h.code)}${h.qty ? ` · ${h.qty}주` : ` · ${short(h.value)}`}</option>`).join("") || '<option value="">이 계좌에 팔 종목이 없습니다</option>'; if (hs.some(h => h.id === hv)) $("txHold").value = hv;
   if (!$("txRole").options.length) $("txRole").innerHTML = ROLES.map(r => `<option value="${r.k}">${esc(r.n)}</option>`).join("");
@@ -562,7 +565,7 @@ function renderTx(){ const keys = txKeys(), cur = $("txAcct").value;
   clip("txList", 8); txShow(); }
 $("txType").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; txT = b.dataset.v; segSet("txType", txT); $("txCur").value = "KRW"; renderTx(); });
 ["txAcct", "txHold"].forEach(id => $(id).addEventListener("change", () => renderTx()));
-["txSec", "txQty", "txPrice", "txFee", "txAmt", "txCur", "txDate"].forEach(id => $(id).addEventListener("input", txShow));
+["txSec", "txQty", "txPrice", "txFee", "txAmt", "txCur", "txDate", "txNI", "txNA"].forEach(id => $(id).addEventListener("input", txShow));
 $("txSec").addEventListener("change", () => { const f = txFind($("txAcct").value, $("txSec").value), o = f.h || f.any; if (o && o.price && !$("txPrice").value) $("txPrice").value = o.price; if (!o && f.probe) $("txRole").value = guessRole(f.probe.name, f.probe.code) || "gl"; txShow(); });
 $("txHold").addEventListener("change", () => { const h = S.holdings.find(x => x.id === $("txHold").value); if (h && h.price) $("txPrice").value = h.price; });
 $("txGo").onclick = () => { const r = txCalc(); if (!r.ok) { toast(r.msg || "입력을 확인하세요"); return; }
@@ -574,7 +577,7 @@ $("txGo").onclick = () => { const r = txCalc(); if (!r.ok) { toast(r.msg || "입
     if (!h) { const [i0, acct] = r.key.split("|"), o = r.any; snap = { id: uid(), inst: i0 === "기관 미입력" ? "" : i0, acct, name: o ? o.name : r.probe.name || r.probe.code, role: o ? o.role : $("txRole").value, cost: 0, value: 0, code: r.code || "", qty: 0, price: o && o.price ? o.price : 0, cur: o ? o.cur : hCur(r.code), perr: false, autoName: !o && !r.probe.name }; created = true; }
     const t = Object.assign(base, { t: "buy", hid: h ? h.id : snap.id, name: h ? h.name || h.code : snap.name || snap.code, q: r.q, px: r.px || 0, hcur: r.cur, amt: r.amt, amtC: r.amtC, created, snap }); S.tx.push(t); txApply(t, 1); }
   else { const h = r.h, t = Object.assign(base, { t: "sell", hid: h.id, name: h.name || h.code, q: r.q, px: r.px || 0, hcur: h.cur, amt: r.amt, amtC: r.amtC, costOut: r.costOut, valOut: r.valOut, rz: r.rz, removed: r.removed, snap: Object.assign({}, h) }); S.tx.push(t); txApply(t, 1); }
-  ["txQty", "txPrice", "txFee", "txAmt", "txSec"].forEach(id => $(id).value = ""); touch(); renderAll();
+  ["txQty", "txPrice", "txFee", "txAmt", "txSec", "txNI"].forEach(id => $(id).value = ""); if ($("txAcct").value === "__new") { renderTx(); $("txAcct").value = r.key; } touch(); renderAll();
   toast(r.t === "sell" ? `매도 기록 · 확정 손익 ${r.rz >= 0 ? "+" : "−"}${won(Math.abs(r.rz))}이 예수금으로 들어갔습니다` : r.t === "buy" ? "매수 기록 · 예수금에서 빠지고 보유 수량이 늘었습니다 (원금 변화 없음)" : r.t === "in" ? "입금 기록 · 순수 원금이 늘었습니다" : "출금 기록 · 순수 원금이 줄었습니다");
   if (r.t === "buy" && token) schedulePrices(1500); };
 $("txList").addEventListener("click", e => { const b = e.target.closest("[data-txdel]"); if (!b) return; const t = S.tx.find(x => x.id === b.dataset.txdel); if (!t) return;
@@ -612,6 +615,9 @@ $("hbody").addEventListener("change", e => { const k = e.target.dataset.k, tr = 
   if (k === "role" && h) { const others = sameSec(h); if (others.length) { others.forEach(x => x.role = h.role); touch(); renderHoldings(); renderLive(); toast(`같은 종목 ${others.length}개 줄의 역할도 ‘${RM[h.role].n}’로 바꿨습니다`); } }
   if (k === "qty") { renderHoldings(); if (token) schedulePrices(1500); } });
 $("hbody").addEventListener("click", e => {
+  const mv = e.target.closest("[data-mv]"); if (mv) { const i = +mv.dataset.i, d = +mv.dataset.mv, h = S.holdings[i]; if (!h) return; // 같은 계좌 안에서 바로 위·아래 종목과 자리 바꿈
+    const k = acctKey(h), idx = S.holdings.map((x, j) => acctKey(x) === k ? j : -1).filter(j => j >= 0), p = idx.indexOf(i), j = idx[p + d]; if (j == null) return;
+    [S.holdings[i], S.holdings[j]] = [S.holdings[j], S.holdings[i]]; touch(); renderHoldings(); const nb = $("hbody").querySelector(`[data-mv="${d}"][data-i="${j}"]`); if (nb && !nb.disabled) nb.focus(); else $("hbody").querySelector(`[data-mv="${-d}"][data-i="${j}"]`)?.focus(); return; }
   const g = e.target.closest("tr.grp"); if (g && e.target.closest(".tgl")) return; if (g) { const k = g.dataset.gk; grpClosed.has(k) ? grpClosed.delete(k) : grpClosed.add(k); saveFold(); renderHoldings(); return; }
   const d = e.target.closest("[data-del]"); if (!d) return;
   const i = +d.dataset.del, h = S.holdings[i]; S.holdings.splice(i, 1); touch(); renderInstFilter(); renderHoldings(); renderLive();
