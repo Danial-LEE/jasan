@@ -8,6 +8,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 /* 디자인: 왼쪽 남색 사이드바 + 밝은 회색 바탕의 흰 카드. 포인트 색은 초록(선택·정상), 이탈은 산호색.
@@ -131,6 +132,38 @@ button:disabled{opacity:.5;cursor:default}
 .rt .best{font-size:11px;font-weight:800;color:#fff;background:var(--acc);border-radius:5px;padding:1px 6px;margin-left:6px;white-space:nowrap}.lg0{flex:none;display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--soft);color:var(--mute);font-size:11px;font-weight:700}
 .hold{font-size:12px;color:var(--ink);white-space:nowrap}.hold.bad{color:var(--warn);font-weight:600}
 @media(max-width:600px){.qleg{grid-template-columns:minmax(0,1fr)}.mmap{min-height:280px}.sgb2{margin-left:22px;flex-basis:100%}.sgbody{padding:0 10px 8px}.rt thead{display:none}.rt tr{display:grid;grid-template-columns:1.6em 1fr 1fr;gap:4px 8px;padding:10px 4px;border-bottom:1px solid var(--line);align-items:center}.rt tr.bk{display:block;padding:12px 0 6px}.rt tr.bk td{display:block;padding:0;border:0}.rt td{border:0;padding:0}.rt td.rk{grid-row:1/5;align-self:start}.rt td:nth-child(2),.rt td:nth-child(3){grid-column:2/4}.rt td:nth-child(4){grid-column:2;text-align:left}.rt td:nth-child(5){grid-column:3;text-align:left}.rt td:nth-child(4)::before{content:"3개월 ";color:var(--faint);font-size:11px}.rt td:nth-child(5)::before{content:"12개월 ";color:var(--faint);font-size:11px}.rt td:nth-child(6){grid-column:2}.rt td:nth-child(7){grid-column:3}.rt tr.rtop td{background:none}.rt tr.rtop{background:color-mix(in srgb,var(--band) 45%,transparent);border-radius:8px}.rt .wh{max-width:none}}
+/* 북트랙 (v24) */
+body.vbooks #hero,body.vbooks #kpis,body.vbooks .insight,body.vbooks .pricebar,body.vbooks #offBar{display:none!important}
+.bdin textarea{min-height:0;height:auto;line-height:1.55}
+.bkbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:14px}.bkbar input[type=search]{flex:1 1 14em;max-width:22em}.bkbar select{max-width:22em}
+.bkgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:18px 16px}
+.book{border:0;background:transparent;padding:0;text-align:left;color:var(--ink);cursor:pointer;display:flex;flex-direction:column;gap:8px;font:inherit}
+.cover{position:relative;aspect-ratio:2/3;border-radius:4px 10px 10px 4px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.12),0 10px 22px -12px rgba(15,27,51,.55);transition:transform .18s,box-shadow .18s;display:flex;flex-direction:column;justify-content:space-between;padding:16px 14px 14px 20px;color:#fff}
+.cover::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:rgba(0,0,0,.18);box-shadow:1px 0 0 rgba(255,255,255,.15)}.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cover .ct{font-family:"Noto Serif KR",serif;font-weight:600;font-size:17px;line-height:1.35;letter-spacing:-.01em;word-break:keep-all}.cover .ca{font-size:12px;opacity:.85}.cover .cl{width:28px;height:2px;background:currentColor;opacity:.6;margin:10px 0}
+.book:hover .cover,.book:focus-visible .cover{transform:translateY(-4px);box-shadow:0 1px 2px rgba(0,0,0,.12),0 18px 30px -14px rgba(15,27,51,.6)}
+.bmeta b{display:block;font-size:14px;line-height:1.35;word-break:keep-all}.bmeta span{display:block;font-size:12px;color:var(--mute);margin-top:2px}.bmeta .bst{display:flex;align-items:center;gap:6px;margin-top:5px;flex-wrap:wrap}
+.stc{font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px}.stc.reading{background:var(--band);color:var(--acc)}.stc.done{background:color-mix(in srgb,var(--navy,#0f1b33) 10%,transparent);color:var(--navy,#0f1b33)}.stc.want{background:var(--soft);color:var(--mute)}.stc.stop{background:var(--warnSoft);color:var(--warn)}
+.stars{color:#e7a83b;letter-spacing:1px;font-size:12px}.stars i{color:var(--line);font-style:normal}.bcount{font-size:11.5px;color:var(--faint)}
+.bkempty{grid-column:1/-1;text-align:center;padding:40px 20px;color:var(--mute);border:1px dashed var(--line);border-radius:14px;line-height:1.7}
+.qgrid{columns:3 260px;column-gap:16px}
+.qcard{break-inside:avoid;margin:0 0 16px;border-radius:16px;padding:26px 24px 20px;position:relative;cursor:pointer;box-shadow:0 10px 26px -16px rgba(15,27,51,.5);transition:transform .15s}.qcard:hover{transform:translateY(-2px)}
+.qcard .qm{font-family:"Noto Serif KR",serif;font-size:44px;line-height:.6;opacity:.35;display:block;height:22px}
+.qcard .qt{font-family:"Noto Serif KR",serif;font-size:17px;line-height:1.75;word-break:keep-all;white-space:pre-wrap;margin:8px 0 18px}
+.qcard .qs{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;font-size:12px;opacity:.85}.qcard .qs b{display:block;font-size:12.5px}
+.qcard .qa{display:flex;gap:6px;opacity:0;transition:opacity .15s}.qcard:hover .qa,.qcard:focus-within .qa{opacity:1}.qcard .qa button{min-height:28px;padding:0 9px;font-size:11.5px;border-radius:7px;border:1px solid currentColor;background:transparent;color:inherit;opacity:.85}
+.dnew{display:grid;grid-template-columns:10em 14em minmax(0,1fr) auto;gap:10px;align-items:end;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--soft);margin-bottom:18px}.dnew textarea{width:100%;resize:vertical;min-height:44px}.dnew button{min-height:44px}
+.dmon{font-size:13px;font-weight:800;color:var(--mute);margin:20px 0 8px;letter-spacing:.02em}
+.dent{display:grid;grid-template-columns:58px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}.dent:first-of-type{border-top:0}
+.dday{text-align:center}.dday b{display:block;font-size:22px;line-height:1;font-variant-numeric:tabular-nums}.dday span{font-size:11.5px;color:var(--faint)}
+.dbody .dbk{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--mute);margin-bottom:4px}.dbody .dbk i{width:9px;height:12px;border-radius:2px}.dbody p{margin:0;font-size:14.5px;line-height:1.75;white-space:pre-wrap;word-break:keep-all}.dbody .x{float:right;margin-left:8px}
+.bdlg{width:min(860px,96vw)}.bdin{padding:22px 24px}.bdh{display:flex;gap:18px;align-items:flex-start}.bdh .cover{width:120px;flex:none;padding:12px 10px 10px 16px}.bdh .cover .ct{font-size:14px}
+.bform{flex:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px}.bform label.f input,.bform label.f select,.bform label.f textarea{width:100%}.bform .full{grid-column:1/-1}
+.rate{display:flex;gap:2px}.rate button{border:0;background:transparent;font-size:22px;line-height:1;padding:2px;color:var(--line);cursor:pointer;min-height:auto}.rate button.on{color:#e7a83b}
+.bsec{margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}.bsec h3{margin:0 0 10px;font-size:15px}.bsec .addq{display:grid;grid-template-columns:minmax(0,1fr) 6em auto;gap:8px;align-items:end}.bsec textarea{width:100%;resize:vertical}
+.bql{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin-top:12px}.bql .qcard{margin:0;padding:18px 16px 14px}.bql .qcard .qt{font-size:14.5px;margin:4px 0 10px}
+.bfoot{display:flex;justify-content:space-between;gap:10px;margin-top:22px;padding-top:14px;border-top:1px solid var(--line)}
+@media(max-width:700px){.dnew{grid-template-columns:1fr 1fr}.dnew .dwide,.dnew button{grid-column:1/-1}.bdh{flex-direction:column}.bdh .cover{width:96px}.bform{grid-template-columns:1fr}.bsec .addq{grid-template-columns:1fr 5em}.bsec .addq button{grid-column:1/-1}.bkgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px}.qgrid{columns:1}}
 /* 거래 입력 강조 (v23) */
 .txp{position:relative;border:1.5px solid color-mix(in srgb,var(--acc) 40%,var(--line));background:linear-gradient(180deg,color-mix(in srgb,var(--acc) 8%,var(--panel)) 0,var(--panel) 120px);box-shadow:0 6px 22px -10px color-mix(in srgb,var(--acc) 45%,transparent);overflow:hidden}
 .txp::before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:var(--acc)}
@@ -280,6 +313,7 @@ table.hm.mh td{min-width:38px}table.hm tfoot th{color:var(--ink)}
     <a href="#returns"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg>수익 분석</a>
     <a href="#charts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3.5" y="3.5" width="8" height="10" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="6" rx="1.5"/><rect x="13.5" y="11.5" width="7" height="9" rx="1.5"/><rect x="3.5" y="15.5" width="8" height="5" rx="1.5"/></svg>분석 차트</a>
     <a href="#signals"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5h17"/><path d="M5 16l4.5-5 3.5 3 6-7"/><path d="M15 7h4v4"/></svg>보조지표</a>
+    <a href="#books"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h12v15H6a2 2 0 0 0-2 2z"/><path d="M4 19.5A2 2 0 0 0 6 21.5h12"/><path d="M9 7h6"/></svg>북트랙</a>
     <a href="#targets"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 4v8l5.5 5.5"/></svg>목표 비율·설정</a>
   </nav>
   <div class="sfoot">
@@ -295,7 +329,7 @@ table.hm.mh td{min-width:38px}table.hm tfoot th{color:var(--ink)}
   <div class="ttl"><h1>내 포트폴리오</h1><span class="badge">KRW</span></div>
   <div class="topr"><div class="acctwrap"><button class="acctbtn" id="acctBtn" aria-expanded="false" aria-controls="acctPop"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="10" rx="5"/><circle cx="16" cy="12" r="3" fill="currentColor"/></svg><span id="acctBtnTxt">분석 계좌 전체</span></button><div class="acctpop" id="acctPop" hidden></div></div><span class="chip" id="asOf">기준 —</span><span class="live" id="live"><i></i><span id="liveTxt">오프라인</span></span></div>
 </header>
-<nav id="tabs"><a href="#rebalance">리밸런싱</a><a href="#holdings">보유자산</a><a href="#returns">수익 분석</a><a href="#charts">분석 차트</a><a href="#signals">보조지표</a><a href="#targets">목표 비율·설정</a></nav>
+<nav id="tabs"><a href="#rebalance">리밸런싱</a><a href="#holdings">보유자산</a><a href="#returns">수익 분석</a><a href="#charts">분석 차트</a><a href="#signals">보조지표</a><a href="#books">북트랙</a><a href="#targets">목표 비율·설정</a></nav>
 
 <div class="content">
   <div class="offbar" id="offBar" hidden></div>
@@ -439,6 +473,21 @@ table.hm.mh td{min-width:38px}table.hm tfoot th{color:var(--ink)}
       </div>
     </div>
   </section>
+  <section class="view" id="v-books">
+    <div class="kpis" id="bkKpis" style="margin-bottom:14px"></div>
+    <div class="panel">
+      <div class="ph"><h2>북트랙 · 투자 독서 기록</h2><span class="row" style="gap:8px"><span class="seg" id="bkTab"><button data-v="lib" class="on">내 서재</button><button data-v="cards">문장 카드</button><button data-v="diary">다이어리</button></span><button class="a" id="bkAdd">+ 책 추가</button></span></div>
+      <div id="bkLib">
+        <div class="bkbar"><span class="seg" id="bkSt"><button data-v="all" class="on">전체</button><button data-v="reading">읽는 중</button><button data-v="done">완독</button><button data-v="want">읽을 책</button></span><input id="bkQ" type="search" placeholder="제목·저자·태그 검색"></div>
+        <div class="bkgrid" id="bkGrid"></div>
+      </div>
+      <div id="bkCards" hidden><div class="bkbar"><select id="bkCardBook"></select><span class="note">카드를 누르면 색이 바뀌고, ‘이미지 저장’으로 PNG 카드를 내려받습니다</span></div><div class="qgrid" id="qGrid"></div></div>
+      <div id="bkDiary" hidden>
+        <div class="dnew"><label class="f">날짜<input type="date" id="dyDate"></label><label class="f">책<select id="dyBook"></select></label><label class="f dwide">오늘의 감상<textarea id="dyText" rows="3" placeholder="읽으며 든 생각, 투자에 적용할 점을 적어 보세요"></textarea></label><button class="a" id="dyAdd">감상 남기기</button></div>
+        <div id="dyList"></div>
+      </div>
+    </div>
+  </section>
   <section class="view" id="v-charts">
     <div class="gwide">
       <div class="panel ch"><div class="ph"><h2>역할별 비중 변화</h2><span class="note">기록 시점마다 전체를 100%로 본 구성</span></div>
@@ -483,6 +532,7 @@ table.hm.mh td{min-width:38px}table.hm tfoot th{color:var(--ink)}
 </main>
 </div>
 
+<dialog id="bookDlg" class="bdlg"><div class="bdin" id="bookDlgIn"></div></dialog>
 <dialog id="imp">
   <div class="dh"><h2>Numbers·엑셀 파일 불러오기</h2><button class="x" id="impClose" aria-label="닫기" style="font-size:20px">✕</button></div>
   <div class="db">
@@ -511,10 +561,10 @@ table.hm.mh td{min-width:38px}table.hm tfoot th{color:var(--ink)}
 /* 내 설정 파일(settings.js, config.js)에 오타가 있으면 알려 주기 위한 감시. 파일이 없어도 앱은 기본값으로 작동합니다. */
 window.__cfgErr = []; addEventListener("error", e => { const f = (e.filename || "").split("/").pop(); if (/^(settings|config)\.js/.test(f)) window.__cfgErr.push(f.split("?")[0]); }, true);
 </script>
-<script src="defaults.js?v=23"></script>
+<script src="defaults.js?v=24"></script>
 <script src="settings.js"></script>
 <script src="config.js"></script>
 <script src="https://accounts.google.com/gsi/client" async></script>
-<script src="app.js?v=23"></script>
+<script src="app.js?v=24"></script>
 </body>
 </html>

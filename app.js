@@ -13,7 +13,7 @@ const CONFIG = window.JASAN_CONFIG || {};
 const ROLES = SET.ROLES, RK = ROLES.map(r => r.k), RM = Object.fromEntries(ROLES.map(r => [r.k, r]));
 const ACCTS = SET.ACCOUNTS, TAXADV = ["ISA", "연금저축", "IRP", "DC/DB"];
 const DEF = SET.PRESETS[SET.DEFAULT_PRESET] ? SET.DEFAULT_PRESET : Object.keys(SET.PRESETS)[0];
-const APP_VERSION = "v23"; // 화면 위에 표시되는 앱 버전. 업데이트가 반영됐는지 확인용
+const APP_VERSION = "v24"; // 화면 위에 표시되는 앱 버전. 업데이트가 반영됐는지 확인용
 const LS = "jasan-v1", FILE = "자산관리_데이터.json";
 const DRIVE = "https://www.googleapis.com/drive/v3", UPLOAD = "https://www.googleapis.com/upload/drive/v3", SHEETS = "https://sheets.googleapis.com/v4/spreadsheets";
 const REFRESH_MIN = Math.max(3, +SET.PRICE_REFRESH_MINUTES || 10);
@@ -98,6 +98,8 @@ function norm(s){
     code: normCode(h.code), qty: +h.qty || 0, price: +h.price || 0, cur: String(h.cur || ""), perr: !!h.perr, fxerr: !!h.fxerr, autoName: !!h.autoName })).map(h => /^CASH:/.test(h.code) ? Object.assign(h, { price: 1, cur: h.code.slice(5), perr: false }) : h);
   s.divs = (Array.isArray(s.divs) ? s.divs : []).filter(d => d && d.d && +d.amt).map(d => ({ id: d.id || uid(), d: String(d.d), hid: String(d.hid || ""), name: String(d.name || ""), inst: String(d.inst || ""), acct: String(d.acct || ""), amt: +d.amt, cur: d.cur === "USD" ? "USD" : "KRW", amtCur: +d.amtCur || +d.amt, fx: +d.fx || 1, how: d.how === "wd" ? "wd" : "dep", cashId: String(d.cashId || "") }));
   s.mom = s.mom && typeof s.mom === "object" && s.mom.d ? s.mom : null;
+  s.books = (Array.isArray(s.books) ? s.books : []).filter(b => b && b.id && b.title).map(b => ({ id: String(b.id), title: String(b.title), author: String(b.author || ""), pub: String(b.pub || ""), status: ["reading", "done", "want", "stop"].includes(b.status) ? b.status : "reading", start: b.start || "", end: b.end || "", rating: Math.max(0, Math.min(5, +b.rating || 0)), tags: String(b.tags || ""), cover: String(b.cover || ""), take: String(b.take || ""), quotes: (Array.isArray(b.quotes) ? b.quotes : []).filter(q => q && q.t).map(q => ({ id: String(q.id || uid()), t: String(q.t), p: String(q.p || ""), th: +q.th || 0, at: q.at || "" })), at: b.at || "" }));
+  s.diary = (Array.isArray(s.diary) ? s.diary : []).filter(d => d && d.t && d.d).map(d => ({ id: String(d.id || uid()), d: d.d, t: String(d.t), bid: String(d.bid || "") }));
   { const okM = a => (Array.isArray(a) ? a : []).filter(x => x && /^\d{4}-\d{2}$/.test(x.m) && isFinite(+x.v)).map(x => ({ m: x.m, v: +x.v, ...(x.y != null && x.y !== "" && isFinite(+x.y) ? { y: +x.y } : {}) }));
     s.macro = s.macro && typeof s.macro === "object" ? { cli: okM(s.macro.cli), exp: okM(s.macro.exp) } : { // 처음 한 번: 발표 자료로 확인한 값만 넣어 둠
       cli: [{ m: "2025-10", v: 102.5 }],
@@ -998,6 +1000,75 @@ function renderSignals(){ if (!$("recWrap")) return; segSet("momSet", momSet);
       <div class="sgbody"${open ? "" : " hidden"}><table class="rt"><thead><tr><th>순위</th><th>종목</th><th>사는 곳</th><th class="n">3개월</th><th class="n">12개월</th><th>모멘텀</th><th>보유</th></tr></thead><tbody>${body}${oBody}</tbody></table></div></div>`; }).join("");
   renderMacro();
   const n = $("recWrap").querySelectorAll(".sgrp").length, no = $("recWrap").querySelectorAll(".sgrp.open").length; $("sigFold").textContent = no ? "모두 접기" : "모두 펼치기"; $("sigFold").hidden = !n; }
+/* ---------- 북트랙: 내 서재 · 문장 카드 · 다이어리 ---------- */
+const BST = { reading: "읽는 중", done: "완독", want: "읽을 책", stop: "중단" };
+const BCOL = ["#1f3a5f", "#2f6f57", "#8a3b2e", "#5b3f7a", "#a06a1d", "#22646e", "#4a5568", "#7a2840"];
+const QTH = [{ n: "종이", a: "#fdf6e3", b: "#f1dfbd", fg: "#3b2f1e", ac: "#b07d3a" }, { n: "밤하늘", a: "#0f1b33", b: "#2a3f6b", fg: "#f4f1ea", ac: "#e0b56a" }, { n: "숲", a: "#e8f3ee", b: "#c4e2d2", fg: "#173b2c", ac: "#2f9e6e" },
+  { n: "노을", a: "#fbe9e4", b: "#f1c3b5", fg: "#4a2219", ac: "#d9583a" }, { n: "라벤더", a: "#efecf8", b: "#cdc5ea", fg: "#2a2347", ac: "#6b5bc4" }, { n: "먹", a: "#1d1d1f", b: "#3d3d40", fg: "#f2f2f2", ac: "#c9c9c9" }];
+let bkTab = "lib", bkSt = "all";
+const bcol = t => { let h = 0; for (const ch of t) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return BCOL[h % BCOL.length]; };
+const bookById = id => (S.books || []).find(b => b.id === id);
+const starsHTML = r => r ? `<span class="stars" aria-label="별점 ${r}점">${"★".repeat(r)}<i>${"★".repeat(5 - r)}</i></span>` : "";
+const coverHTML = b => `<div class="cover" style="background:${bcol(b.title)}">${b.cover ? `<img src="${esc(b.cover)}" alt="" loading="lazy" onerror="this.remove()">` : ""}<div><div class="ct">${esc(b.title)}</div><div class="cl"></div></div><div class="ca">${esc(b.author)}</div></div>`;
+const qcardHTML = (q, b, mini) => { const th = QTH[q.th % QTH.length]; return `<div class="qcard" data-q="${q.id}" data-b="${b.id}" style="background:linear-gradient(160deg,${th.a},${th.b});color:${th.fg}" tabindex="0" title="누르면 색이 바뀝니다"><span class="qm" style="color:${th.ac}">“</span><div class="qt">${esc(q.t)}</div><div class="qs"><div><b>${esc(b.title)}</b>${esc(b.author)}${q.p ? " · p." + esc(q.p) : ""}</div>${mini ? "" : `<div class="qa"><button data-qpng="${q.id}">이미지 저장</button><button data-qdel="${q.id}">삭제</button></div>`}</div></div>`; };
+function renderBooks(){ if (!$("bkGrid")) return; const B = S.books || [], y = String(new Date().getFullYear());
+  const nq = B.reduce((a, b) => a + b.quotes.length, 0), doneY = B.filter(b => b.status === "done" && (b.end || "").startsWith(y)).length;
+  $("bkKpis").innerHTML = `<div class="kpi"><span>${y}년 완독</span><b>${doneY}<small style="font-size:14px;color:var(--mute)"> 권</small></b><span>전체 완독 ${B.filter(b => b.status === "done").length}권</span></div><div class="kpi"><span>읽는 중</span><b>${B.filter(b => b.status === "reading").length}<small style="font-size:14px;color:var(--mute)"> 권</small></b><span>읽을 책 ${B.filter(b => b.status === "want").length}권</span></div><div class="kpi"><span>문장 카드</span><b>${nq}<small style="font-size:14px;color:var(--mute)"> 장</small></b><span>마음에 남은 문장</span></div><div class="kpi"><span>다이어리</span><b>${(S.diary || []).length}<small style="font-size:14px;color:var(--mute)"> 편</small></b><span>${(S.diary || []).length ? "최근 " + [...S.diary].sort((a, b) => b.d.localeCompare(a.d))[0].d : "첫 감상을 남겨 보세요"}</span></div>`;
+  segSet("bkTab", bkTab); segSet("bkSt", bkSt); $("bkLib").hidden = bkTab !== "lib"; $("bkCards").hidden = bkTab !== "cards"; $("bkDiary").hidden = bkTab !== "diary";
+  const q = ($("bkQ").value || "").trim().toLowerCase(), L = B.filter(b => (bkSt === "all" || b.status === bkSt) && (!q || (b.title + b.author + b.tags + b.pub).toLowerCase().includes(q)));
+  $("bkGrid").innerHTML = L.length ? L.map(b => `<button class="book" data-bk="${b.id}" aria-label="${esc(b.title)} 열기">${coverHTML(b)}<div class="bmeta"><b>${esc(b.title)}</b><span>${esc(b.author)}${b.pub ? " · " + esc(b.pub) : ""}</span><div class="bst"><span class="stc ${b.status}">${BST[b.status]}</span>${starsHTML(b.rating)}${b.quotes.length ? `<span class="bcount">문장 ${b.quotes.length}</span>` : ""}</div></div></button>`).join("")
+    : `<div class="bkempty">${B.length ? "조건에 맞는 책이 없습니다." : "아직 서재가 비어 있습니다.<br>‘+ 책 추가’로 읽는 투자 책을 등록하세요. 예: 『1억부터는 포트폴리오다』"}</div>`;
+  const opts = (sel, all) => (all ? `<option value="">${all}</option>` : "") + B.map(b => `<option value="${b.id}" ${sel === b.id ? "selected" : ""}>${esc(b.title)}</option>`).join("");
+  const cb = $("bkCardBook").value; $("bkCardBook").innerHTML = opts(cb, "모든 책의 문장");
+  const QL = B.flatMap(b => b.quotes.map(x => ({ x, b }))).filter(o => !$("bkCardBook").value || o.b.id === $("bkCardBook").value).sort((a, b) => (b.x.at || "").localeCompare(a.x.at || ""));
+  $("qGrid").innerHTML = QL.length ? QL.map(o => qcardHTML(o.x, o.b)).join("") : `<div class="bkempty" style="column-span:all">${B.length ? "책을 열어 ‘마음에 남은 문장’을 남기면 여기에 카드로 모입니다." : "먼저 책을 추가하세요."}</div>`;
+  const db = $("dyBook").value; $("dyBook").innerHTML = opts(db, "책 선택 안 함"); if (!$("dyDate").value) $("dyDate").value = today();
+  const D = [...(S.diary || [])].sort((a, b) => b.d.localeCompare(a.d)); let mon = "", h = "";
+  D.forEach(d => { const m = d.d.slice(0, 7); if (m !== mon) { mon = m; h += `<div class="dmon">${m.replace("-", "년 ")}월</div>`; } const b = bookById(d.bid), dt = new Date(d.d + "T00:00:00");
+    h += `<div class="dent"><div class="dday"><b>${+d.d.slice(8)}</b><span>${"일월화수목금토"[dt.getDay()]}요일</span></div><div class="dbody"><button class="x" data-dydel="${d.id}" aria-label="감상 삭제">✕</button>${b ? `<button class="dbk" data-bk="${b.id}" style="border:0;background:none;padding:0;cursor:pointer"><i style="background:${bcol(b.title)}"></i>${esc(b.title)}</button>` : ""}<p>${esc(d.t)}</p></div></div>`; });
+  $("dyList").innerHTML = h || '<div class="bkempty">아직 감상이 없습니다. 위에 오늘의 감상을 남겨 보세요.</div>'; }
+function openBook(id){ const b = id ? bookById(id) : null, v = b || { title: "", author: "", pub: "", status: "reading", start: today(), end: "", rating: 0, tags: "", cover: "", take: "", quotes: [] }, dl = $("bookDlg");
+  $("bookDlgIn").innerHTML = `<div class="bdh">${coverHTML(v.title ? v : { title: "새 책", author: "", cover: "" })}<div class="bform">
+    <label class="f full">제목<input id="bfT" value="${esc(v.title)}" placeholder="책 제목"></label><label class="f">저자<input id="bfA" value="${esc(v.author)}"></label><label class="f">출판사<input id="bfP" value="${esc(v.pub)}"></label>
+    <label class="f">상태<select id="bfS">${Object.entries(BST).map(([k, n]) => `<option value="${k}" ${v.status === k ? "selected" : ""}>${n}</option>`).join("")}</select></label><label class="f">별점<span class="rate" id="bfR" data-v="${v.rating}">${[1, 2, 3, 4, 5].map(n => `<button type="button" data-r="${n}" class="${n <= v.rating ? "on" : ""}" aria-label="${n}점">★</button>`).join("")}</span></label>
+    <label class="f">읽기 시작<input type="date" id="bfD1" value="${esc(v.start)}"></label><label class="f">다 읽은 날<input type="date" id="bfD2" value="${esc(v.end)}"></label>
+    <label class="f full">태그 (쉼표로)<input id="bfG" value="${esc(v.tags)}" placeholder="자산배분, 채권, 경기순환"></label><label class="f full">표지 이미지 주소 (선택)<input id="bfC" value="${esc(v.cover)}" placeholder="https://… 비워 두면 색 표지"></label>
+    <label class="f full">투자에 적용할 점<textarea id="bfK" rows="3" placeholder="이 책에서 얻은 원칙, 내 포트폴리오에 바꿀 점">${esc(v.take)}</textarea></label></div></div>
+    ${b ? `<div class="bsec"><h3>마음에 남은 문장</h3><div class="addq"><label class="f">문장<textarea id="bqT" rows="2" placeholder="밑줄 그은 문장을 옮겨 적으세요"></textarea></label><label class="f">쪽<input id="bqP" inputmode="numeric" placeholder="p."></label><button class="a" id="bqAdd">카드 만들기</button></div><div class="bql">${b.quotes.slice().reverse().map(q => qcardHTML(q, b, true)).join("")}</div></div>
+    <div class="bsec"><h3>이 책의 감상</h3><div class="addq"><label class="f">감상<textarea id="bdT" rows="2" placeholder="오늘 읽은 부분에 대한 생각"></textarea></label><label class="f">날짜<input type="date" id="bdD" value="${today()}"></label><button class="a" id="bdAdd">남기기</button></div>
+      ${(S.diary || []).filter(d => d.bid === b.id).sort((x, y) => y.d.localeCompare(x.d)).map(d => `<div class="dent"><div class="dday"><b>${+d.d.slice(8)}</b><span>${d.d.slice(0, 7).replace("-", ".")}</span></div><div class="dbody"><p>${esc(d.t)}</p></div></div>`).join("")}</div>` : `<p class="note" style="margin-top:14px">저장한 뒤 다시 열면 문장 카드와 감상을 남길 수 있습니다.</p>`}
+    <div class="bfoot">${b ? `<button class="x" id="bfDel" style="color:var(--warn)">책 삭제</button>` : "<span></span>"}<span class="row" style="gap:8px"><button class="g" id="bfClose">닫기</button><button class="a" id="bfSave">${b ? "저장" : "서재에 추가"}</button></span></div>`;
+  dl.dataset.id = id || ""; if (!dl.open) dl.showModal(); setTimeout(() => (b ? null : $("bfT"))?.focus(), 50); }
+$("bookDlg").addEventListener("click", e => { const dl = $("bookDlg"), id = dl.dataset.id, b = id ? bookById(id) : null;
+  if (e.target === dl || e.target.closest("#bfClose")) { dl.close(); return; }
+  const r = e.target.closest("[data-r]"); if (r) { const n = +r.dataset.r, box = $("bfR"), cur = +box.dataset.v; box.dataset.v = cur === n ? 0 : n; box.querySelectorAll("button").forEach(x => x.classList.toggle("on", +x.dataset.r <= +box.dataset.v)); return; }
+  if (e.target.closest("#bfSave")) { const t = $("bfT").value.trim(); if (!t) { toast("제목을 넣으세요"); $("bfT").focus(); return; }
+    const o = b || { id: uid(), quotes: [], at: new Date().toISOString() }; Object.assign(o, { title: t, author: $("bfA").value.trim(), pub: $("bfP").value.trim(), status: $("bfS").value, rating: +$("bfR").dataset.v || 0, start: $("bfD1").value, end: $("bfD2").value || ($("bfS").value === "done" && !(b && b.end) ? today() : $("bfD2").value), tags: $("bfG").value.trim(), cover: $("bfC").value.trim(), take: $("bfK").value.trim() });
+    if (!b) S.books.unshift(o); touch(); renderBooks(); if (b) { dl.close(); toast("저장했습니다"); } else { toast(`『${t}』을 서재에 넣었습니다`); openBook(o.id); } return; }
+  if (e.target.closest("#bqAdd") && b) { const t = $("bqT").value.trim(); if (!t) { toast("문장을 넣으세요"); return; } b.quotes.push({ id: uid(), t, p: $("bqP").value.trim(), th: b.quotes.length % QTH.length, at: new Date().toISOString() }); touch(); renderBooks(); openBook(id); toast("문장 카드를 만들었습니다"); return; }
+  if (e.target.closest("#bdAdd") && b) { const t = $("bdT").value.trim(); if (!t) { toast("감상을 적어 주세요"); return; } S.diary.push({ id: uid(), d: $("bdD").value || today(), t, bid: b.id }); touch(); renderBooks(); openBook(id); toast("감상을 남겼습니다"); return; }
+  const qc = e.target.closest(".qcard"); if (qc && b) { const q = b.quotes.find(x => x.id === qc.dataset.q); if (q) { q.th = (q.th + 1) % QTH.length; touch(); renderBooks(); openBook(id); } return; }
+  const del = e.target.closest("#bfDel"); if (del && b) { if (!confirmDel(del)) return; S.books = S.books.filter(x => x !== b); S.diary = S.diary.map(d => d.bid === b.id ? Object.assign(d, { bid: "" }) : d); touch(); dl.close(); renderBooks(); toast("책을 서재에서 지웠습니다 (감상은 남겨 둠)"); } });
+$("bkTab").addEventListener("click", e => { const x = e.target.closest("button"); if (!x) return; bkTab = x.dataset.v; renderBooks(); });
+$("bkSt").addEventListener("click", e => { const x = e.target.closest("button"); if (!x) return; bkSt = x.dataset.v; renderBooks(); });
+$("bkQ").addEventListener("input", renderBooks); $("bkCardBook").addEventListener("change", renderBooks);
+$("bkAdd").onclick = () => openBook(null);
+$("v-books").addEventListener("click", e => { const bk = e.target.closest("[data-bk]"); if (bk) { openBook(bk.dataset.bk); return; }
+  const png = e.target.closest("[data-qpng]"); if (png) { e.stopPropagation(); const qc = png.closest(".qcard"), b = bookById(qc.dataset.b), q = b && b.quotes.find(x => x.id === png.dataset.qpng); if (q) quotePNG(q, b); return; }
+  const qd = e.target.closest("[data-qdel]"); if (qd) { e.stopPropagation(); if (!confirmDel(qd)) return; const qc = qd.closest(".qcard"), b = bookById(qc.dataset.b); if (b) { b.quotes = b.quotes.filter(x => x.id !== qd.dataset.qdel); touch(); renderBooks(); } return; }
+  const qc = e.target.closest("#qGrid .qcard"); if (qc) { const b = bookById(qc.dataset.b), q = b && b.quotes.find(x => x.id === qc.dataset.q); if (q) { q.th = (q.th + 1) % QTH.length; touch(); renderBooks(); } return; }
+  const dd = e.target.closest("[data-dydel]"); if (dd) { if (!confirmDel(dd)) return; S.diary = S.diary.filter(x => x.id !== dd.dataset.dydel); touch(); renderBooks(); } });
+$("dyAdd").onclick = () => { const t = $("dyText").value.trim(); if (!t) { toast("감상을 적어 주세요"); return; } S.diary.push({ id: uid(), d: $("dyDate").value || today(), t, bid: $("dyBook").value }); $("dyText").value = ""; touch(); renderBooks(); toast("감상을 남겼습니다"); };
+function quotePNG(q, b){ // 문장 카드를 1080×1350 PNG로
+  const th = QTH[q.th % QTH.length], W = 1080, H = 1350, cv = document.createElement("canvas"); cv.width = W; cv.height = H; const g = cv.getContext("2d");
+  const gr = g.createLinearGradient(0, 0, W * .6, H); gr.addColorStop(0, th.a); gr.addColorStop(1, th.b); g.fillStyle = gr; g.fillRect(0, 0, W, H);
+  const serif = '"Noto Serif KR", "Nanum Myeongjo", serif'; g.fillStyle = th.ac; g.globalAlpha = .45; g.font = `600 220px ${serif}`; g.fillText("“", 90, 300); g.globalAlpha = 1;
+  let fs = 58; const maxW = W - 220, wrap = sz => { g.font = `400 ${sz}px ${serif}`; const out = []; String(q.t).split("\n").forEach(par => { let line = ""; for (const w of par.split(/(\s+)/)) { const test = line + w; if (g.measureText(test).width <= maxW) { line = test; continue; } if (line.trim()) out.push(line.trim()); line = ""; for (const ch of w.trimStart()) { if (g.measureText(line + ch).width > maxW) { out.push(line); line = ch; } else line += ch; } } if (line.trim() || !par) out.push(line.trim()); }); return out; };
+  let lines = wrap(fs); while (lines.length * fs * 1.7 > H - 560 && fs > 30) { fs -= 4; lines = wrap(fs); }
+  g.fillStyle = th.fg; g.font = `400 ${fs}px ${serif}`; const top = 360 + Math.max(0, (H - 620 - lines.length * fs * 1.7) / 2); lines.forEach((l, i) => g.fillText(l, 110, top + i * fs * 1.7));
+  g.fillStyle = th.ac; g.fillRect(110, H - 250, 60, 4); g.fillStyle = th.fg; g.font = `600 40px ${serif}`; g.fillText(b.title.length > 24 ? b.title.slice(0, 23) + "…" : b.title, 110, H - 180);
+  g.globalAlpha = .75; g.font = `400 32px "Pretendard Variable", sans-serif`; g.fillText([b.author, q.p ? "p." + q.p : ""].filter(Boolean).join(" · "), 110, H - 128); g.font = `600 26px "Pretendard Variable", sans-serif`; g.textAlign = "right"; g.fillText("BOOKTRACK", W - 100, H - 128); g.globalAlpha = 1;
+  cv.toBlob(bl => { const a = document.createElement("a"); a.href = URL.createObjectURL(bl); a.download = `문장카드_${b.title.replace(/[\\/:*?"<>|]/g, "")}_${q.p || "카드"}.png`; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000); toast("문장 카드 이미지를 저장했습니다"); }, "image/png"); }
 /* ---------- 경기 보조지표: 선행지수 순환변동치 · 일평균 수출액 ---------- */
 const MACRO = { cli: { n: "선행지수 순환변동치", u: "p", src: "https://kosis.kr/visual/economyBoard/economyDash.do", srcN: "KOSIS 경제상황판", when: "매달 말 「산업활동동향」(국가데이터처)" },
   exp: { n: "일평균 수출액", u: "억 달러", src: "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c", srcN: "산업통상부 수출입동향", when: "매달 1일 「수출입동향」, 10·20일 관세청 잠정치" } };
@@ -1113,8 +1184,8 @@ $("fxSet").onclick = () => { const v = +$("fxIn").value; if (!(v > 100)) { toast
 $("debugBtn").onclick = () => { const d = $("priceDebug"); d.hidden = !d.hidden; d.textContent = (S.priceDebug && S.priceDebug.length) ? "구글 시트가 돌려준 값 (종목코드 → 현재가 통화)\n" + S.priceDebug.join("\n") : "아직 받아 온 기록이 없습니다. ‘시세 갱신’을 먼저 누르세요."; };
 
 /* ---------- 탭 ---------- */
-const VIEWS = ["rebalance", "holdings", "returns", "charts", "signals", "targets"];
-function route(){ const h = location.hash.slice(1), v = VIEWS.includes(h) ? h : "rebalance"; VIEWS.forEach(x => $("v-" + x).classList.toggle("on", x === v)); document.querySelectorAll("#nav a, #tabs a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + v)); window.scrollTo({ top: 0 }); if (v === "returns") requestAnimationFrame(lineDraw); if (v === "charts") requestAnimationFrame(() => renderCharts(calc())); if (v === "signals") { requestAnimationFrame(renderSignals); if (token && (!S.mom || Date.now() - S.mom.at > 12 * 3600e3)) refreshMomentum(false); } }
+const VIEWS = ["rebalance", "holdings", "returns", "charts", "signals", "books", "targets"];
+function route(){ const h = location.hash.slice(1), v = VIEWS.includes(h) ? h : "rebalance"; VIEWS.forEach(x => $("v-" + x).classList.toggle("on", x === v)); document.body.classList.toggle("vbooks", v === "books"); document.querySelectorAll("#nav a, #tabs a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + v)); window.scrollTo({ top: 0 }); if (v === "returns") requestAnimationFrame(lineDraw); if (v === "charts") requestAnimationFrame(() => renderCharts(calc())); if (v === "books") renderBooks(); if (v === "signals") { requestAnimationFrame(renderSignals); if (token && (!S.mom || Date.now() - S.mom.at > 12 * 3600e3)) refreshMomentum(false); } }
 addEventListener("hashchange", route);
 
 $("appVer").textContent = "앱 " + APP_VERSION;
