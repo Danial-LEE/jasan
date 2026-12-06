@@ -1,0 +1,218 @@
+{
+ "updated": "2026-12-06",
+ "note": "AI 주식 비서용 종목 목록 (보유 금액 순서, 금액은 넣지 않음)",
+ "items": [
+  {
+   "code": "NASDAQ:QQQM",
+   "name": "INVESCO NASDAQ 100"
+  },
+  {
+   "code": "KRX:442570",
+   "name": "RISE TDF2050액티브 적격"
+  },
+  {
+   "code": "KRX:0072R0",
+   "name": "TIGER KRX금현물"
+  },
+  {
+   "code": "KRX:426030",
+   "name": "TIME 미국나스닥100액브"
+  },
+  {
+   "code": "KRX:459580",
+   "name": "KODEX CD금리액티브(합성)"
+  },
+  {
+   "code": "KRX:456610",
+   "name": "TIGER 미국달러SOFR금리액티브(합성)"
+  },
+  {
+   "code": "KRX:161510",
+   "name": "PLUS 고배당주"
+  },
+  {
+   "code": "KRX:133690",
+   "name": "TIGER 미국나스닥100"
+  },
+  {
+   "code": "KRX:396500",
+   "name": "TIGER 반도체TOP10"
+  },
+  {
+   "code": "KRX:0177N0",
+   "name": "KODEX 삼성전자SK하이닉스채권혼합50"
+  },
+  {
+   "code": "KRX:0183J0",
+   "name": "TIGER 미국우주테크"
+  },
+  {
+   "code": "NASDAQ:GOOG",
+   "name": "알파벳 C"
+  },
+  {
+   "code": "KRX:453850",
+   "name": "ACE 미국30년국채액티브(H)"
+  },
+  {
+   "code": "NASDAQ:NVDA",
+   "name": "엔비디아"
+  },
+  {
+   "code": "KRX:0167A0",
+   "name": "SOL AI반도체TOP2플러스"
+  },
+  {
+   "code": "NASDAQ:AMD",
+   "name": "Advanced Micro Devices Inc"
+  },
+  {
+   "code": "KRX:0041E0",
+   "name": "KODEX 미국S&P500엑티브"
+  },
+  {
+   "code": "KRX:449170",
+   "name": "TIGER KOFR금리액티브(합성)"
+  },
+  {
+   "code": "KRX:438080",
+   "name": "ACE S&P500미국채혼합50액티브"
+  },
+  {
+   "code": "KRX:411060",
+   "name": "ACE KRX금현물"
+  },
+  {
+   "code": "KRX:0204D0",
+   "name": "KODEX 현대차로보틱스맬류체인TOP3플러스"
+  },
+  {
+   "code": "KRX:360750",
+   "name": "TIGER 미국S&P500"
+  },
+  {
+   "code": "NYSE:BWXT",
+   "name": "BWX 테크놀로지스"
+  },
+  {
+   "code": "NASDAQ:MRVL",
+   "name": "마벨 테크놀로지 그룹"
+  },
+  {
+   "code": "NYSE:FCX",
+   "name": "프리포트 맥모란"
+  },
+  {
+   "code": "NYSE:LHX",
+   "name": "L3 해리스 테크놀로지스"
+  },
+  {
+   "code": "NYSE:GLW",
+   "name": "코닝"
+  },
+  {
+   "code": "KOSDAQ:376270",
+   "name": "HEM파마"
+  },
+  {
+   "code": "KRX:292150",
+   "name": "TIGER 코리아Top 10"
+  },
+  {
+   "code": "NYSE:CCJ",
+   "name": "카메코"
+  },
+  {
+   "code": "KRX:471230",
+   "name": "KODEX 국고채10년액티브"
+  },
+  {
+   "code": "NASDAQ:AVGO",
+   "name": "브로드컴"
+  },
+  {
+   "code": "NASDAQ:RMBS",
+   "name": "램버스"
+  },
+  {
+   "code": "KRX:005930",
+   "name": "삼성전자"
+  },
+  {
+   "code": "KRX:0138Y0",
+   "name": "PLUS 금채권혼합"
+  },
+  {
+   "code": "KRX:352540",
+   "name": "KODEX 일본부동산리츠(H)"
+  },
+  {
+   "code": "KRX:487240",
+   "name": "KODEX AI 전력핵심설비"
+  },
+  {
+   "code": "KRX:446720",
+   "name": "SOL 미국배당다운존스"
+  },
+  {
+   "code": "KRX:005380",
+   "name": "현대차"
+  },
+  {
+   "code": "NASDAQ:ALAB",
+   "name": "아스테스 랩스"
+  },
+  {
+   "code": "NYSE:VRT",
+   "name": "버티브 홀딩스"
+  },
+  {
+   "code": "NYSE:IONQ",
+   "name": "아이온큐"
+  },
+  {
+   "code": "NASDAQ:PLUG",
+   "name": "플러그 파워"
+  },
+  {
+   "code": "KRX:455030",
+   "name": "KODEX 미국달러SOFR금리액티브(합성)"
+  },
+  {
+   "code": "KRX:439870",
+   "name": "KODEX 국고채30년액티브"
+  },
+  {
+   "code": "KRX:195980",
+   "name": "PLUS 신흥국MSCI(합성H)"
+  },
+  {
+   "code": "NYSE:SGOV",
+   "name": "ISHARES 0-3TREASURY BOND"
+  },
+  {
+   "code": "NASDAQ:AUR",
+   "name": "오로라 이노베이션"
+  },
+  {
+   "code": "KRX:329200",
+   "name": "TIGER 리츠부동산인프라"
+  },
+  {
+   "code": "NASDAQ:RGTI",
+   "name": "리케티 컴퓨팅"
+  },
+  {
+   "code": "NYSE:SMR",
+   "name": "뉴스케일 파워"
+  },
+  {
+   "code": "NASDAQ:QS",
+   "name": "퀀텀스케이프"
+  },
+  {
+   "code": "KRX:0273T0",
+   "name": "TIGER 미국3개지수액티브"
+  }
+ ]
+}
