@@ -97,6 +97,7 @@ window.JASAN_DEFAULTS = {
      p(담을 계좌): tax=절세계좌(ISA·연금저축·IRP) · pen=연금저축·IRP · isa=ISA · broker=일반(위탁) · cma=CMA·위탁
      items: [종목코드, 이름, 메모, 사는 곳(증권사)]  · tags: 묶음에 붙는 작은 표시  — 종목코드가 있으면 모멘텀(3개월·12개월)을 계산해 순위를 매깁니다.
      국내 6자리 코드는 그대로, 미국 종목은 "NYSEARCA:VOO"처럼 거래소를 붙여 적습니다. 자유롭게 고치세요. */
+  GITHUB_REPO: "",   // AI 주식 비서: 비워 두면 앱 주소(아이디.github.io/저장소)에서 자동으로 찾음. 예: "Danial-LEE/jasan"
   MOMENTUM_BENCH: { KRW: "KRX:069500", USD: "NYSEARCA:SPY" },   // 상대강도 기준: KODEX 200, S&P500(SPY)
   REC: {
     cash: [

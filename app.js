@@ -13,7 +13,7 @@ const CONFIG = window.JASAN_CONFIG || {};
 const ROLES = SET.ROLES, RK = ROLES.map(r => r.k), RM = Object.fromEntries(ROLES.map(r => [r.k, r]));
 const ACCTS = SET.ACCOUNTS, TAXADV = ["ISA", "연금저축", "IRP", "DC/DB"];
 const DEF = SET.PRESETS[SET.DEFAULT_PRESET] ? SET.DEFAULT_PRESET : Object.keys(SET.PRESETS)[0];
-const APP_VERSION = "v24"; // 화면 위에 표시되는 앱 버전. 업데이트가 반영됐는지 확인용
+const APP_VERSION = "v25"; // 화면 위에 표시되는 앱 버전. 업데이트가 반영됐는지 확인용
 const LS = "jasan-v1", FILE = "자산관리_데이터.json";
 const DRIVE = "https://www.googleapis.com/drive/v3", UPLOAD = "https://www.googleapis.com/upload/drive/v3", SHEETS = "https://sheets.googleapis.com/v4/spreadsheets";
 const REFRESH_MIN = Math.max(3, +SET.PRICE_REFRESH_MINUTES || 10);
@@ -1000,6 +1000,39 @@ function renderSignals(){ if (!$("recWrap")) return; segSet("momSet", momSet);
       <div class="sgbody"${open ? "" : " hidden"}><table class="rt"><thead><tr><th>순위</th><th>종목</th><th>사는 곳</th><th class="n">3개월</th><th class="n">12개월</th><th>모멘텀</th><th>보유</th></tr></thead><tbody>${body}${oBody}</tbody></table></div></div>`; }).join("");
   renderMacro();
   const n = $("recWrap").querySelectorAll(".sgrp").length, no = $("recWrap").querySelectorAll(".sgrp.open").length; $("sigFold").textContent = no ? "모두 접기" : "모두 펼치기"; $("sigFold").hidden = !n; }
+/* ---------- AI 주식 비서: GitHub Actions가 만든 data/briefing.json을 읽어 보여 줌 ---------- */
+const AI_WORKFLOW = "name: AI 주식 비서 브리핑\non:\n  schedule:\n    - cron: \"52 22 * * 0-4\"   # 평일 오전 7시 52분(한국 시간)\n    - cron: \"37 7 * * 1-5\"    # 평일 오후 4시 37분(한국 시간, 장 마감 뒤)\n  workflow_dispatch: {}\npermissions:\n  contents: write\nconcurrency:\n  group: ai-briefing\n  cancel-in-progress: true\njobs:\n  brief:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: actions/setup-python@v5\n        with:\n          python-version: \"3.12\"\n      - name: 라이브러리 설치\n        run: pip install pykrx yfinance requests deep-translator\n      - name: 시세·뉴스·브리핑 만들기\n        run: python scripts/ai_briefing.py\n        env:\n          NAVER_HUB_ID: ${{ secrets.NAVER_HUB_ID }}\n          NAVER_HUB_SECRET: ${{ secrets.NAVER_HUB_SECRET }}\n          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}\n          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}\n          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}\n      - name: 결과 저장\n        run: |\n          git config user.name \"github-actions[bot]\"\n          git config user.email \"41898282+github-actions[bot]@users.noreply.github.com\"\n          git add data/briefing.json\n          git diff --staged --quiet || (git commit -m \"AI 브리핑 $(TZ=Asia/Seoul date +%F_%H%M)\" && git push)\n";
+let AI = null, aiAt = 0;
+function ghRepo(){ if (SET.GITHUB_REPO) return SET.GITHUB_REPO; const m = location.hostname.match(/^([^.]+)\.github\.io$/); if (!m) return ""; const seg = location.pathname.split("/").filter(Boolean)[0]; return m[1] + "/" + (seg && !/\.html?$/.test(seg) ? seg : m[1] + ".github.io"); }
+function aiWatchlist(){ const g = securities(S.holdings.filter(h => h.code && !/^CASH:/.test(h.code) && !isCash(h))).sort((a, b) => b.value - a.value);
+  return JSON.stringify({ updated: today(), note: "AI 주식 비서용 종목 목록 (보유 금액 순서, 금액은 넣지 않음)", items: g.map(x => ({ code: x.rows[0].code, name: x.name || x.rows[0].code })) }, null, 1); }
+async function loadAI(force){ if (!force && AI && Date.now() - aiAt < 60e3) { renderAI(); return; }
+  try { const r = await fetch("data/briefing.json?t=" + Date.now(), { cache: "no-store" }); AI = r.ok ? await r.json() : null; } catch (e) { AI = null; }
+  aiAt = Date.now(); renderAI(); }
+function aiBriefHTML(t){ const L = String(t || "").split(/\n+/).map(x => x.trim()).filter(Boolean); let h = "", inUl = false;
+  L.forEach((x, i) => { if (/^##\s*/.test(x)) { if (inUl) { h += "</ul>"; inUl = false; } h += `<h4>${esc(x.replace(/^##\s*/, ""))}</h4>`; }
+    else if (/^[-•*]\s+/.test(x)) { if (!inUl) { h += "<ul>"; inUl = true; } h += `<li>${esc(x.replace(/^[-•*]\s+/, ""))}</li>`; }
+    else { if (inUl) { h += "</ul>"; inUl = false; } h += i === 0 ? `<p class="lead">${esc(x)}</p>` : /투자 판단/.test(x) ? `<p class="foot">${esc(x)}</p>` : `<p>${esc(x)}</p>`; } });
+  return h + (inUl ? "</ul>" : ""); }
+function renderAI(){ if (!$("aiBrief")) return; const repo = ghRepo(), gh = repo ? "https://github.com/" + repo : "";
+  $("aiRun").href = gh ? gh + "/actions/workflows/ai-briefing.yml" : "#"; $("aiSecrets").href = gh ? gh + "/settings/secrets/actions" : "#";
+  $("aiWf").href = gh ? `${gh}/new/main?filename=${encodeURIComponent(".github/workflows/ai-briefing.yml")}&value=${encodeURIComponent(AI_WORKFLOW)}` : "#";
+  const wl = aiWatchlist(); $("aiWlPre").textContent = wl; $("aiWlNew").href = gh ? `${gh}/new/main?filename=watchlist.json&value=${encodeURIComponent(wl)}` : "#"; $("aiWlEdit").href = gh ? gh + "/edit/main/watchlist.json" : "#";
+  if (!AI) { $("aiMeta").textContent = "아직 브리핑이 없습니다 · 아래 ‘처음 설정’을 따라 한 번만 준비하면 매일 자동으로 만들어집니다"; $("aiBrief").innerHTML = '<div class="aiempty">브리핑 파일(data/briefing.json)을 찾지 못했습니다.<br>설정을 마치고 ‘지금 실행’으로 한 번 돌리면 이 자리에 오늘의 브리핑이 나옵니다.</div>';
+    ["aiKr", "aiUs"].forEach(id => $(id).innerHTML = '<div class="aiempty">브리핑을 만들면 오늘자 기사 3개가 나옵니다.</div>'); $("aiPx").innerHTML = '<tr><td colspan="6" class="aiempty">시세 없음</td></tr>'; $("aiSetup").open = true; return; }
+  const at = new Date(AI.at), old = (Date.now() - at) / 36e5;
+  $("aiMeta").innerHTML = `${at.toLocaleString("ko-KR", { month: "long", day: "numeric", weekday: "short", hour: "2-digit", minute: "2-digit" })} 기준 · 종목 ${AI.count || 0}개 · 국내 ${(AI.news.kr || []).length} · 해외 ${(AI.news.us || []).length}${old > 30 ? ' · <b style="color:var(--warn)">하루 넘게 갱신되지 않음</b>' : ""}`;
+  $("aiBrief").innerHTML = aiBriefHTML(AI.briefing && AI.briefing.text) + `<span class="by">${AI.briefing && AI.briefing.by === "claude" ? "Claude 작성" : "자동 정리"}</span>`;
+  const nhtml = (L, en) => L && L.length ? L.map(a => `<a class="ainews" href="${esc(a.link || "#")}" target="_blank" rel="noopener"><div class="tg"><b>${esc(a.stock)}</b>${esc(a.source || "")}${a.at ? " · " + new Date(a.at).toLocaleTimeString("ko-KR", { hour: "2-digit", minute: "2-digit" }) : ""}${a.today === false ? " · 어제" : ""}</div><h3>${esc(en ? (a.title_ko || a.title) : a.title)}</h3>${en && a.title_ko ? `<div class="orig">${esc(a.title)}</div>` : ""}${(en ? (a.summary_ko || a.summary) : a.summary) ? `<p>${esc(en ? (a.summary_ko || a.summary) : a.summary)}</p>` : ""}</a>`).join("") : '<div class="aiempty">오늘자 관련 기사가 없습니다.</div>';
+  $("aiKr").innerHTML = nhtml(AI.news.kr, false); $("aiUs").innerHTML = nhtml(AI.news.us, true);
+  const P = Object.entries(AI.prices || {}); $("aiPx").innerHTML = P.length ? P.map(([code, x]) => { const h = S.holdings.find(y => y.code && codeBase(y.code) === codeBase(code)), d = h && h.price ? (x.price / h.price - 1) * 100 : null;
+      return `<tr><td><div class="nm">${logo(code, x.name, h ? h.role : "kr")}<div>${esc(x.name)}<small>${esc(codeBase(code))}</small></div></div></td><td class="n">${x.cur === "USD" ? "$" + (+x.price).toLocaleString(undefined, { maximumFractionDigits: 2 }) : (+x.price).toLocaleString() + "원"}</td><td class="n">${x.chg == null ? "—" : pp(x.chg / 100)}</td><td>${esc(x.date || "")}</td><td><span class="tg2">${esc(x.src || "")}</span></td><td class="n">${d == null ? '<span class="dim">—</span>' : Math.abs(d) < .05 ? '<span class="dim">같음</span>' : `<span class="${cls(d)}">${d > 0 ? "+" : "−"}${Math.abs(d).toFixed(2)}%</span>`}</td></tr>`; }).join("") : '<tr><td colspan="6" class="aiempty">시세를 받지 못했습니다</td></tr>';
+  $("aiSetup").open = false; }
+$("aiReload").onclick = () => { loadAI(true); toast("브리핑을 다시 불러왔습니다"); };
+$("aiWlCopy").onclick = async () => { try { await navigator.clipboard.writeText(aiWatchlist()); toast("종목 목록을 복사했습니다 · GitHub의 watchlist.json에 붙여 넣으세요"); } catch (e) { toast("복사하지 못했습니다 · 아래 내용을 직접 선택해 복사하세요"); } };
+$("aiApply").onclick = () => { if (!AI || !AI.prices) { toast("적용할 시세가 없습니다"); return; } let n = 0;
+  S.holdings.forEach(h => { if (!h.code || !isAuto(h)) return; const k = Object.keys(AI.prices).find(c => codeBase(c) === codeBase(h.code)); if (!k) return; const x = AI.prices[k]; h.price = x.price; if (x.cur === "USD") h.cur = "USD"; reval(h); n++; });
+  if (!n) { toast("수량이 있는 같은 종목이 없어 적용할 곳이 없습니다"); return; } touch(); renderAll(); renderAI(); toast(`${n}개 종목의 평가금액을 브리핑 시세로 바꿨습니다`); };
 /* ---------- 북트랙: 내 서재 · 문장 카드 · 다이어리 ---------- */
 const BST = { reading: "읽는 중", done: "완독", want: "읽을 책", stop: "중단" };
 const BCOL = ["#1f3a5f", "#2f6f57", "#8a3b2e", "#5b3f7a", "#a06a1d", "#22646e", "#4a5568", "#7a2840"];
@@ -1184,8 +1217,8 @@ $("fxSet").onclick = () => { const v = +$("fxIn").value; if (!(v > 100)) { toast
 $("debugBtn").onclick = () => { const d = $("priceDebug"); d.hidden = !d.hidden; d.textContent = (S.priceDebug && S.priceDebug.length) ? "구글 시트가 돌려준 값 (종목코드 → 현재가 통화)\n" + S.priceDebug.join("\n") : "아직 받아 온 기록이 없습니다. ‘시세 갱신’을 먼저 누르세요."; };
 
 /* ---------- 탭 ---------- */
-const VIEWS = ["rebalance", "holdings", "returns", "charts", "signals", "books", "targets"];
-function route(){ const h = location.hash.slice(1), v = VIEWS.includes(h) ? h : "rebalance"; VIEWS.forEach(x => $("v-" + x).classList.toggle("on", x === v)); document.body.classList.toggle("vbooks", v === "books"); document.querySelectorAll("#nav a, #tabs a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + v)); window.scrollTo({ top: 0 }); if (v === "returns") requestAnimationFrame(lineDraw); if (v === "charts") requestAnimationFrame(() => renderCharts(calc())); if (v === "books") renderBooks(); if (v === "signals") { requestAnimationFrame(renderSignals); if (token && (!S.mom || Date.now() - S.mom.at > 12 * 3600e3)) refreshMomentum(false); } }
+const VIEWS = ["rebalance", "holdings", "returns", "charts", "signals", "ai", "books", "targets"];
+function route(){ const h = location.hash.slice(1), v = VIEWS.includes(h) ? h : "rebalance"; VIEWS.forEach(x => $("v-" + x).classList.toggle("on", x === v)); document.body.classList.toggle("vbooks", v === "books" || v === "ai"); document.querySelectorAll("#nav a, #tabs a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + v)); window.scrollTo({ top: 0 }); if (v === "returns") requestAnimationFrame(lineDraw); if (v === "charts") requestAnimationFrame(() => renderCharts(calc())); if (v === "books") renderBooks(); if (v === "ai") loadAI(false); if (v === "signals") { requestAnimationFrame(renderSignals); if (token && (!S.mom || Date.now() - S.mom.at > 12 * 3600e3)) refreshMomentum(false); } }
 addEventListener("hashchange", route);
 
 $("appVer").textContent = "앱 " + APP_VERSION;

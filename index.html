@@ -132,6 +132,21 @@ button:disabled{opacity:.5;cursor:default}
 .rt .best{font-size:11px;font-weight:800;color:#fff;background:var(--acc);border-radius:5px;padding:1px 6px;margin-left:6px;white-space:nowrap}.lg0{flex:none;display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--soft);color:var(--mute);font-size:11px;font-weight:700}
 .hold{font-size:12px;color:var(--ink);white-space:nowrap}.hold.bad{color:var(--warn);font-weight:600}
 @media(max-width:600px){.qleg{grid-template-columns:minmax(0,1fr)}.mmap{min-height:280px}.sgb2{margin-left:22px;flex-basis:100%}.sgbody{padding:0 10px 8px}.rt thead{display:none}.rt tr{display:grid;grid-template-columns:1.6em 1fr 1fr;gap:4px 8px;padding:10px 4px;border-bottom:1px solid var(--line);align-items:center}.rt tr.bk{display:block;padding:12px 0 6px}.rt tr.bk td{display:block;padding:0;border:0}.rt td{border:0;padding:0}.rt td.rk{grid-row:1/5;align-self:start}.rt td:nth-child(2),.rt td:nth-child(3){grid-column:2/4}.rt td:nth-child(4){grid-column:2;text-align:left}.rt td:nth-child(5){grid-column:3;text-align:left}.rt td:nth-child(4)::before{content:"3개월 ";color:var(--faint);font-size:11px}.rt td:nth-child(5)::before{content:"12개월 ";color:var(--faint);font-size:11px}.rt td:nth-child(6){grid-column:2}.rt td:nth-child(7){grid-column:3}.rt tr.rtop td{background:none}.rt tr.rtop{background:color-mix(in srgb,var(--band) 45%,transparent);border-radius:8px}.rt .wh{max-width:none}}
+/* AI 주식 비서 (v25) */
+.aip{position:relative;overflow:hidden;border:1.5px solid color-mix(in srgb,#6b5bc4 35%,var(--line));background:linear-gradient(180deg,color-mix(in srgb,#6b5bc4 8%,var(--panel)) 0,var(--panel) 140px)}.aip::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,#6b5bc4,var(--acc))}
+.aihead{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:14px}.aihead h2{margin:0;font-size:19px}.aihead p{margin:3px 0 0;font-size:12.5px;color:var(--mute)}
+.aiic{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:11px;background:linear-gradient(135deg,#6b5bc4,var(--acc));color:#fff;font-size:18px}
+a.btn{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:0 14px;border-radius:8px;font-weight:600;font-size:14px;text-decoration:none;white-space:nowrap}a.btn.a{background:var(--acc);color:#fff}a.btn.g{border:1px solid var(--line);color:var(--ink);background:var(--panel)}
+.aibrief{font-size:15px;line-height:1.75}.aibrief .lead{font-size:17px;font-weight:700;margin:0 0 8px;letter-spacing:-.01em}.aibrief h4{margin:16px 0 4px;font-size:13px;color:var(--mute);letter-spacing:.02em}.aibrief ul{margin:0;padding-left:1.1em}.aibrief li{margin:3px 0}.aibrief .foot{font-size:12px;color:var(--faint);margin-top:12px}.aibrief .by{display:inline-block;font-size:11px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--soft);color:var(--mute);margin-left:6px;vertical-align:middle}
+.aigrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+.ainews{display:block;padding:12px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}.ainews:first-child{border-top:0;padding-top:2px}.ainews:hover h3{text-decoration:underline}
+.ainews .tg{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:11.5px;color:var(--faint);margin-bottom:4px}.ainews .tg b{font-size:11px;font-weight:700;padding:1px 7px;border-radius:5px;background:var(--band);color:var(--acc)}
+.ainews h3{margin:0 0 4px;font-size:15px;line-height:1.45;word-break:keep-all}.ainews .orig{font-size:12px;color:var(--faint);margin:0 0 4px}.ainews p{margin:0;font-size:13px;color:var(--mute);line-height:1.6;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.aiempty{padding:24px 10px;text-align:center;color:var(--mute);font-size:13.5px;line-height:1.7}
+.aisetup summary{cursor:pointer;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;list-style:none}.aisetup summary::before{content:"▸";color:var(--mute)}.aisetup[open] summary::before{content:"▾"}
+.aisteps{margin:14px 0 6px;padding-left:1.3em}.aisteps li{margin:0 0 16px}.aisteps p{margin:4px 0 8px;font-size:13px;color:var(--mute);line-height:1.6}.aisteps code{font-size:12px;background:var(--soft);padding:1px 5px;border-radius:4px}
+.aipre{max-height:160px;overflow:auto;background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:10px;font-size:12px;margin:10px 0 0;white-space:pre-wrap}
+@media(max-width:800px){.aigrid{grid-template-columns:minmax(0,1fr)}.aihead .row{margin-left:0!important;width:100%}}
 /* 북트랙 (v24) */
 body.vbooks #hero,body.vbooks #kpis,body.vbooks .insight,body.vbooks .pricebar,body.vbooks #offBar{display:none!important}
 .bdin textarea{min-height:0;height:auto;line-height:1.55}
@@ -313,6 +328,7 @@ table.hm.mh td{min-width:38px}table.hm tfoot th{color:var(--ink)}
     <a href="#returns"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg>수익 분석</a>
     <a href="#charts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3.5" y="3.5" width="8" height="10" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="6" rx="1.5"/><rect x="13.5" y="11.5" width="7" height="9" rx="1.5"/><rect x="3.5" y="15.5" width="8" height="5" rx="1.5"/></svg>분석 차트</a>
     <a href="#signals"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5h17"/><path d="M5 16l4.5-5 3.5 3 6-7"/><path d="M15 7h4v4"/></svg>보조지표</a>
+    <a href="#ai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8z"/><path d="M19 15l.8 1.9 1.9.8-1.9.8L19 20.4l-.8-1.9-1.9-.8 1.9-.8z"/></svg>AI 주식 비서</a>
     <a href="#books"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h12v15H6a2 2 0 0 0-2 2z"/><path d="M4 19.5A2 2 0 0 0 6 21.5h12"/><path d="M9 7h6"/></svg>북트랙</a>
     <a href="#targets"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 4v8l5.5 5.5"/></svg>목표 비율·설정</a>
   </nav>
@@ -329,7 +345,7 @@ table.hm.mh td{min-width:38px}table.hm tfoot th{color:var(--ink)}
   <div class="ttl"><h1>내 포트폴리오</h1><span class="badge">KRW</span></div>
   <div class="topr"><div class="acctwrap"><button class="acctbtn" id="acctBtn" aria-expanded="false" aria-controls="acctPop"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="10" rx="5"/><circle cx="16" cy="12" r="3" fill="currentColor"/></svg><span id="acctBtnTxt">분석 계좌 전체</span></button><div class="acctpop" id="acctPop" hidden></div></div><span class="chip" id="asOf">기준 —</span><span class="live" id="live"><i></i><span id="liveTxt">오프라인</span></span></div>
 </header>
-<nav id="tabs"><a href="#rebalance">리밸런싱</a><a href="#holdings">보유자산</a><a href="#returns">수익 분석</a><a href="#charts">분석 차트</a><a href="#signals">보조지표</a><a href="#books">북트랙</a><a href="#targets">목표 비율·설정</a></nav>
+<nav id="tabs"><a href="#rebalance">리밸런싱</a><a href="#holdings">보유자산</a><a href="#returns">수익 분석</a><a href="#charts">분석 차트</a><a href="#signals">보조지표</a><a href="#ai">AI 비서</a><a href="#books">북트랙</a><a href="#targets">목표 비율·설정</a></nav>
 
 <div class="content">
   <div class="offbar" id="offBar" hidden></div>
@@ -473,6 +489,31 @@ table.hm.mh td{min-width:38px}table.hm tfoot th{color:var(--ink)}
       </div>
     </div>
   </section>
+  <section class="view" id="v-ai">
+    <div class="panel aip">
+      <div class="aihead"><span class="aiic" aria-hidden="true">✦</span><div><h2>오늘의 포트폴리오 브리핑</h2><p id="aiMeta">브리핑을 불러오는 중…</p></div><span class="row" style="gap:8px;margin-left:auto"><button class="g" id="aiReload">새로고침</button><a class="btn g" id="aiRun" target="_blank" rel="noopener">지금 실행 ↗</a></span></div>
+      <div id="aiBrief" class="aibrief"></div>
+    </div>
+    <div class="aigrid">
+      <div class="panel"><div class="ph"><h2>국내 뉴스</h2><span class="note">네이버 뉴스 · 오늘자 3개</span></div><div id="aiKr"></div></div>
+      <div class="panel"><div class="ph"><h2>해외 뉴스</h2><span class="note">yfinance · 한국어 번역 · 오늘자 3개</span></div><div id="aiUs"></div></div>
+    </div>
+    <div class="panel" style="margin-top:14px">
+      <div class="ph"><h2>보유 종목 시세</h2><span class="row" style="gap:8px"><span class="note" id="aiPxNote">국내 pykrx(실패 시 yfinance) · 해외 yfinance</span><button class="g" id="aiApply">이 가격을 보유자산에 적용</button></span></div>
+      <div class="scroll"><table class="rt aipx"><thead><tr><th>종목</th><th class="n">가격</th><th class="n">등락률</th><th>기준일</th><th>출처</th><th class="n">앱 시세와 차이</th></tr></thead><tbody id="aiPx"></tbody></table></div>
+    </div>
+    <details class="panel aisetup" id="aiSetup" style="margin-top:14px">
+      <summary><b>처음 설정 · 종목 목록 갱신</b><span class="note">GitHub Actions가 매일 평일 오전 7시 52분·오후 4시 37분에 자동으로 만듭니다</span></summary>
+      <ol class="aisteps">
+        <li><b>워크플로 파일 만들기 (한 번만)</b><p>버튼을 누르면 GitHub에 파일 이름과 내용이 채워진 새 파일 화면이 열립니다. 아래 <em>Commit changes</em>만 누르세요.</p><a class="btn a" id="aiWf" target="_blank" rel="noopener">워크플로 파일 만들기 ↗</a></li>
+        <li><b>종목 목록 만들기 (보유 종목이 바뀔 때마다)</b><p>보유자산의 종목코드가 있는 종목을 목록으로 만듭니다. 금액은 넣지 않습니다. 처음엔 ‘새로 만들기’, 이미 있으면 ‘복사’ 후 ‘고치기’에 붙여 넣으세요.</p><span class="row" style="gap:8px;flex-wrap:wrap"><a class="btn a" id="aiWlNew" target="_blank" rel="noopener">watchlist.json 새로 만들기 ↗</a><button class="g" id="aiWlCopy">목록 복사</button><a class="btn g" id="aiWlEdit" target="_blank" rel="noopener">고치기 ↗</a></span><pre class="aipre" id="aiWlPre"></pre></li>
+        <li><b>네이버 뉴스 키 넣기</b><p>저장소 <em>Settings → Secrets and variables → Actions → New repository secret</em>에서 <code>NAVER_HUB_ID</code>, <code>NAVER_HUB_SECRET</code>를 넣습니다(기존 개발자센터 키는 <code>NAVER_CLIENT_ID</code>, <code>NAVER_CLIENT_SECRET</code>). 키가 없으면 구글 뉴스로 대신 가져옵니다.</p><a class="btn g" id="aiSecrets" target="_blank" rel="noopener">Secrets 설정 열기 ↗</a></li>
+        <li><b>(선택) Claude 브리핑</b><p><code>ANTHROPIC_API_KEY</code>를 넣으면 Claude가 브리핑 문장을 씁니다(사용량만큼 요금). 없으면 정해진 틀로 정리합니다.</p></li>
+        <li><b>첫 실행</b><p>‘지금 실행’ → <em>Run workflow</em>를 누르고 1~2분 뒤 이 화면에서 ‘새로고침’을 누르세요.</p></li>
+      </ol>
+      <p class="note">GitHub Pages 저장소는 공개라서 종목 목록과 브리핑도 누구나 볼 수 있습니다(보유 금액은 올라가지 않음).</p>
+    </details>
+  </section>
   <section class="view" id="v-books">
     <div class="kpis" id="bkKpis" style="margin-bottom:14px"></div>
     <div class="panel">
@@ -561,10 +602,10 @@ table.hm.mh td{min-width:38px}table.hm tfoot th{color:var(--ink)}
 /* 내 설정 파일(settings.js, config.js)에 오타가 있으면 알려 주기 위한 감시. 파일이 없어도 앱은 기본값으로 작동합니다. */
 window.__cfgErr = []; addEventListener("error", e => { const f = (e.filename || "").split("/").pop(); if (/^(settings|config)\.js/.test(f)) window.__cfgErr.push(f.split("?")[0]); }, true);
 </script>
-<script src="defaults.js?v=24"></script>
+<script src="defaults.js?v=25"></script>
 <script src="settings.js"></script>
 <script src="config.js"></script>
 <script src="https://accounts.google.com/gsi/client" async></script>
-<script src="app.js?v=24"></script>
+<script src="app.js?v=25"></script>
 </body>
 </html>
