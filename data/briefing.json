@@ -1,6 +1,6 @@
 {
- "at": "2026-12-06T14:28:50+09:00",
- "date": "2026-12-06",
+ "at": "2026-12-07T08:28:41+09:00",
+ "date": "2026-12-07",
  "count": 53,
  "prices": {
   "NASDAQ:QQQM": {
@@ -431,83 +431,83 @@
  "news": {
   "kr": [
    {
-    "title": "'삼전닉스로 노후 대비하자' 개미들 몰리더니…'깜짝 결과' [김연지의 연금빌드업] - 한국경제",
+    "title": "미국 금광주 일제히 올랐다…아이티센글로벌·엘컴텍 수혜 기대 - 핀포인트뉴스",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oWXFNVVNHMTZpeXh4ZjZxUFYtaDNWNVhDN3o4RmNYVXpKZy1jSGNxel92WGRaTFpHa1h3T3hTLUg2djVqNmRzVm1CbEdCeGRKb21rNnlsME8xQQ?oc=5",
-    "source": "한국경제",
-    "at": "2026-12-06T09:00:04+09:00",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EYnhaVXFDcjVKbTloSklGMkF0X1l3enBTT0VpaGc4MTZNZkFCMGxHUHlmMnU5VE9sMzJ0dGUzYVJlUVFHUm5YMzNIX0dfNk1RLTBYaUhPcDZFdXZMUG1CTWNWUXpTdE9MUFZjeHRMcUxEOTDSAXdBVV95cUxNUlVuWWxYTzNMOXdTRmpmd3ZSVlJyaW5tb04tV21LWmkzMDhpbWh0VS1CMTMwZ09jT1R6RGRWRDZzRXlGQW5obXdxdWVhaXVWVlJWTlFVWElOTTg4RzUzSnJPSFZGV1RlMGswakJPc1BId1NRcVBsUQ?oc=5",
+    "source": "핀포인트뉴스",
+    "at": "2026-12-07T07:21:38+09:00",
+    "via": "google-rss",
+    "stock": "TIGER KRX금현물",
+    "code": "KRX:0072R0",
+    "today": true
+   },
+   {
+    "title": "15만원 ETF 쪼개 살 순 없고…'1만원 지수 통합 ETF' 주목받는 이유[금알못] - 뉴시스",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mQ0pGWHpCRklmVDFZcXlpdlAtR2ZsVngtdkJpdmpnU29hUk1KdHBOeHdpZTJqdGVTTW9Fcm93cVlQS2pWWGhPYV9fRGItY081VEw0X3JFQ0RPVU9Zb1p0X9IBeEFVX3lxTE4xN1czR2dnOW0tWTBVYk5temF4Q1hmYng3cGtHUi05aGZ2Ym5CbGhTUGNfMTBNTEU0ZDdZN3A3bmllY29TazViM0xCY2xTMV9yaVR5Y0Vqa0N1bG1UZVhGc2Q1NEJHb2pEY1VrenQyeWZob0kzQUljZg?oc=5",
+    "source": "뉴시스",
+    "at": "2026-12-07T06:00:00+09:00",
     "via": "google-rss",
     "stock": "TIGER 미국나스닥100",
     "code": "KRX:133690",
     "today": true
    },
    {
-    "title": "\"슬슬 움직일까?\" '파킹형' ETF 자금, 국내외 지수 상품 '이동' - 연합뉴스",
+    "title": "코스피 반등에 ‘파킹 자금’ 국내외 지수 ETF로 [마켓시그널] - 서울경제",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxSjhwdjJFWHRmY05XZFhUQXlma1AxaGczM2dtd29BY2IyRW9QZEtjR3FzaVh4STRYVUxuY19lN3JRWEZWMmJ0YVJmN2RlUVBvajZRckMwOG50NXprSVdPc9IBYEFVX3lxTFBxSjhwdjJFWHRmY05XZFhUQXlma1AxaGczM2dtd29BY2IyRW9QZEtjR3FzaVh4STRYVUxuY19lN3JRWEZWMmJ0YVJmN2RlUVBvajZRckMwOG50NXprSVdPcw?oc=5",
-    "source": "연합뉴스",
-    "at": "2026-12-06T06:15:01+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVWVdmQWlBcm1COThtWWNGUGJJQi0xTnNBRWROMGlXTHY5VzB6dU1CN2gtcHV1eXFkOGcxVFdTVU1LMkR0MGZPdWxPWnNmc3JxeGfSAVNBVV95cUxOUEVwbEluNDdITGRTTFVsQUVfWmdoYlRVQ29VaWNtdWtPcFFvcUlIWDN6RmxqUGFoUmEtRGJQMmtmblpaUkRlOTAyWTVReHhLblFKRQ?oc=5",
+    "source": "서울경제",
+    "at": "2026-12-07T06:01:05+09:00",
     "via": "google-rss",
     "stock": "KODEX 미국S&P500엑티브",
     "code": "KRX:0041E0",
-    "today": true
-   },
-   {
-    "title": "코스피 반등에 파킹형 ETF 자금 이탈…급락장에 다시 안전자산 선호 - 산경투데이",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xajF1cUdGcjZrVDFMTnM2eGVENEMzYUtTOFlLV3ludU5IN2pJOGFxN1ZpSWJmN2hFNEJtWWcycXI4NEJSZHVES0ZJQ2FKR2lNOF9HaHNJQUFwSnJMWkwtTDlwTGJPaXpiQkFaYVdycGzSAXRBVV95cUxNTVd6M3kyUFdFa3FxNjc3Y254aXhfck9mX1c2OVlIM2pkTGtsSzl0T0kybXBiNllyRGRsSER0OHlCVE1WWUI0aHpIWDk0Y0o2XzRCUzkza0NyMjFkV1lUWms3XzE4UUgzVmMzTmxvQU4xaUo3Tg?oc=5",
-    "source": "산경투데이",
-    "at": "2026-12-06T10:30:17+09:00",
-    "via": "google-rss",
-    "stock": "TIGER 미국S&P500",
-    "code": "KRX:360750",
     "today": true
    }
   ],
   "us": [
    {
-    "title": "Apple, Google and Microsoft issue a rare warning on encryption",
-    "summary": "Eight tech giants, rivals on almost everything, just backed an urgent U.S. push to replace the encryption that guards your bank logins.",
-    "link": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption",
-    "source": "TheStreet",
-    "at": "2026-12-06T11:03:00+09:00",
+    "title": "1 Reason Alphabet Could Be the Best Quantum Computing Stock to Buy Before 2027",
+    "summary": "Google's quantum team keeps producing some of the field's biggest results, and the rest of Alphabet foots the bill.",
+    "link": "https://www.fool.com/investing/2026/12/06/1-reason-alphabet-could-be-the-best-quantum-computing-stock-to-buy-before-2027/",
+    "source": "Motley Fool",
+    "at": "2026-12-07T06:50:02+09:00",
     "via": "yfinance",
     "stock": "알파벳 C",
     "code": "NASDAQ:GOOG",
     "today": true,
-    "title_ko": "Apple, Google and Microsoft issue a rare warning on encryption",
-    "summary_ko": "Eight tech giants, rivals on almost everything, just backed an urgent U.S. push to replace the encryption that guards your bank logins."
+    "title_ko": "1 Reason Alphabet Could Be the Best Quantum Computing Stock to Buy Before 2027",
+    "summary_ko": "Google's quantum team keeps producing some of the field's biggest results, and the rest of Alphabet foots the bill."
    },
    {
-    "title": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day",
-    "summary": "Uncle Sam's portfolio swings like a meme-stock fund, and Nvidia would be by far his biggest bet.",
-    "link": "https://finance.yahoo.com/markets/article/a-us-government-stake-in-nvidia-would-cost-more-than-300-billion-chart-of-the-day-162754505.html",
-    "source": "Yahoo Finance",
-    "at": "2026-12-06T01:27:54+09:00",
+    "title": "Dow Jones Futures Rise With Nvidia In Focus. 23-Hour Trading Begins.",
+    "summary": "Futures opened with Nvidia accounting adding to stock market concerns. 23-hour trading starting Sunday night.",
+    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo",
+    "source": "Investor's Business Daily",
+    "at": "2026-12-07T08:26:55+09:00",
     "via": "yfinance",
     "stock": "엔비디아",
     "code": "NASDAQ:NVDA",
     "today": true,
-    "title_ko": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day",
-    "summary_ko": "Uncle Sam's portfolio swings like a meme-stock fund, and Nvidia would be by far his biggest bet."
+    "title_ko": "Dow Jones Futures Rise With Nvidia In Focus. 23-Hour Trading Begins.",
+    "summary_ko": "Futures opened with Nvidia accounting adding to stock market concerns. 23-hour trading starting Sunday night."
    },
    {
-    "title": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today",
-    "summary": "Nvidia looks too cheap at current levels.",
-    "link": "https://www.fool.com/investing/2026/12/05/amd-and-nvidia-are-2-of-the-leading-ai-chip-companies-here-s-the-one-i-d-invest-in-today/",
-    "source": "Motley Fool",
-    "at": "2026-12-06T08:15:02+09:00",
+    "title": "Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI",
+    "summary": "Key TakeawaysElon Musk said on Nov. 6 that Anthropic’s founders left OpenAI because they didn’t trust Sam Altman, and Anthropic CEO Dario Amodei has said much the same himself.",
+    "link": "https://www.tikr.com/blog/musk-says-anthropics-founders-left-openai-because-they-didnt-trust-sam-altman-for-good-reason-microsoft-backs-openai?ref=yahoofinance&tlnk=yf-261206-7vgq9qm8",
+    "source": "TIKR",
+    "at": "2026-12-07T06:05:18+09:00",
     "via": "yfinance",
     "stock": "Advanced Micro Devices Inc",
     "code": "NASDAQ:AMD",
     "today": true,
-    "title_ko": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today",
-    "summary_ko": "Nvidia looks too cheap at current levels."
+    "title_ko": "Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI",
+    "summary_ko": "Key TakeawaysElon Musk said on Nov. 6 that Anthropic’s founders left OpenAI because they didn’t trust Sam Altman, and Anthropic CEO Dario Amodei has said much the same himself."
    }
   ]
  },
  "briefing": {
-  "text": "12월 6일 브리핑 · 보유 53종목 중 상승 10, 하락 42\n## 시세\n- 상승: KODEX 국고채30년액티브 +1.0%, 오로라 이노베이션 +0.5%, 프리포트 맥모란 +0.5%\n- 하락: 리케티 컴퓨팅 -11.3%, 아이온큐 -10.5%, KODEX AI 전력핵심설비 -9.4%\n## 국내 뉴스\n- [TIGER 미국나스닥100] '삼전닉스로 노후 대비하자' 개미들 몰리더니…'깜짝 결과' [김연지의 연금빌드업] - 한국경제\n- [KODEX 미국S&P500엑티브] \"슬슬 움직일까?\" '파킹형' ETF 자금, 국내외 지수 상품 '이동' - 연합뉴스\n- [TIGER 미국S&P500] 코스피 반등에 파킹형 ETF 자금 이탈…급락장에 다시 안전자산 선호 - 산경투데이\n## 해외 뉴스\n- [알파벳 C] Apple, Google and Microsoft issue a rare warning on encryption — Eight tech giants, rivals on almost everything, just backed an urgent U.S.\n- [엔비디아] A US government stake in Nvidia would cost more than $300 billion: Chart of the Day — Uncle Sam's portfolio swings like a meme-stock fund, and Nvidia would be by far his bigges\n- [Advanced Micro Devices Inc] AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today — Nvidia looks too cheap at current levels.\n투자 판단은 본인 몫입니다.",
+  "text": "12월 7일 브리핑 · 보유 53종목 중 상승 10, 하락 42\n## 시세\n- 상승: KODEX 국고채30년액티브 +1.0%, 오로라 이노베이션 +0.5%, 프리포트 맥모란 +0.5%\n- 하락: 리케티 컴퓨팅 -11.3%, 아이온큐 -10.5%, KODEX AI 전력핵심설비 -9.4%\n## 국내 뉴스\n- [TIGER KRX금현물] 미국 금광주 일제히 올랐다…아이티센글로벌·엘컴텍 수혜 기대 - 핀포인트뉴스\n- [TIGER 미국나스닥100] 15만원 ETF 쪼개 살 순 없고…'1만원 지수 통합 ETF' 주목받는 이유[금알못] - 뉴시스\n- [KODEX 미국S&P500엑티브] 코스피 반등에 ‘파킹 자금’ 국내외 지수 ETF로 [마켓시그널] - 서울경제\n## 해외 뉴스\n- [알파벳 C] 1 Reason Alphabet Could Be the Best Quantum Computing Stock to Buy Before 2027 — Google's quantum team keeps producing some of the field's biggest results, and the rest of\n- [엔비디아] Dow Jones Futures Rise With Nvidia In Focus. 23-Hour Trading Begins. — Futures opened with Nvidia accounting adding to stock market concerns.\n- [Advanced Micro Devices Inc] Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI — Key TakeawaysElon Musk said on Nov.\n투자 판단은 본인 몫입니다.",
   "by": "template"
  },
  "log": [
