@@ -505,8 +505,8 @@ table.hm.mh td{min-width:38px}table.hm tfoot th{color:var(--ink)}
     <details class="panel aisetup" id="aiSetup" style="margin-top:14px">
       <summary><b>처음 설정 · 종목 목록 갱신</b><span class="note">GitHub Actions가 매일 평일 오전 7시 52분·오후 4시 37분에 자동으로 만듭니다</span></summary>
       <ol class="aisteps">
-        <li><b>워크플로 파일 만들기 (한 번만)</b><p>버튼을 누르면 GitHub에 파일 이름과 내용이 채워진 새 파일 화면이 열립니다. 아래 <em>Commit changes</em>만 누르세요.</p><a class="btn a" id="aiWf" target="_blank" rel="noopener">워크플로 파일 만들기 ↗</a></li>
-        <li><b>종목 목록 만들기 (보유 종목이 바뀔 때마다)</b><p>보유자산의 종목코드가 있는 종목을 목록으로 만듭니다. 금액은 넣지 않습니다. 처음엔 ‘새로 만들기’, 이미 있으면 ‘복사’ 후 ‘고치기’에 붙여 넣으세요.</p><span class="row" style="gap:8px;flex-wrap:wrap"><a class="btn a" id="aiWlNew" target="_blank" rel="noopener">watchlist.json 새로 만들기 ↗</a><button class="g" id="aiWlCopy">목록 복사</button><a class="btn g" id="aiWlEdit" target="_blank" rel="noopener">고치기 ↗</a></span><pre class="aipre" id="aiWlPre"></pre></li>
+        <li><b>워크플로 파일 만들기 (한 번만)</b><p>버튼을 누르면 <b>내용이 자동 복사</b>되고 파일 이름이 채워진 GitHub 새 파일 화면이 열립니다. 빈 편집 칸을 누르고 <em>Ctrl+V</em>(휴대폰은 길게 눌러 붙여넣기) → <em>Commit changes</em>.</p><a class="btn a" id="aiWf" target="_blank" rel="noopener">워크플로 파일 만들기 ↗</a></li>
+        <li><b>종목 목록 만들기 (보유 종목이 바뀔 때마다)</b><p>보유자산의 종목코드가 있는 종목을 목록으로 만듭니다. 금액은 넣지 않습니다. 버튼을 누르면 목록이 <b>자동 복사</b>되고 GitHub 화면이 열립니다. 처음엔 ‘새로 만들기’에서 붙여 넣고, 이미 있으면 ‘고치기’에서 기존 내용을 모두 지운 뒤(Ctrl+A) 붙여 넣으세요.</p><span class="row" style="gap:8px;flex-wrap:wrap"><a class="btn a" id="aiWlNew" target="_blank" rel="noopener">watchlist.json 새로 만들기 ↗</a><button class="g" id="aiWlCopy">목록 복사</button><a class="btn g" id="aiWlEdit" target="_blank" rel="noopener">고치기 ↗</a></span><pre class="aipre" id="aiWlPre"></pre></li>
         <li><b>네이버 뉴스 키 넣기</b><p>저장소 <em>Settings → Secrets and variables → Actions → New repository secret</em>에서 <code>NAVER_HUB_ID</code>, <code>NAVER_HUB_SECRET</code>를 넣습니다(기존 개발자센터 키는 <code>NAVER_CLIENT_ID</code>, <code>NAVER_CLIENT_SECRET</code>). 키가 없으면 구글 뉴스로 대신 가져옵니다.</p><a class="btn g" id="aiSecrets" target="_blank" rel="noopener">Secrets 설정 열기 ↗</a></li>
         <li><b>(선택) Claude 브리핑</b><p><code>ANTHROPIC_API_KEY</code>를 넣으면 Claude가 브리핑 문장을 씁니다(사용량만큼 요금). 없으면 정해진 틀로 정리합니다.</p></li>
         <li><b>첫 실행</b><p>‘지금 실행’ → <em>Run workflow</em>를 누르고 1~2분 뒤 이 화면에서 ‘새로고침’을 누르세요.</p></li>
@@ -602,10 +602,10 @@ table.hm.mh td{min-width:38px}table.hm tfoot th{color:var(--ink)}
 /* 내 설정 파일(settings.js, config.js)에 오타가 있으면 알려 주기 위한 감시. 파일이 없어도 앱은 기본값으로 작동합니다. */
 window.__cfgErr = []; addEventListener("error", e => { const f = (e.filename || "").split("/").pop(); if (/^(settings|config)\.js/.test(f)) window.__cfgErr.push(f.split("?")[0]); }, true);
 </script>
-<script src="defaults.js?v=25"></script>
+<script src="defaults.js?v=26"></script>
 <script src="settings.js"></script>
 <script src="config.js"></script>
 <script src="https://accounts.google.com/gsi/client" async></script>
-<script src="app.js?v=25"></script>
+<script src="app.js?v=26"></script>
 </body>
 </html>

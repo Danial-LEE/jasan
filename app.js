@@ -13,7 +13,7 @@ const CONFIG = window.JASAN_CONFIG || {};
 const ROLES = SET.ROLES, RK = ROLES.map(r => r.k), RM = Object.fromEntries(ROLES.map(r => [r.k, r]));
 const ACCTS = SET.ACCOUNTS, TAXADV = ["ISA", "연금저축", "IRP", "DC/DB"];
 const DEF = SET.PRESETS[SET.DEFAULT_PRESET] ? SET.DEFAULT_PRESET : Object.keys(SET.PRESETS)[0];
-const APP_VERSION = "v25"; // 화면 위에 표시되는 앱 버전. 업데이트가 반영됐는지 확인용
+const APP_VERSION = "v26"; // 화면 위에 표시되는 앱 버전. 업데이트가 반영됐는지 확인용
 const LS = "jasan-v1", FILE = "자산관리_데이터.json";
 const DRIVE = "https://www.googleapis.com/drive/v3", UPLOAD = "https://www.googleapis.com/upload/drive/v3", SHEETS = "https://sheets.googleapis.com/v4/spreadsheets";
 const REFRESH_MIN = Math.max(3, +SET.PRICE_REFRESH_MINUTES || 10);
@@ -1016,8 +1016,8 @@ function aiBriefHTML(t){ const L = String(t || "").split(/\n+/).map(x => x.trim(
   return h + (inUl ? "</ul>" : ""); }
 function renderAI(){ if (!$("aiBrief")) return; const repo = ghRepo(), gh = repo ? "https://github.com/" + repo : "";
   $("aiRun").href = gh ? gh + "/actions/workflows/ai-briefing.yml" : "#"; $("aiSecrets").href = gh ? gh + "/settings/secrets/actions" : "#";
-  $("aiWf").href = gh ? `${gh}/new/main?filename=${encodeURIComponent(".github/workflows/ai-briefing.yml")}&value=${encodeURIComponent(AI_WORKFLOW)}` : "#";
-  const wl = aiWatchlist(); $("aiWlPre").textContent = wl; $("aiWlNew").href = gh ? `${gh}/new/main?filename=watchlist.json&value=${encodeURIComponent(wl)}` : "#"; $("aiWlEdit").href = gh ? gh + "/edit/main/watchlist.json" : "#";
+  $("aiWf").href = gh ? `${gh}/new/main?filename=${encodeURIComponent(".github/workflows/ai-briefing.yml")}` : "#";
+  const wl = aiWatchlist(); $("aiWlPre").textContent = wl; $("aiWlNew").href = gh ? `${gh}/new/main?filename=watchlist.json` : "#"; $("aiWlEdit").href = gh ? gh + "/edit/main/watchlist.json" : "#";
   if (!AI) { $("aiMeta").textContent = "아직 브리핑이 없습니다 · 아래 ‘처음 설정’을 따라 한 번만 준비하면 매일 자동으로 만들어집니다"; $("aiBrief").innerHTML = '<div class="aiempty">브리핑 파일(data/briefing.json)을 찾지 못했습니다.<br>설정을 마치고 ‘지금 실행’으로 한 번 돌리면 이 자리에 오늘의 브리핑이 나옵니다.</div>';
     ["aiKr", "aiUs"].forEach(id => $(id).innerHTML = '<div class="aiempty">브리핑을 만들면 오늘자 기사 3개가 나옵니다.</div>'); $("aiPx").innerHTML = '<tr><td colspan="6" class="aiempty">시세 없음</td></tr>'; $("aiSetup").open = true; return; }
   const at = new Date(AI.at), old = (Date.now() - at) / 36e5;
@@ -1029,7 +1029,14 @@ function renderAI(){ if (!$("aiBrief")) return; const repo = ghRepo(), gh = repo
       return `<tr><td><div class="nm">${logo(code, x.name, h ? h.role : "kr")}<div>${esc(x.name)}<small>${esc(codeBase(code))}</small></div></div></td><td class="n">${x.cur === "USD" ? "$" + (+x.price).toLocaleString(undefined, { maximumFractionDigits: 2 }) : (+x.price).toLocaleString() + "원"}</td><td class="n">${x.chg == null ? "—" : pp(x.chg / 100)}</td><td>${esc(x.date || "")}</td><td><span class="tg2">${esc(x.src || "")}</span></td><td class="n">${d == null ? '<span class="dim">—</span>' : Math.abs(d) < .05 ? '<span class="dim">같음</span>' : `<span class="${cls(d)}">${d > 0 ? "+" : "−"}${Math.abs(d).toFixed(2)}%</span>`}</td></tr>`; }).join("") : '<tr><td colspan="6" class="aiempty">시세를 받지 못했습니다</td></tr>';
   $("aiSetup").open = false; }
 $("aiReload").onclick = () => { loadAI(true); toast("브리핑을 다시 불러왔습니다"); };
-$("aiWlCopy").onclick = async () => { try { await navigator.clipboard.writeText(aiWatchlist()); toast("종목 목록을 복사했습니다 · GitHub의 watchlist.json에 붙여 넣으세요"); } catch (e) { toast("복사하지 못했습니다 · 아래 내용을 직접 선택해 복사하세요"); } };
+/* v26: GitHub 주소에 내용을 넣으면 'URL too long'이 나므로, 내용은 복사하고 주소에는 파일 이름만 넣는다 */
+function copySync(t){ const ta = document.createElement("textarea"); ta.value = t; ta.setAttribute("readonly", ""); ta.style.cssText = "position:fixed;left:-9999px;top:0"; document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand("copy"); } catch (e) {} ta.remove(); if (!ok && navigator.clipboard) navigator.clipboard.writeText(t).catch(() => {}); return ok; }
+function copyOpen(ev, text, msg){ if (!ghRepo()) { ev.preventDefault(); toast("저장소를 찾지 못했습니다 · 설정의 GITHUB_REPO를 확인하세요"); return; }
+  const ok = copySync(text); toast(ok ? msg : "자동 복사가 막혔습니다 · 아래 상자 내용을 직접 복사해 붙여 넣으세요", 6000); }
+$("aiWf").onclick = e => copyOpen(e, AI_WORKFLOW, "워크플로 내용을 복사했습니다 · 열린 GitHub 화면의 빈 칸에 붙여 넣고(Ctrl+V) Commit changes");
+$("aiWlNew").onclick = e => copyOpen(e, aiWatchlist(), "종목 목록을 복사했습니다 · 열린 GitHub 화면의 빈 칸에 붙여 넣고(Ctrl+V) Commit changes");
+$("aiWlEdit").onclick = e => copyOpen(e, aiWatchlist(), "종목 목록을 복사했습니다 · 기존 내용을 모두 지우고(Ctrl+A) 붙여 넣은 뒤 Commit changes");
+$("aiWlCopy").onclick = () => { toast(copySync(aiWatchlist()) ? "종목 목록을 복사했습니다" : "복사하지 못했습니다 · 아래 내용을 직접 선택해 복사하세요"); };
 $("aiApply").onclick = () => { if (!AI || !AI.prices) { toast("적용할 시세가 없습니다"); return; } let n = 0;
   S.holdings.forEach(h => { if (!h.code || !isAuto(h)) return; const k = Object.keys(AI.prices).find(c => codeBase(c) === codeBase(h.code)); if (!k) return; const x = AI.prices[k]; h.price = x.price; if (x.cur === "USD") h.cur = "USD"; reval(h); n++; });
   if (!n) { toast("수량이 있는 같은 종목이 없어 적용할 곳이 없습니다"); return; } touch(); renderAll(); renderAI(); toast(`${n}개 종목의 평가금액을 브리핑 시세로 바꿨습니다`); };
