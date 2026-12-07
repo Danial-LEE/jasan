@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T08:28:41+09:00",
+ "at": "2026-12-07T18:08:41+09:00",
  "date": "2026-12-07",
  "count": 53,
  "prices": {
@@ -13,82 +13,82 @@
   },
   "KRX:442570": {
    "name": "RISE TDF2050액티브 적격",
-   "price": 15905,
-   "chg": -1.39,
+   "price": 15680,
+   "chg": -1.41,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "KRX:0072R0": {
    "name": "TIGER KRX금현물",
-   "price": 10315,
-   "chg": -0.53,
+   "price": 10610,
+   "chg": 2.86,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "KRX:426030": {
    "name": "TIME 미국나스닥100액브",
-   "price": 35510,
-   "chg": -1.96,
+   "price": 34965,
+   "chg": -1.53,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "KRX:459580": {
    "name": "KODEX CD금리액티브(합성)",
-   "price": 1073680,
+   "price": 1073785,
    "chg": 0.01,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "KRX:456610": {
    "name": "TIGER 미국달러SOFR금리액티브(합성)",
-   "price": 57885,
-   "chg": -0.03,
+   "price": 57640,
+   "chg": -0.42,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "KRX:161510": {
    "name": "PLUS 고배당주",
-   "price": 21620,
-   "chg": -1.17,
+   "price": 22025,
+   "chg": 1.87,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "KRX:133690": {
    "name": "TIGER 미국나스닥100",
-   "price": 157740,
-   "chg": -1.79,
+   "price": 155225,
+   "chg": -1.59,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "KRX:396500": {
    "name": "TIGER 반도체TOP10",
-   "price": 26640,
-   "chg": -7.18,
+   "price": 26115,
+   "chg": -1.97,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "KRX:0177N0": {
    "name": "KODEX 삼성전자SK하이닉스채권혼합50",
-   "price": 12350,
-   "chg": -2.79,
+   "price": 12300,
+   "chg": -0.4,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "KRX:0183J0": {
    "name": "TIGER 미국우주테크",
-   "price": 5755,
-   "chg": -3.76,
+   "price": 5585,
+   "chg": -2.95,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "NASDAQ:GOOG": {
@@ -101,10 +101,10 @@
   },
   "KRX:453850": {
    "name": "ACE 미국30년국채액티브(H)",
-   "price": 7010,
-   "chg": 0.36,
+   "price": 7025,
+   "chg": 0.21,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "NASDAQ:NVDA": {
@@ -117,10 +117,10 @@
   },
   "KRX:0167A0": {
    "name": "SOL AI반도체TOP2플러스",
-   "price": 12775,
-   "chg": -6.75,
+   "price": 12565,
+   "chg": -1.64,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "NASDAQ:AMD": {
@@ -133,50 +133,50 @@
   },
   "KRX:0041E0": {
    "name": "KODEX 미국S&P500엑티브",
-   "price": 13815,
-   "chg": -1.18,
+   "price": 13610,
+   "chg": -1.48,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "KRX:449170": {
    "name": "TIGER KOFR금리액티브(합성)",
-   "price": 110670,
-   "chg": 0.0,
+   "price": 110690,
+   "chg": 0.02,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "KRX:438080": {
    "name": "ACE S&P500미국채혼합50액티브",
-   "price": 13190,
-   "chg": -0.64,
+   "price": 13115,
+   "chg": -0.57,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "KRX:411060": {
    "name": "ACE KRX금현물",
-   "price": 21565,
-   "chg": -0.74,
+   "price": 22200,
+   "chg": 2.94,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "KRX:0204D0": {
    "name": "KODEX 현대차로보틱스맬류체인TOP3플러스",
-   "price": 4830,
-   "chg": -2.42,
+   "price": 4870,
+   "chg": 0.83,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "KRX:360750": {
    "name": "TIGER 미국S&P500",
-   "price": 23990,
-   "chg": -1.03,
+   "price": 23700,
+   "chg": -1.21,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "NYSE:BWXT": {
@@ -221,18 +221,18 @@
   },
   "KOSDAQ:376270": {
    "name": "HEM파마",
-   "price": 27200,
-   "chg": -4.56,
+   "price": 27000,
+   "chg": -0.74,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "KRX:292150": {
    "name": "TIGER 코리아Top 10",
-   "price": 27755,
-   "chg": -5.22,
+   "price": 27575,
+   "chg": -0.65,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "NYSE:CCJ": {
@@ -245,10 +245,10 @@
   },
   "KRX:471230": {
    "name": "KODEX 국고채10년액티브",
-   "price": 108225,
-   "chg": 0.25,
+   "price": 108645,
+   "chg": 0.39,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "NASDAQ:AVGO": {
@@ -269,50 +269,50 @@
   },
   "KRX:005930": {
    "name": "삼성전자",
-   "price": 190900,
-   "chg": -4.55,
+   "price": 186600,
+   "chg": -2.25,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "KRX:0138Y0": {
    "name": "PLUS 금채권혼합",
-   "price": 8835,
-   "chg": -0.17,
+   "price": 8965,
+   "chg": 1.47,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "KRX:352540": {
    "name": "KODEX 일본부동산리츠(H)",
-   "price": 10130,
-   "chg": -0.05,
+   "price": 10115,
+   "chg": -0.15,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "KRX:487240": {
    "name": "KODEX AI 전력핵심설비",
-   "price": 27280,
-   "chg": -9.38,
+   "price": 27610,
+   "chg": 1.21,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "KRX:446720": {
    "name": "SOL 미국배당다운존스",
-   "price": 13585,
-   "chg": 0.07,
+   "price": 13555,
+   "chg": -0.22,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "KRX:005380": {
    "name": "현대차",
-   "price": 271000,
-   "chg": -2.87,
+   "price": 268000,
+   "chg": -1.11,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "NASDAQ:ALAB": {
@@ -349,26 +349,26 @@
   },
   "KRX:455030": {
    "name": "KODEX 미국달러SOFR금리액티브(합성)",
-   "price": 11340,
-   "chg": 0.31,
+   "price": 11270,
+   "chg": -0.62,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "KRX:439870": {
    "name": "KODEX 국고채30년액티브",
-   "price": 96900,
-   "chg": 1.02,
+   "price": 97495,
+   "chg": 0.61,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "KRX:195980": {
    "name": "PLUS 신흥국MSCI(합성H)",
-   "price": 13330,
-   "chg": -2.13,
+   "price": 13110,
+   "chg": -1.65,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "NYSE:SGOV": {
@@ -389,10 +389,10 @@
   },
   "KRX:329200": {
    "name": "TIGER 리츠부동산인프라",
-   "price": 3590,
-   "chg": -0.55,
+   "price": 3630,
+   "chg": 1.11,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   },
   "NASDAQ:RGTI": {
@@ -421,96 +421,97 @@
   },
   "KRX:0273T0": {
    "name": "TIGER 미국3개지수액티브",
-   "price": 9985,
-   "chg": -1.14,
+   "price": 9870,
+   "chg": -1.15,
    "cur": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "pykrx"
   }
  },
  "news": {
   "kr": [
    {
+    "title": "\"AI 트렌드 ETF 한눈에\"⋯KB운용, '미리보는 CES 2027 지도' 공개 - 이투데이",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpMGhFeDNJczZrQm9kOG4xWkpNWkRtdlBxSlhyX2NzX0t2cVVXenVDcGZ6T0lrVXFBdFd2UEIwenZ0ckNjMmpkVE03NVRVYjFWblU0UQ?oc=5",
+    "source": "이투데이",
+    "at": "2026-12-07T09:22:00+09:00",
+    "via": "google-rss",
+    "stock": "RISE TDF2050액티브 적격",
+    "code": "KRX:442570",
+    "today": true
+   },
+   {
     "title": "미국 금광주 일제히 올랐다…아이티센글로벌·엘컴텍 수혜 기대 - 핀포인트뉴스",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EYnhaVXFDcjVKbTloSklGMkF0X1l3enBTT0VpaGc4MTZNZkFCMGxHUHlmMnU5VE9sMzJ0dGUzYVJlUVFHUm5YMzNIX0dfNk1RLTBYaUhPcDZFdXZMUG1CTWNWUXpTdE9MUFZjeHRMcUxEOTDSAXdBVV95cUxNUlVuWWxYTzNMOXdTRmpmd3ZSVlJyaW5tb04tV21LWmkzMDhpbWh0VS1CMTMwZ09jT1R6RGRWRDZzRXlGQW5obXdxdWVhaXVWVlJWTlFVWElOTTg4RzUzSnJPSFZGV1RlMGswakJPc1BId1NRcVBsUQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SVW5ZbFhPM0w5d1NGamZ3dlJWUnJpbm1vTi1XbUtaaTMwOGltaHRVLUIxMzBnT2NPVHpEZFZENnNFeUZBbmhtd3F1ZWFpdVZWUlZOUVVYSU5NODhHNTNKck9IVkZXVGUwazBqQk9zUEh3U1FxUGxR0gF3QVVfeXFMTVJVbllsWE8zTDl3U0ZqZnd2UlZScmlubW9OLVdtS1ppMzA4aW1odFUtQjEzMGdPY09UekRkVkQ2c0V5RkFuaG13cXVlYWl1VlZSVk5RVVhJTk04OEc1M0pyT0hWRldUZTBrMGpCT3NQSHdTUXFQbFE?oc=5",
     "source": "핀포인트뉴스",
-    "at": "2026-12-07T07:21:38+09:00",
+    "at": "2026-12-07T07:24:11+09:00",
     "via": "google-rss",
     "stock": "TIGER KRX금현물",
     "code": "KRX:0072R0",
     "today": true
    },
    {
-    "title": "15만원 ETF 쪼개 살 순 없고…'1만원 지수 통합 ETF' 주목받는 이유[금알못] - 뉴시스",
+    "title": "ETF 가격 격차 1만여배로 확대···‘분할·병합 제도’ 추진에 운용사 경쟁 새 국면 - 시사저널e",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mQ0pGWHpCRklmVDFZcXlpdlAtR2ZsVngtdkJpdmpnU29hUk1KdHBOeHdpZTJqdGVTTW9Fcm93cVlQS2pWWGhPYV9fRGItY081VEw0X3JFQ0RPVU9Zb1p0X9IBeEFVX3lxTE4xN1czR2dnOW0tWTBVYk5temF4Q1hmYng3cGtHUi05aGZ2Ym5CbGhTUGNfMTBNTEU0ZDdZN3A3bmllY29TazViM0xCY2xTMV9yaVR5Y0Vqa0N1bG1UZVhGc2Q1NEJHb2pEY1VrenQyeWZob0kzQUljZg?oc=5",
-    "source": "뉴시스",
-    "at": "2026-12-07T06:00:00+09:00",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tR3FlaFRaM0pnbFBTUy12TEpzcENGemVwbHRETWxHWWRfbENnZVcyelU3aW9OTnJpVnVwQkxveVdVdm1aY3hzZVlwWDc4UXcwLXlHeHRkUERwRmFrQkNiVTRlaFAzNlFYSEFBUkJNNnZ0Z9IBdkFVX3lxTE53YTd0WHNscFRpUmtFUF9pWU5UUEViZlZmUm1LWjd4a0FOcGFCS1FVM2h2bDRQMjZWdk9LajFjMXNndUJpMExqWkx2ZFhpQ0llRmFLUTBlRnNnRFpIZzlTWko1c0dWUDduRHpQN1BNcU1lUUNoQXc?oc=5",
+    "source": "시사저널e",
+    "at": "2026-12-07T16:07:47+09:00",
     "via": "google-rss",
-    "stock": "TIGER 미국나스닥100",
-    "code": "KRX:133690",
-    "today": true
-   },
-   {
-    "title": "코스피 반등에 ‘파킹 자금’ 국내외 지수 ETF로 [마켓시그널] - 서울경제",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVWVdmQWlBcm1COThtWWNGUGJJQi0xTnNBRWROMGlXTHY5VzB6dU1CN2gtcHV1eXFkOGcxVFdTVU1LMkR0MGZPdWxPWnNmc3JxeGfSAVNBVV95cUxOUEVwbEluNDdITGRTTFVsQUVfWmdoYlRVQ29VaWNtdWtPcFFvcUlIWDN6RmxqUGFoUmEtRGJQMmtmblpaUkRlOTAyWTVReHhLblFKRQ?oc=5",
-    "source": "서울경제",
-    "at": "2026-12-07T06:01:05+09:00",
-    "via": "google-rss",
-    "stock": "KODEX 미국S&P500엑티브",
-    "code": "KRX:0041E0",
+    "stock": "KODEX CD금리액티브(합성)",
+    "code": "KRX:459580",
     "today": true
    }
   ],
   "us": [
    {
-    "title": "1 Reason Alphabet Could Be the Best Quantum Computing Stock to Buy Before 2027",
-    "summary": "Google's quantum team keeps producing some of the field's biggest results, and the rest of Alphabet foots the bill.",
-    "link": "https://www.fool.com/investing/2026/12/06/1-reason-alphabet-could-be-the-best-quantum-computing-stock-to-buy-before-2027/",
-    "source": "Motley Fool",
-    "at": "2026-12-07T06:50:02+09:00",
+    "title": "Small club of nations chases a piece of the self-driving industry as US, Chinese giants expand",
+    "summary": "By Nick Carey and Abhirup Roy LONDON/SAN FRANCISCO, Dec 7 (Reuters) - As autonomous vehicle (AV) companies race to conquer the world, a handful of countries unable to directly rival deep-pocketed US",
+    "link": "https://ca.news.yahoo.com/small-club-nations-chases-piece-060432495.html",
+    "source": "Reuters",
+    "at": "2026-12-07T15:04:32+09:00",
     "via": "yfinance",
     "stock": "알파벳 C",
     "code": "NASDAQ:GOOG",
     "today": true,
-    "title_ko": "1 Reason Alphabet Could Be the Best Quantum Computing Stock to Buy Before 2027",
-    "summary_ko": "Google's quantum team keeps producing some of the field's biggest results, and the rest of Alphabet foots the bill."
+    "title_ko": "Small club of nations chases a piece of the self-driving industry as US, Chinese giants expand",
+    "summary_ko": "By Nick Carey and Abhirup Roy LONDON/SAN FRANCISCO, Dec 7 (Reuters) - As autonomous vehicle (AV) companies race to conquer the world, a handful of countries unable to directly rival deep-pocketed US"
    },
    {
-    "title": "Dow Jones Futures Rise With Nvidia In Focus. 23-Hour Trading Begins.",
-    "summary": "Futures opened with Nvidia accounting adding to stock market concerns. 23-hour trading starting Sunday night.",
-    "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo",
-    "source": "Investor's Business Daily",
-    "at": "2026-12-07T08:26:55+09:00",
+    "title": "European shares slip as Nvidia jitters, central bank rate-hike week weigh",
+    "summary": "Investing.com - European shares kicked off the week on the back foot on Monday, as deepening anxiety over Nvidia’s accounting controls and circular artificial intelligence financing soured risk appetite ahead of a high-stakes week for global central banks.",
+    "link": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-nvidia-jitters-083500716.html",
+    "source": "Investing.com",
+    "at": "2026-12-07T17:35:00+09:00",
     "via": "yfinance",
     "stock": "엔비디아",
     "code": "NASDAQ:NVDA",
     "today": true,
-    "title_ko": "Dow Jones Futures Rise With Nvidia In Focus. 23-Hour Trading Begins.",
-    "summary_ko": "Futures opened with Nvidia accounting adding to stock market concerns. 23-hour trading starting Sunday night."
+    "title_ko": "European shares slip as Nvidia jitters, central bank rate-hike week weigh",
+    "summary_ko": "Investing.com - European shares kicked off the week on the back foot on Monday, as deepening anxiety over Nvidia’s accounting controls and circular artificial intelligence financing soured risk appetite ahead of a high-stakes week for global central banks."
    },
    {
-    "title": "Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI",
-    "summary": "Key TakeawaysElon Musk said on Nov. 6 that Anthropic’s founders left OpenAI because they didn’t trust Sam Altman, and Anthropic CEO Dario Amodei has said much the same himself.",
-    "link": "https://www.tikr.com/blog/musk-says-anthropics-founders-left-openai-because-they-didnt-trust-sam-altman-for-good-reason-microsoft-backs-openai?ref=yahoofinance&tlnk=yf-261206-7vgq9qm8",
-    "source": "TIKR",
-    "at": "2026-12-07T06:05:18+09:00",
+    "title": "NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD",
+    "summary": "Analyst Paul Meeks highlighted Nvidia's link in the broader technology ecosystem and strong demand.",
+    "link": "https://stocktwits.com/news-articles/markets/equity/nvda-vs-amd-nvidia-its-ai-chip-dominance-jensen-huang-demand/cN5WE0KR9t1",
+    "source": "Stocktwits",
+    "at": "2026-12-07T14:15:49+09:00",
     "via": "yfinance",
     "stock": "Advanced Micro Devices Inc",
     "code": "NASDAQ:AMD",
     "today": true,
-    "title_ko": "Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI",
-    "summary_ko": "Key TakeawaysElon Musk said on Nov. 6 that Anthropic’s founders left OpenAI because they didn’t trust Sam Altman, and Anthropic CEO Dario Amodei has said much the same himself."
+    "title_ko": "NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD",
+    "summary_ko": "Analyst Paul Meeks highlighted Nvidia's link in the broader technology ecosystem and strong demand."
    }
   ]
  },
  "briefing": {
-  "text": "12월 7일 브리핑 · 보유 53종목 중 상승 10, 하락 42\n## 시세\n- 상승: KODEX 국고채30년액티브 +1.0%, 오로라 이노베이션 +0.5%, 프리포트 맥모란 +0.5%\n- 하락: 리케티 컴퓨팅 -11.3%, 아이온큐 -10.5%, KODEX AI 전력핵심설비 -9.4%\n## 국내 뉴스\n- [TIGER KRX금현물] 미국 금광주 일제히 올랐다…아이티센글로벌·엘컴텍 수혜 기대 - 핀포인트뉴스\n- [TIGER 미국나스닥100] 15만원 ETF 쪼개 살 순 없고…'1만원 지수 통합 ETF' 주목받는 이유[금알못] - 뉴시스\n- [KODEX 미국S&P500엑티브] 코스피 반등에 ‘파킹 자금’ 국내외 지수 ETF로 [마켓시그널] - 서울경제\n## 해외 뉴스\n- [알파벳 C] 1 Reason Alphabet Could Be the Best Quantum Computing Stock to Buy Before 2027 — Google's quantum team keeps producing some of the field's biggest results, and the rest of\n- [엔비디아] Dow Jones Futures Rise With Nvidia In Focus. 23-Hour Trading Begins. — Futures opened with Nvidia accounting adding to stock market concerns.\n- [Advanced Micro Devices Inc] Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI — Key TakeawaysElon Musk said on Nov.\n투자 판단은 본인 몫입니다.",
+  "text": "12월 7일 브리핑 · 보유 53종목 중 상승 16, 하락 37\n## 시세\n- 상승: ACE KRX금현물 +2.9%, TIGER KRX금현물 +2.9%, PLUS 고배당주 +1.9%\n- 하락: 리케티 컴퓨팅 -11.3%, 아이온큐 -10.5%, 뉴스케일 파워 -8.9%\n## 국내 뉴스\n- [RISE TDF2050액티브 적격] \"AI 트렌드 ETF 한눈에\"⋯KB운용, '미리보는 CES 2027 지도' 공개 - 이투데이\n- [TIGER KRX금현물] 미국 금광주 일제히 올랐다…아이티센글로벌·엘컴텍 수혜 기대 - 핀포인트뉴스\n- [KODEX CD금리액티브(합성)] ETF 가격 격차 1만여배로 확대···‘분할·병합 제도’ 추진에 운용사 경쟁 새 국면 - 시사저널e\n## 해외 뉴스\n- [알파벳 C] Small club of nations chases a piece of the self-driving industry as US, Chinese giants expand — By Nick Carey and Abhirup Roy LONDON/SAN FRANCISCO, Dec 7 (Reuters) - As autonomous vehicl\n- [엔비디아] European shares slip as Nvidia jitters, central bank rate-hike week weigh — Investing.com - European shares kicked off the week on the back foot on Monday, as deepeni\n- [Advanced Micro Devices Inc] NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD — Analyst Paul Meeks highlighted Nvidia's link in the broader technology ecosystem and stron\n투자 판단은 본인 몫입니다.",
   "by": "template"
  },
  "log": [
+  "구글 뉴스 RSS 실패(TIGER 미국S&P500): not well-formed (invalid token): line 1, column 252",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function"
  ]
