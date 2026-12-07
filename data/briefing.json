@@ -1,14 +1,14 @@
 {
- "at": "2026-12-07T18:08:41+09:00",
- "date": "2026-12-07",
+ "at": "2026-12-08T08:42:38+09:00",
+ "date": "2026-12-08",
  "count": 53,
  "prices": {
   "NASDAQ:QQQM": {
    "name": "INVESCO NASDAQ 100",
-   "price": 269.52,
-   "chg": -2.64,
+   "price": 265.27,
+   "chg": -1.58,
    "cur": "USD",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "yfinance"
   },
   "KRX:442570": {
@@ -93,10 +93,10 @@
   },
   "NASDAQ:GOOG": {
    "name": "알파벳 C",
-   "price": 281.75,
-   "chg": -2.08,
+   "price": 283.98,
+   "chg": 0.79,
    "cur": "USD",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "yfinance"
   },
   "KRX:453850": {
@@ -109,10 +109,10 @@
   },
   "NASDAQ:NVDA": {
    "name": "엔비디아",
-   "price": 138.81,
-   "chg": -7.81,
+   "price": 130.87,
+   "chg": -5.72,
    "cur": "USD",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "yfinance"
   },
   "KRX:0167A0": {
@@ -125,10 +125,10 @@
   },
   "NASDAQ:AMD": {
    "name": "Advanced Micro Devices Inc",
-   "price": 451.14,
-   "chg": -8.01,
+   "price": 428.69,
+   "chg": -4.98,
    "cur": "USD",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "yfinance"
   },
   "KRX:0041E0": {
@@ -181,48 +181,48 @@
   },
   "NYSE:BWXT": {
    "name": "BWX 테크놀로지스",
-   "price": 131.03,
-   "chg": -0.71,
+   "price": 129.59,
+   "chg": -1.1,
    "cur": "USD",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "yfinance"
   },
   "NASDAQ:MRVL": {
    "name": "마벨 테크놀로지 그룹",
-   "price": 151.91,
-   "chg": -5.91,
+   "price": 146.71,
+   "chg": -3.42,
    "cur": "USD",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "yfinance"
   },
   "NYSE:FCX": {
    "name": "프리포트 맥모란",
-   "price": 54.06,
-   "chg": 0.45,
+   "price": 52.54,
+   "chg": -2.81,
    "cur": "USD",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "yfinance"
   },
   "NYSE:LHX": {
    "name": "L3 해리스 테크놀로지스",
-   "price": 270.15,
-   "chg": 0.12,
+   "price": 264.15,
+   "chg": -2.22,
    "cur": "USD",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "yfinance"
   },
   "NYSE:GLW": {
    "name": "코닝",
-   "price": 112.93,
-   "chg": -5.6,
+   "price": 107.1,
+   "chg": -5.16,
    "cur": "USD",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "yfinance"
   },
   "KOSDAQ:376270": {
    "name": "HEM파마",
-   "price": 27000,
-   "chg": -0.74,
+   "price": 27150,
+   "chg": -0.18,
    "cur": "KRW",
    "date": "2026-12-07",
    "src": "pykrx"
@@ -237,10 +237,10 @@
   },
   "NYSE:CCJ": {
    "name": "카메코",
-   "price": 66.05,
-   "chg": -2.97,
+   "price": 65.03,
+   "chg": -1.54,
    "cur": "USD",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "yfinance"
   },
   "KRX:471230": {
@@ -253,24 +253,24 @@
   },
   "NASDAQ:AVGO": {
    "name": "브로드컴",
-   "price": 317.18,
-   "chg": -7.82,
+   "price": 310.22,
+   "chg": -2.19,
    "cur": "USD",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "yfinance"
   },
   "NASDAQ:RMBS": {
    "name": "램버스",
-   "price": 77.62,
-   "chg": -7.67,
+   "price": 78.47,
+   "chg": 1.1,
    "cur": "USD",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "yfinance"
   },
   "KRX:005930": {
    "name": "삼성전자",
-   "price": 186600,
-   "chg": -2.25,
+   "price": 186100,
+   "chg": -2.51,
    "cur": "KRW",
    "date": "2026-12-07",
    "src": "pykrx"
@@ -317,34 +317,34 @@
   },
   "NASDAQ:ALAB": {
    "name": "아스테스 랩스",
-   "price": 201.43,
-   "chg": -7.39,
+   "price": 186.61,
+   "chg": -7.36,
    "cur": "USD",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "yfinance"
   },
   "NYSE:VRT": {
    "name": "버티브 홀딩스",
-   "price": 191.54,
-   "chg": -6.81,
+   "price": 174.77,
+   "chg": -8.76,
    "cur": "USD",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "yfinance"
   },
   "NYSE:IONQ": {
    "name": "아이온큐",
-   "price": 30.99,
-   "chg": -10.54,
+   "price": 31.21,
+   "chg": 0.71,
    "cur": "USD",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "yfinance"
   },
   "NASDAQ:PLUG": {
    "name": "플러그 파워",
-   "price": 1.22,
-   "chg": -1.61,
+   "price": 1.16,
+   "chg": -4.92,
    "cur": "USD",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "yfinance"
   },
   "KRX:455030": {
@@ -374,17 +374,17 @@
   "NYSE:SGOV": {
    "name": "ISHARES 0-3TREASURY BOND",
    "price": 100.47,
-   "chg": 0.03,
+   "chg": 0.0,
    "cur": "USD",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "yfinance"
   },
   "NASDAQ:AUR": {
    "name": "오로라 이노베이션",
-   "price": 4.0,
-   "chg": 0.5,
+   "price": 3.76,
+   "chg": -6.0,
    "cur": "USD",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "yfinance"
   },
   "KRX:329200": {
@@ -397,26 +397,26 @@
   },
   "NASDAQ:RGTI": {
    "name": "리케티 컴퓨팅",
-   "price": 10.68,
-   "chg": -11.26,
+   "price": 10.88,
+   "chg": 1.92,
    "cur": "USD",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "yfinance"
   },
   "NYSE:SMR": {
    "name": "뉴스케일 파워",
-   "price": 3.56,
-   "chg": -8.95,
+   "price": 3.24,
+   "chg": -8.99,
    "cur": "USD",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "yfinance"
   },
   "NASDAQ:QS": {
    "name": "퀀텀스케이프",
-   "price": 3.2,
-   "chg": -7.78,
+   "price": 2.92,
+   "chg": -8.75,
    "cur": "USD",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "src": "yfinance"
   },
   "KRX:0273T0": {
@@ -431,87 +431,87 @@
  "news": {
   "kr": [
    {
-    "title": "\"AI 트렌드 ETF 한눈에\"⋯KB운용, '미리보는 CES 2027 지도' 공개 - 이투데이",
+    "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향 - Chosunbiz",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpMGhFeDNJczZrQm9kOG4xWkpNWkRtdlBxSlhyX2NzX0t2cVVXenVDcGZ6T0lrVXFBdFd2UEIwenZ0ckNjMmpkVE03NVRVYjFWblU0UQ?oc=5",
-    "source": "이투데이",
-    "at": "2026-12-07T09:22:00+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHZQZXZGMFBQZ014VWU2bWNReVdjX3pKc2lXbi04VnFDaHNLaWhHX2Nxbi1icjZTaEwxdWx2Y25ZVWFQX2t2QUV6bWFabC00MWpJbHQtNjZfZE9wUDMzczBwWDBxSGstR29DdjRMenEtTVlLQXpESWlIZGhXRkN0MWptSkJFUnhu0gGcAUFVX3lxTE1JWmd1S3VlbUJJbFF3VEhvUzdrWTI3Qmg4WmUwYlRIM0owbFBzY3AwWkxjbjhnd0c1YjNFcDAwYmMxRlZMTExNeDJMQm0zbzdLVmxpdDBYYnUyd1dYbllYQXFXTHllNDl5ci1YdERtQjdSNGVJTGlya2U3QWdVQUE3WmFXTEp1NXU4TVFtN0hHcU9tSUtWdG5LcFRnZw?oc=5",
+    "source": "Chosunbiz",
+    "at": "2026-12-08T08:27:00+09:00",
     "via": "google-rss",
-    "stock": "RISE TDF2050액티브 적격",
-    "code": "KRX:442570",
+    "stock": "삼성전자",
+    "code": "KRX:005930",
     "today": true
    },
    {
-    "title": "미국 금광주 일제히 올랐다…아이티센글로벌·엘컴텍 수혜 기대 - 핀포인트뉴스",
+    "title": "현대차 캐스퍼 출시 5년 만에 부식 논란…유럽 수출형은 관통부식 12년 보증 - 뉴스필드",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SVW5ZbFhPM0w5d1NGamZ3dlJWUnJpbm1vTi1XbUtaaTMwOGltaHRVLUIxMzBnT2NPVHpEZFZENnNFeUZBbmhtd3F1ZWFpdVZWUlZOUVVYSU5NODhHNTNKck9IVkZXVGUwazBqQk9zUEh3U1FxUGxR0gF3QVVfeXFMTVJVbllsWE8zTDl3U0ZqZnd2UlZScmlubW9OLVdtS1ppMzA4aW1odFUtQjEzMGdPY09UekRkVkQ2c0V5RkFuaG13cXVlYWl1VlZSVk5RVVhJTk04OEc1M0pyT0hWRldUZTBrMGpCT3NQSHdTUXFQbFE?oc=5",
-    "source": "핀포인트뉴스",
-    "at": "2026-12-07T07:24:11+09:00",
+    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNRUtEXy1zdmlJZ3E3c19LQzgzaHd5YWF4R2NDalZIeTVoMHpvSzl0R0NCTUFKOE5mbXVKN1hVQlNxTjFvYWVwUTBheVl6a2xVQ2FLR0xYbWE3ZC1fd3Z3MzdJOWxROEJydldEQzh2dEhjVGtlZGZPN09EbUQ0NkpUX3VkUy1ma1BEODl3SGV2RmtfMFZhTVFhRXdobzdMWHhqYURCMEtISF9hSHNLT28wVmxRS19TdThFZkRhLVZyWDVROUZrcXNRYlBtNUFDTjNwSTZFSTNpQWF3YmJnbWRhVHdWeW5hSVpRSXllTl85MUd3Skp0TWhSWlJFUWlqZGNWVUFEb0t5aWQzUW1IcklHNjBxZDhtUG51SlFRSkpBbWdfWFlBMzFlVVVqdnF1b1dlVjBtdzNB?oc=5",
+    "source": "뉴스필드",
+    "at": "2026-12-08T06:42:27+09:00",
     "via": "google-rss",
-    "stock": "TIGER KRX금현물",
-    "code": "KRX:0072R0",
+    "stock": "현대차",
+    "code": "KRX:005380",
     "today": true
    },
    {
-    "title": "ETF 가격 격차 1만여배로 확대···‘분할·병합 제도’ 추진에 운용사 경쟁 새 국면 - 시사저널e",
+    "title": "‘대책없는 긍정왕’ 노무라마저…삼성전자 목표가 낮췄다 - 매일경제",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tR3FlaFRaM0pnbFBTUy12TEpzcENGemVwbHRETWxHWWRfbENnZVcyelU3aW9OTnJpVnVwQkxveVdVdm1aY3hzZVlwWDc4UXcwLXlHeHRkUERwRmFrQkNiVTRlaFAzNlFYSEFBUkJNNnZ0Z9IBdkFVX3lxTE53YTd0WHNscFRpUmtFUF9pWU5UUEViZlZmUm1LWjd4a0FOcGFCS1FVM2h2bDRQMjZWdk9LajFjMXNndUJpMExqWkx2ZFhpQ0llRmFLUTBlRnNnRFpIZzlTWko1c0dWUDduRHpQN1BNcU1lUUNoQXc?oc=5",
-    "source": "시사저널e",
-    "at": "2026-12-07T16:07:47+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55bXRwZVloTnRndWxKWTQ1N0N6M0l6Y2RudjlQd090X2RjZG5KSjBqSV82NHJoZmVJR0JyZDh1WDJOWVZZd2RwTU5RUHZlaUdaWVE?oc=5",
+    "source": "매일경제",
+    "at": "2026-12-08T05:52:04+09:00",
     "via": "google-rss",
-    "stock": "KODEX CD금리액티브(합성)",
-    "code": "KRX:459580",
+    "stock": "삼성전자",
+    "code": "KRX:005930",
     "today": true
    }
   ],
   "us": [
    {
-    "title": "Small club of nations chases a piece of the self-driving industry as US, Chinese giants expand",
-    "summary": "By Nick Carey and Abhirup Roy LONDON/SAN FRANCISCO, Dec 7 (Reuters) - As autonomous vehicle (AV) companies race to conquer the world, a handful of countries unable to directly rival deep-pocketed US",
-    "link": "https://ca.news.yahoo.com/small-club-nations-chases-piece-060432495.html",
-    "source": "Reuters",
-    "at": "2026-12-07T15:04:32+09:00",
+    "title": "Waymo’s Sensor Stack Is “an Albatross,” Says Top VC Steve Jurvetson. That’s a Warning for Alphabet",
+    "summary": "Key TakeawaysFuture Ventures co-founder Steve Jurvetson said on 20VC that Waymo’s sensor stack is “an albatross,” as Waymo reportedly weighs a share sale at about $140 billion. If he’s right, Alphabet pays for that cost through Waymo’s losses as the fleet grows.",
+    "link": "https://www.tikr.com/blog/waymos-sensor-stack-is-an-albatross-says-top-vc-steve-jurvetson-thats-a-warning-for-alphabet?ref=yahoofinance&tlnk=yf-261207-rcgcm9pp",
+    "source": "TIKR",
+    "at": "2026-12-08T07:43:07+09:00",
     "via": "yfinance",
     "stock": "알파벳 C",
     "code": "NASDAQ:GOOG",
     "today": true,
-    "title_ko": "Small club of nations chases a piece of the self-driving industry as US, Chinese giants expand",
-    "summary_ko": "By Nick Carey and Abhirup Roy LONDON/SAN FRANCISCO, Dec 7 (Reuters) - As autonomous vehicle (AV) companies race to conquer the world, a handful of countries unable to directly rival deep-pocketed US"
+    "title_ko": "Waymo’s Sensor Stack Is “an Albatross,” Says Top VC Steve Jurvetson. That’s a Warning for Alphabet",
+    "summary_ko": "Key TakeawaysFuture Ventures co-founder Steve Jurvetson said on 20VC that Waymo’s sensor stack is “an albatross,” as Waymo reportedly weighs a share sale at about $140 billion. If he’s right, Alphabet pays for that cost through Waymo’s losses as the fleet grows."
    },
    {
-    "title": "European shares slip as Nvidia jitters, central bank rate-hike week weigh",
-    "summary": "Investing.com - European shares kicked off the week on the back foot on Monday, as deepening anxiety over Nvidia’s accounting controls and circular artificial intelligence financing soured risk appetite ahead of a high-stakes week for global central banks.",
-    "link": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-nvidia-jitters-083500716.html",
-    "source": "Investing.com",
-    "at": "2026-12-07T17:35:00+09:00",
+    "title": "Wall Street is sorting the AI trade by who can pay for it",
+    "summary": "Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN sold off. Deirdre Bosa explains why that split is about to get wider. With the Fed set to hike again this week, the neoclouds that borrow billions to buy Nvidia chips before they have customers are getting squeezed: Bloomberg Intelligence just cut its 2027-2030 neocloud spending forecast by 40%, CoreWeave's bonds were yielding around 18% versus 5% for Treasuries, and the company chose to dilute shareholders with a $3 billion stock sale instead.",
+    "link": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html",
+    "source": "Yahoo Finance Video",
+    "at": "2026-12-08T07:22:10+09:00",
     "via": "yfinance",
     "stock": "엔비디아",
     "code": "NASDAQ:NVDA",
     "today": true,
-    "title_ko": "European shares slip as Nvidia jitters, central bank rate-hike week weigh",
-    "summary_ko": "Investing.com - European shares kicked off the week on the back foot on Monday, as deepening anxiety over Nvidia’s accounting controls and circular artificial intelligence financing soured risk appetite ahead of a high-stakes week for global central banks."
+    "title_ko": "Wall Street is sorting the AI trade by who can pay for it",
+    "summary_ko": "Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN sold off. Deirdre Bosa explains why that split is about to get wider. With the Fed set to hike again this week, the neoclouds that borrow billions to buy Nvidia chips before they have customers are getting squeezed: Bloomberg Intelligence just cut its 2027-2030 neocloud spending forecast by 40%, CoreWeave's bonds were yielding around 18% versus 5% for Treasuries, and the company chose to dilute shareholders with a $3 billion stock sale instead."
    },
    {
-    "title": "NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD",
-    "summary": "Analyst Paul Meeks highlighted Nvidia's link in the broader technology ecosystem and strong demand.",
-    "link": "https://stocktwits.com/news-articles/markets/equity/nvda-vs-amd-nvidia-its-ai-chip-dominance-jensen-huang-demand/cN5WE0KR9t1",
-    "source": "Stocktwits",
-    "at": "2026-12-07T14:15:49+09:00",
+    "title": "Why Cerebras is partnering with Nvidia",
+    "summary": "Cerebras (CBRS) CEO Andrew Feldman joins Deirdre Bosa Live to discuss why they are partnering with Nvidia (NVDA) and AMD (AMD).",
+    "link": "https://finance.yahoo.com/video/why-cerebras-is-partnering-with-nvidia-212915662.html",
+    "source": "Yahoo Finance Video",
+    "at": "2026-12-08T06:29:15+09:00",
     "via": "yfinance",
     "stock": "Advanced Micro Devices Inc",
     "code": "NASDAQ:AMD",
     "today": true,
-    "title_ko": "NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD",
-    "summary_ko": "Analyst Paul Meeks highlighted Nvidia's link in the broader technology ecosystem and strong demand."
+    "title_ko": "Why Cerebras is partnering with Nvidia",
+    "summary_ko": "Cerebras (CBRS) CEO Andrew Feldman joins Deirdre Bosa Live to discuss why they are partnering with Nvidia (NVDA) and AMD (AMD)."
    }
   ]
  },
  "briefing": {
-  "text": "12월 7일 브리핑 · 보유 53종목 중 상승 16, 하락 37\n## 시세\n- 상승: ACE KRX금현물 +2.9%, TIGER KRX금현물 +2.9%, PLUS 고배당주 +1.9%\n- 하락: 리케티 컴퓨팅 -11.3%, 아이온큐 -10.5%, 뉴스케일 파워 -8.9%\n## 국내 뉴스\n- [RISE TDF2050액티브 적격] \"AI 트렌드 ETF 한눈에\"⋯KB운용, '미리보는 CES 2027 지도' 공개 - 이투데이\n- [TIGER KRX금현물] 미국 금광주 일제히 올랐다…아이티센글로벌·엘컴텍 수혜 기대 - 핀포인트뉴스\n- [KODEX CD금리액티브(합성)] ETF 가격 격차 1만여배로 확대···‘분할·병합 제도’ 추진에 운용사 경쟁 새 국면 - 시사저널e\n## 해외 뉴스\n- [알파벳 C] Small club of nations chases a piece of the self-driving industry as US, Chinese giants expand — By Nick Carey and Abhirup Roy LONDON/SAN FRANCISCO, Dec 7 (Reuters) - As autonomous vehicl\n- [엔비디아] European shares slip as Nvidia jitters, central bank rate-hike week weigh — Investing.com - European shares kicked off the week on the back foot on Monday, as deepeni\n- [Advanced Micro Devices Inc] NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD — Analyst Paul Meeks highlighted Nvidia's link in the broader technology ecosystem and stron\n투자 판단은 본인 몫입니다.",
+  "text": "12월 8일 브리핑 · 보유 53종목 중 상승 16, 하락 36\n## 시세\n- 상승: ACE KRX금현물 +2.9%, TIGER KRX금현물 +2.9%, 리케티 컴퓨팅 +1.9%\n- 하락: 뉴스케일 파워 -9.0%, 버티브 홀딩스 -8.8%, 퀀텀스케이프 -8.8%\n## 국내 뉴스\n- [삼성전자] 번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향 - Chosunbiz\n- [현대차] 현대차 캐스퍼 출시 5년 만에 부식 논란…유럽 수출형은 관통부식 12년 보증 - 뉴스필드\n- [삼성전자] ‘대책없는 긍정왕’ 노무라마저…삼성전자 목표가 낮췄다 - 매일경제\n## 해외 뉴스\n- [알파벳 C] Waymo’s Sensor Stack Is “an Albatross,” Says Top VC Steve Jurvetson. That’s a Warning for Alphabet — Key TakeawaysFuture Ventures co-founder Steve Jurvetson said on 20VC that Waymo’s sensor s\n- [엔비디아] Wall Street is sorting the AI trade by who can pay for it — Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN \n- [Advanced Micro Devices Inc] Why Cerebras is partnering with Nvidia — Cerebras (CBRS) CEO Andrew Feldman joins Deirdre Bosa Live to discuss why they are partner\n투자 판단은 본인 몫입니다.",
   "by": "template"
  },
  "log": [
-  "구글 뉴스 RSS 실패(TIGER 미국S&P500): not well-formed (invalid token): line 1, column 252",
+  "구글 뉴스 RSS 실패(SOL 미국배당다운존스): not well-formed (invalid token): line 1, column 252",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function"
  ]
