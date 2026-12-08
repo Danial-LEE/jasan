@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T08:42:38+09:00",
+ "at": "2026-12-08T17:49:07+09:00",
  "date": "2026-12-08",
  "count": 53,
  "prices": {
@@ -13,82 +13,82 @@
   },
   "KRX:442570": {
    "name": "RISE TDF2050액티브 적격",
-   "price": 15680,
-   "chg": -1.41,
+   "price": 15800,
+   "chg": 0.77,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "KRX:0072R0": {
    "name": "TIGER KRX금현물",
-   "price": 10610,
-   "chg": 2.86,
+   "price": 10745,
+   "chg": 1.27,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "KRX:426030": {
    "name": "TIME 미국나스닥100액브",
-   "price": 34965,
-   "chg": -1.53,
+   "price": 34830,
+   "chg": -0.39,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "KRX:459580": {
    "name": "KODEX CD금리액티브(합성)",
-   "price": 1073785,
+   "price": 1073890,
    "chg": 0.01,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "KRX:456610": {
    "name": "TIGER 미국달러SOFR금리액티브(합성)",
-   "price": 57640,
-   "chg": -0.42,
+   "price": 57890,
+   "chg": 0.43,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "KRX:161510": {
    "name": "PLUS 고배당주",
-   "price": 22025,
-   "chg": 1.87,
+   "price": 22470,
+   "chg": 2.02,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "KRX:133690": {
    "name": "TIGER 미국나스닥100",
-   "price": 155225,
-   "chg": -1.59,
+   "price": 155795,
+   "chg": 0.37,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "KRX:396500": {
    "name": "TIGER 반도체TOP10",
-   "price": 26115,
-   "chg": -1.97,
+   "price": 26600,
+   "chg": 1.86,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "KRX:0177N0": {
    "name": "KODEX 삼성전자SK하이닉스채권혼합50",
-   "price": 12300,
-   "chg": -0.4,
+   "price": 12365,
+   "chg": 0.53,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "KRX:0183J0": {
    "name": "TIGER 미국우주테크",
-   "price": 5585,
-   "chg": -2.95,
+   "price": 5580,
+   "chg": -0.09,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "NASDAQ:GOOG": {
@@ -101,10 +101,10 @@
   },
   "KRX:453850": {
    "name": "ACE 미국30년국채액티브(H)",
-   "price": 7025,
-   "chg": 0.21,
+   "price": 7045,
+   "chg": 0.28,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "NASDAQ:NVDA": {
@@ -117,10 +117,10 @@
   },
   "KRX:0167A0": {
    "name": "SOL AI반도체TOP2플러스",
-   "price": 12565,
-   "chg": -1.64,
+   "price": 12805,
+   "chg": 1.91,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "NASDAQ:AMD": {
@@ -133,50 +133,50 @@
   },
   "KRX:0041E0": {
    "name": "KODEX 미국S&P500엑티브",
-   "price": 13610,
-   "chg": -1.48,
+   "price": 13620,
+   "chg": 0.07,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "KRX:449170": {
    "name": "TIGER KOFR금리액티브(합성)",
-   "price": 110690,
-   "chg": 0.02,
+   "price": 110700,
+   "chg": 0.01,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "KRX:438080": {
    "name": "ACE S&P500미국채혼합50액티브",
-   "price": 13115,
-   "chg": -0.57,
+   "price": 13140,
+   "chg": 0.19,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "KRX:411060": {
    "name": "ACE KRX금현물",
-   "price": 22200,
-   "chg": 2.94,
+   "price": 22495,
+   "chg": 1.33,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "KRX:0204D0": {
    "name": "KODEX 현대차로보틱스맬류체인TOP3플러스",
-   "price": 4870,
-   "chg": 0.83,
+   "price": 4900,
+   "chg": 0.62,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "KRX:360750": {
    "name": "TIGER 미국S&P500",
-   "price": 23700,
-   "chg": -1.21,
+   "price": 23740,
+   "chg": 0.17,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "NYSE:BWXT": {
@@ -221,18 +221,18 @@
   },
   "KOSDAQ:376270": {
    "name": "HEM파마",
-   "price": 27150,
-   "chg": -0.18,
+   "price": 27350,
+   "chg": 0.74,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "KRX:292150": {
    "name": "TIGER 코리아Top 10",
-   "price": 27575,
-   "chg": -0.65,
+   "price": 28130,
+   "chg": 2.01,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "NYSE:CCJ": {
@@ -245,10 +245,10 @@
   },
   "KRX:471230": {
    "name": "KODEX 국고채10년액티브",
-   "price": 108645,
-   "chg": 0.39,
+   "price": 108930,
+   "chg": 0.26,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "NASDAQ:AVGO": {
@@ -269,50 +269,50 @@
   },
   "KRX:005930": {
    "name": "삼성전자",
-   "price": 186100,
-   "chg": -2.51,
+   "price": 187000,
+   "chg": 0.48,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "KRX:0138Y0": {
    "name": "PLUS 금채권혼합",
-   "price": 8965,
-   "chg": 1.47,
+   "price": 9005,
+   "chg": 0.45,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "KRX:352540": {
    "name": "KODEX 일본부동산리츠(H)",
-   "price": 10115,
-   "chg": -0.15,
+   "price": 10125,
+   "chg": 0.1,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "KRX:487240": {
    "name": "KODEX AI 전력핵심설비",
-   "price": 27610,
-   "chg": 1.21,
+   "price": 27925,
+   "chg": 1.14,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "KRX:446720": {
    "name": "SOL 미국배당다운존스",
-   "price": 13555,
-   "chg": -0.22,
+   "price": 13510,
+   "chg": -0.33,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "KRX:005380": {
    "name": "현대차",
-   "price": 268000,
-   "chg": -1.11,
+   "price": 270500,
+   "chg": 0.93,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "NASDAQ:ALAB": {
@@ -349,26 +349,26 @@
   },
   "KRX:455030": {
    "name": "KODEX 미국달러SOFR금리액티브(합성)",
-   "price": 11270,
-   "chg": -0.62,
+   "price": 11320,
+   "chg": 0.44,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "KRX:439870": {
    "name": "KODEX 국고채30년액티브",
-   "price": 97495,
-   "chg": 0.61,
+   "price": 97740,
+   "chg": 0.25,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "KRX:195980": {
    "name": "PLUS 신흥국MSCI(합성H)",
-   "price": 13110,
-   "chg": -1.65,
+   "price": 13300,
+   "chg": 1.45,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "NYSE:SGOV": {
@@ -389,10 +389,10 @@
   },
   "KRX:329200": {
    "name": "TIGER 리츠부동산인프라",
-   "price": 3630,
-   "chg": 1.11,
+   "price": 3690,
+   "chg": 1.65,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   },
   "NASDAQ:RGTI": {
@@ -421,62 +421,62 @@
   },
   "KRX:0273T0": {
    "name": "TIGER 미국3개지수액티브",
-   "price": 9870,
-   "chg": -1.15,
+   "price": 9905,
+   "chg": 0.35,
    "cur": "KRW",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "src": "pykrx"
   }
  },
  "news": {
   "kr": [
    {
-    "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향 - Chosunbiz",
+    "title": "미래에셋운용, ‘TIGER 미국3개지수액티브 ETF’로 장기 적립식 투자 공략 - 쿠키뉴스",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHZQZXZGMFBQZ014VWU2bWNReVdjX3pKc2lXbi04VnFDaHNLaWhHX2Nxbi1icjZTaEwxdWx2Y25ZVWFQX2t2QUV6bWFabC00MWpJbHQtNjZfZE9wUDMzczBwWDBxSGstR29DdjRMenEtTVlLQXpESWlIZGhXRkN0MWptSkJFUnhu0gGcAUFVX3lxTE1JWmd1S3VlbUJJbFF3VEhvUzdrWTI3Qmg4WmUwYlRIM0owbFBzY3AwWkxjbjhnd0c1YjNFcDAwYmMxRlZMTExNeDJMQm0zbzdLVmxpdDBYYnUyd1dYbllYQXFXTHllNDl5ci1YdERtQjdSNGVJTGlya2U3QWdVQUE3WmFXTEp1NXU4TVFtN0hHcU9tSUtWdG5LcFRnZw?oc=5",
-    "source": "Chosunbiz",
-    "at": "2026-12-08T08:27:00+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZaExjNGgxNDFNUHhsZDVCNDJ5eU5Qa3RvR3hzbHNVVWdRdTFKczhVbE42cEZBVFJva2Z6My1OWm1sekQyVWlYVHNLaldobFBMRkhSRFRTTWRtNW5SMHRvZW1fdw?oc=5",
+    "source": "쿠키뉴스",
+    "at": "2026-12-08T15:10:13+09:00",
     "via": "google-rss",
-    "stock": "삼성전자",
-    "code": "KRX:005930",
+    "stock": "TIGER 미국나스닥100",
+    "code": "KRX:133690",
     "today": true
    },
    {
-    "title": "현대차 캐스퍼 출시 5년 만에 부식 논란…유럽 수출형은 관통부식 12년 보증 - 뉴스필드",
+    "title": "[ETF] 하락장에 레버리지·파킹형 양손에 쥔 개미…\"외인은 韓 덜고 美 반도체 매수\" By 알파경제 alphabiz - Investing.com 한국어",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNRUtEXy1zdmlJZ3E3c19LQzgzaHd5YWF4R2NDalZIeTVoMHpvSzl0R0NCTUFKOE5mbXVKN1hVQlNxTjFvYWVwUTBheVl6a2xVQ2FLR0xYbWE3ZC1fd3Z3MzdJOWxROEJydldEQzh2dEhjVGtlZGZPN09EbUQ0NkpUX3VkUy1ma1BEODl3SGV2RmtfMFZhTVFhRXdobzdMWHhqYURCMEtISF9hSHNLT28wVmxRS19TdThFZkRhLVZyWDVROUZrcXNRYlBtNUFDTjNwSTZFSTNpQWF3YmJnbWRhVHdWeW5hSVpRSXllTl85MUd3Skp0TWhSWlJFUWlqZGNWVUFEb0t5aWQzUW1IcklHNjBxZDhtUG51SlFRSkpBbWdfWFlBMzFlVVVqdnF1b1dlVjBtdzNB?oc=5",
-    "source": "뉴스필드",
-    "at": "2026-12-08T06:42:27+09:00",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LUUk2Ry1FQXRsUkpBRGgzcEowWDRwQlVCSkQ0NkoyNndhcEkybWJQaW9Qa3BMQ1BiLVBac3h6bjd2N2JHUGlLOUdqY3VzTkpMcDc2bE9BYTQ3WGd5S0R5YUhmSWZRWTBBaXJRV3I5aUM?oc=5",
+    "source": "Investing.com 한국어",
+    "at": "2026-12-08T10:51:00+09:00",
     "via": "google-rss",
-    "stock": "현대차",
-    "code": "KRX:005380",
+    "stock": "TIGER 반도체TOP10",
+    "code": "KRX:396500",
     "today": true
    },
    {
-    "title": "‘대책없는 긍정왕’ 노무라마저…삼성전자 목표가 낮췄다 - 매일경제",
+    "title": "삼성자산운용, 만기매칭형 회사채 ETF 2종 합산 1조 돌파...경쟁사들은? - 초이스경제",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55bXRwZVloTnRndWxKWTQ1N0N6M0l6Y2RudjlQd090X2RjZG5KSjBqSV82NHJoZmVJR0JyZDh1WDJOWVZZd2RwTU5RUHZlaUdaWVE?oc=5",
-    "source": "매일경제",
-    "at": "2026-12-08T05:52:04+09:00",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Eelc4TFJQemppanRodzR0S05ZSk90U0Q4MDFmT1dJd0tfMlVORjNEQWhIZHBEVGM5LTZQclgyRFpLNjY2Ym1SMmxUVVhrOEtzbzJ1Q1F3S3lkZkVDRVNUR1czZG1LOUhIRVdCdlduc0dkb2_SAXNBVV95cUxNRHpXOExSUHpqaWp0aHc0dEtOWUpPdFNEODAxZk9XSXdLXzJVTkYzREFoSGRwRFRjOS02UHJYMkRaSzY2NmJtUjJsVFVYazhLc28ydUNRd0t5ZGZFQ0VTVEdXM2RtSzlISEVXQnZXbnNHZG9v?oc=5",
+    "source": "초이스경제",
+    "at": "2026-12-08T10:07:12+09:00",
     "via": "google-rss",
-    "stock": "삼성전자",
-    "code": "KRX:005930",
+    "stock": "KODEX 삼성전자SK하이닉스채권혼합50",
+    "code": "KRX:0177N0",
     "today": true
    }
   ],
   "us": [
    {
-    "title": "Waymo’s Sensor Stack Is “an Albatross,” Says Top VC Steve Jurvetson. That’s a Warning for Alphabet",
-    "summary": "Key TakeawaysFuture Ventures co-founder Steve Jurvetson said on 20VC that Waymo’s sensor stack is “an albatross,” as Waymo reportedly weighs a share sale at about $140 billion. If he’s right, Alphabet pays for that cost through Waymo’s losses as the fleet grows.",
-    "link": "https://www.tikr.com/blog/waymos-sensor-stack-is-an-albatross-says-top-vc-steve-jurvetson-thats-a-warning-for-alphabet?ref=yahoofinance&tlnk=yf-261207-rcgcm9pp",
-    "source": "TIKR",
-    "at": "2026-12-08T07:43:07+09:00",
+    "title": "Broadcom Q4 Preview: Analysts Expect Nearly Double Sales And Profit — But Will The Stock Shake Off AI Industry Weakness?",
+    "summary": "Despite incredible growth in recent quarters, Broadcom is about 35% from its peak and 11% year to date.",
+    "link": "https://stocktwits.com/news-articles/markets/equity/broadcom-q4-preview-analysts-expect-nearly-double-sales-and-profit-but-will-the-stock-shake-off-ai-industry-weakness/cN501f5R9ux",
+    "source": "Stocktwits",
+    "at": "2026-12-08T17:12:23+09:00",
     "via": "yfinance",
     "stock": "알파벳 C",
     "code": "NASDAQ:GOOG",
     "today": true,
-    "title_ko": "Waymo’s Sensor Stack Is “an Albatross,” Says Top VC Steve Jurvetson. That’s a Warning for Alphabet",
-    "summary_ko": "Key TakeawaysFuture Ventures co-founder Steve Jurvetson said on 20VC that Waymo’s sensor stack is “an albatross,” as Waymo reportedly weighs a share sale at about $140 billion. If he’s right, Alphabet pays for that cost through Waymo’s losses as the fleet grows."
+    "title_ko": "Broadcom Q4 Preview: Analysts Expect Nearly Double Sales And Profit — But Will The Stock Shake Off AI Industry Weakness?",
+    "summary_ko": "Despite incredible growth in recent quarters, Broadcom is about 35% from its peak and 11% year to date."
    },
    {
     "title": "Wall Street is sorting the AI trade by who can pay for it",
@@ -507,11 +507,10 @@
   ]
  },
  "briefing": {
-  "text": "12월 8일 브리핑 · 보유 53종목 중 상승 16, 하락 36\n## 시세\n- 상승: ACE KRX금현물 +2.9%, TIGER KRX금현물 +2.9%, 리케티 컴퓨팅 +1.9%\n- 하락: 뉴스케일 파워 -9.0%, 버티브 홀딩스 -8.8%, 퀀텀스케이프 -8.8%\n## 국내 뉴스\n- [삼성전자] 번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향 - Chosunbiz\n- [현대차] 현대차 캐스퍼 출시 5년 만에 부식 논란…유럽 수출형은 관통부식 12년 보증 - 뉴스필드\n- [삼성전자] ‘대책없는 긍정왕’ 노무라마저…삼성전자 목표가 낮췄다 - 매일경제\n## 해외 뉴스\n- [알파벳 C] Waymo’s Sensor Stack Is “an Albatross,” Says Top VC Steve Jurvetson. That’s a Warning for Alphabet — Key TakeawaysFuture Ventures co-founder Steve Jurvetson said on 20VC that Waymo’s sensor s\n- [엔비디아] Wall Street is sorting the AI trade by who can pay for it — Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN \n- [Advanced Micro Devices Inc] Why Cerebras is partnering with Nvidia — Cerebras (CBRS) CEO Andrew Feldman joins Deirdre Bosa Live to discuss why they are partner\n투자 판단은 본인 몫입니다.",
+  "text": "12월 8일 브리핑 · 보유 53종목 중 상승 33, 하락 19\n## 시세\n- 상승: PLUS 고배당주 +2.0%, TIGER 코리아Top 10 +2.0%, 리케티 컴퓨팅 +1.9%\n- 하락: 뉴스케일 파워 -9.0%, 버티브 홀딩스 -8.8%, 퀀텀스케이프 -8.8%\n## 국내 뉴스\n- [TIGER 미국나스닥100] 미래에셋운용, ‘TIGER 미국3개지수액티브 ETF’로 장기 적립식 투자 공략 - 쿠키뉴스\n- [TIGER 반도체TOP10] [ETF] 하락장에 레버리지·파킹형 양손에 쥔 개미…\"외인은 韓 덜고 美 반도체 매수\" By 알파경제 alphabiz - Investing.com 한국어\n- [KODEX 삼성전자SK하이닉스채권혼합50] 삼성자산운용, 만기매칭형 회사채 ETF 2종 합산 1조 돌파...경쟁사들은? - 초이스경제\n## 해외 뉴스\n- [알파벳 C] Broadcom Q4 Preview: Analysts Expect Nearly Double Sales And Profit — But Will The Stock Shake Off AI Industry Weakness? — Despite incredible growth in recent quarters, Broadcom is about 35% from its peak and 11% \n- [엔비디아] Wall Street is sorting the AI trade by who can pay for it — Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN \n- [Advanced Micro Devices Inc] Why Cerebras is partnering with Nvidia — Cerebras (CBRS) CEO Andrew Feldman joins Deirdre Bosa Live to discuss why they are partner\n투자 판단은 본인 몫입니다.",
   "by": "template"
  },
  "log": [
-  "구글 뉴스 RSS 실패(SOL 미국배당다운존스): not well-formed (invalid token): line 1, column 252",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function"
  ]
