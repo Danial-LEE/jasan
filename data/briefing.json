@@ -1,14 +1,14 @@
 {
- "at": "2026-12-09T18:37:48+09:00",
- "date": "2026-12-09",
+ "at": "2026-12-10T08:46:10+09:00",
+ "date": "2026-12-10",
  "count": 53,
  "prices": {
   "NASDAQ:QQQM": {
    "name": "INVESCO NASDAQ 100",
-   "price": 267.53,
-   "chg": 0.85,
+   "price": 269.17,
+   "chg": 0.61,
    "cur": "USD",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "yfinance"
   },
   "KRX:442570": {
@@ -93,10 +93,10 @@
   },
   "NASDAQ:GOOG": {
    "name": "알파벳 C",
-   "price": 280.06,
-   "chg": -1.38,
+   "price": 278.59,
+   "chg": -0.52,
    "cur": "USD",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "yfinance"
   },
   "KRX:453850": {
@@ -109,10 +109,10 @@
   },
   "NASDAQ:NVDA": {
    "name": "엔비디아",
-   "price": 129.86,
-   "chg": -0.77,
+   "price": 132.82,
+   "chg": 2.28,
    "cur": "USD",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "yfinance"
   },
   "KRX:0167A0": {
@@ -125,10 +125,10 @@
   },
   "NASDAQ:AMD": {
    "name": "Advanced Micro Devices Inc",
-   "price": 418.96,
-   "chg": -2.27,
+   "price": 437.85,
+   "chg": 4.51,
    "cur": "USD",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "yfinance"
   },
   "KRX:0041E0": {
@@ -181,42 +181,42 @@
   },
   "NYSE:BWXT": {
    "name": "BWX 테크놀로지스",
-   "price": 131.35,
-   "chg": 1.36,
+   "price": 135.13,
+   "chg": 2.88,
    "cur": "USD",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "yfinance"
   },
   "NASDAQ:MRVL": {
    "name": "마벨 테크놀로지 그룹",
-   "price": 146.79,
-   "chg": 0.05,
+   "price": 153.88,
+   "chg": 4.83,
    "cur": "USD",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "yfinance"
   },
   "NYSE:FCX": {
    "name": "프리포트 맥모란",
-   "price": 52.81,
-   "chg": 0.51,
+   "price": 53.89,
+   "chg": 2.05,
    "cur": "USD",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "yfinance"
   },
   "NYSE:LHX": {
    "name": "L3 해리스 테크놀로지스",
-   "price": 262.01,
-   "chg": -0.81,
+   "price": 263.5,
+   "chg": 0.57,
    "cur": "USD",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "yfinance"
   },
   "NYSE:GLW": {
    "name": "코닝",
-   "price": 106.85,
-   "chg": -0.23,
+   "price": 108.51,
+   "chg": 1.55,
    "cur": "USD",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "yfinance"
   },
   "KOSDAQ:376270": {
@@ -237,10 +237,10 @@
   },
   "NYSE:CCJ": {
    "name": "카메코",
-   "price": 65.38,
-   "chg": 0.54,
+   "price": 65.91,
+   "chg": 0.81,
    "cur": "USD",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "yfinance"
   },
   "KRX:471230": {
@@ -253,24 +253,24 @@
   },
   "NASDAQ:AVGO": {
    "name": "브로드컴",
-   "price": 312.04,
-   "chg": 0.59,
+   "price": 316.37,
+   "chg": 1.39,
    "cur": "USD",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "yfinance"
   },
   "NASDAQ:RMBS": {
    "name": "램버스",
-   "price": 78.53,
-   "chg": 0.08,
+   "price": 81.94,
+   "chg": 4.34,
    "cur": "USD",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "yfinance"
   },
   "KRX:005930": {
    "name": "삼성전자",
-   "price": 182200,
-   "chg": -2.15,
+   "price": 182400,
+   "chg": -2.04,
    "cur": "KRW",
    "date": "2026-12-09",
    "src": "pykrx"
@@ -309,42 +309,42 @@
   },
   "KRX:005380": {
    "name": "현대차",
-   "price": 274500,
-   "chg": 1.67,
+   "price": 273500,
+   "chg": 1.3,
    "cur": "KRW",
    "date": "2026-12-09",
    "src": "pykrx"
   },
   "NASDAQ:ALAB": {
    "name": "아스테스 랩스",
-   "price": 181.2,
-   "chg": -2.9,
+   "price": 192.18,
+   "chg": 6.06,
    "cur": "USD",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "yfinance"
   },
   "NYSE:VRT": {
    "name": "버티브 홀딩스",
-   "price": 178.85,
-   "chg": 2.33,
+   "price": 185.03,
+   "chg": 3.46,
    "cur": "USD",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "yfinance"
   },
   "NYSE:IONQ": {
    "name": "아이온큐",
-   "price": 31.05,
-   "chg": -0.51,
+   "price": 32.17,
+   "chg": 3.61,
    "cur": "USD",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "yfinance"
   },
   "NASDAQ:PLUG": {
    "name": "플러그 파워",
-   "price": 1.13,
-   "chg": -2.59,
+   "price": 1.09,
+   "chg": -3.54,
    "cur": "USD",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "yfinance"
   },
   "KRX:455030": {
@@ -374,17 +374,17 @@
   "NYSE:SGOV": {
    "name": "ISHARES 0-3TREASURY BOND",
    "price": 100.49,
-   "chg": 0.02,
+   "chg": 0.0,
    "cur": "USD",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "yfinance"
   },
   "NASDAQ:AUR": {
    "name": "오로라 이노베이션",
-   "price": 3.66,
-   "chg": -2.66,
+   "price": 3.59,
+   "chg": -1.91,
    "cur": "USD",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "yfinance"
   },
   "KRX:329200": {
@@ -397,26 +397,26 @@
   },
   "NASDAQ:RGTI": {
    "name": "리케티 컴퓨팅",
-   "price": 10.94,
-   "chg": 0.55,
+   "price": 11.3,
+   "chg": 3.29,
    "cur": "USD",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "yfinance"
   },
   "NYSE:SMR": {
    "name": "뉴스케일 파워",
-   "price": 3.22,
-   "chg": -0.62,
+   "price": 3.07,
+   "chg": -4.66,
    "cur": "USD",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "yfinance"
   },
   "NASDAQ:QS": {
    "name": "퀀텀스케이프",
-   "price": 2.85,
-   "chg": -2.4,
+   "price": 2.92,
+   "chg": 2.46,
    "cur": "USD",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "yfinance"
   },
   "KRX:0273T0": {
@@ -431,86 +431,87 @@
  "news": {
   "kr": [
    {
-    "title": "‘안전자산 金’의 배신에도 줍는 개미…안전자산 공식 깨져도 산다 - 메트로신문",
+    "title": "금값 반등에 금광주 들썩…고려아연·아이티센글로벌 '줍줍' 일어날까 - 핀포인트뉴스",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YNjZ4eUpiTngzVVF2bE0wWXlwZTZzSUNtSmh0bUFIeWd0Zmp0bk5MRDRBQndaQnhBemhFbzdaZGdJd2tUSTJ1SE1qWUp4Q3BiM3ZLWDhXSDEyc2ZJMTN4MQ?oc=5",
-    "source": "메트로신문",
-    "at": "2026-12-09T12:31:15+09:00",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96QjNZdU9nNnk0ckRwMFVYNEc4VFFOekQwRzdEeVllN0VXeUZUWVJsY2FMN0I2OFRzZmoyZloyZzFkbGtPZVBTS3hfMHROd1FROFF3YktZUl9tNlhNZVlwUExWUFZ2VUxkcDFrb2d6NFVzRXfSAXdBVV95cUxOX3p2Ql92cFBFbEFoVjA0eWotdzlIMkhidlRGdkNMcHZXV09KMnJqQ1V1WkxIM1k3QUJyWmsxRTg4bWxtRTYxT3pNUUw3MlJkVVlHSk9JM0lXeWRhX05lMExlS1lZZlVvMVdSbzl6TDJKcE4ybG5YNA?oc=5",
+    "source": "핀포인트뉴스",
+    "at": "2026-12-10T07:21:15+09:00",
     "via": "google-rss",
     "stock": "TIGER KRX금현물",
     "code": "KRX:0072R0",
     "today": true
    },
    {
-    "title": "12월초 전력기기 ETF 수익률 상위권…자금유입 순위는 엇갈려 - 연합뉴스",
+    "title": "500조 찍었던 ETF 시장…삼성·KB ‘선방’, 미래에셋 ‘주춤’ - 쿠키뉴스",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01cVVFQXR4VW5NeHl0NWxZcWE1UWtGQzQ3YlBJMVFkQm9zY19yenZmRFY5VWFRX1FYZmlLVUFaalV1cXplNFk5WU9jeFpIcEdkTjAxaUljYTJWLWpZMkNxY9IBYEFVX3lxTE01cVVFQXR4VW5NeHl0NWxZcWE1UWtGQzQ3YlBJMVFkQm9zY19yenZmRFY5VWFRX1FYZmlLVUFaalV1cXplNFk5WU9jeFpIcEdkTjAxaUljYTJWLWpZMkNxYw?oc=5",
-    "source": "연합뉴스",
-    "at": "2026-12-09T10:13:11+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rODQ4bjRRcVdjbVBBUG9ibkVmTXFrVHFGSVM1VFluTmdKTUFYWThsSHA3RGlvTXdmV3FyYnZTQzRqUXQwUTMyZmxObmNWc01QM2lFTW5iLUZvck9DQ05QQWtHbw?oc=5",
+    "source": "쿠키뉴스",
+    "at": "2026-12-10T06:00:07+09:00",
     "via": "google-rss",
-    "stock": "TIGER 미국나스닥100",
-    "code": "KRX:133690",
+    "stock": "KODEX 삼성전자SK하이닉스채권혼합50",
+    "code": "KRX:0177N0",
     "today": true
    },
    {
-    "title": "韓美日에 中도 넣었다 … '메모리 국가대표' 다 담은 첫 ETF - 매일경제 마켓",
+    "title": "[N2 포커스] 금통위 전후 ETF 거래 보니…'KODEX 코스닥150' 4위 → 2위 - 뉴스투데이",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95YzVPNkR5R2RwX3JNcFplR3hja3lEZE9JTjUzdFRzWXVLaEF2ZEsyNTBXdHpBc0RiVFF6ZWZWVjRGekJ6SDROb3FkRm9SRDJUcWc?oc=5",
-    "source": "매일경제 마켓",
-    "at": "2026-12-09T17:37:36+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uYTJveks0RHJwdWpqY2ZrVVA2cFM0UC1QN0h0S3FqRUxPb3NxVHZxQlZPa3RHb0IweUMwSU5mZDdQQlZ3RjhNam9sVWJLOENMT3hNOWYxRi1ybkdmemc?oc=5",
+    "source": "뉴스투데이",
+    "at": "2026-12-10T05:41:00+09:00",
     "via": "google-rss",
-    "stock": "TIGER 반도체TOP10",
-    "code": "KRX:396500",
+    "stock": "SOL AI반도체TOP2플러스",
+    "code": "KRX:0167A0",
     "today": true
    }
   ],
   "us": [
    {
-    "title": "The 3 Best Tech ETFs for New Investors",
-    "summary": "The tech sector is filled with opportunities, and these tech ETFs ensure that you don't have to guess the next winner.",
-    "link": "https://www.fool.com/investing/2026/12/08/the-3-best-tech-etfs-for-new-investors/",
+    "title": "Why Bitcoin Is Gaining Again",
+    "summary": "A new Google paper says future quantum computers could crack a bitcoin key in about 21 seconds. Bitcoin rallied anyway.",
+    "link": "https://www.fool.com/investing/2026/12/09/why-bitcoin-is-gaining-again/",
     "source": "Motley Fool",
-    "at": "2026-12-09T04:44:02+09:00",
-    "via": "yfinance",
-    "stock": "INVESCO NASDAQ 100",
-    "code": "NASDAQ:QQQM",
-    "today": true,
-    "title_ko": "The 3 Best Tech ETFs for New Investors",
-    "summary_ko": "The tech sector is filled with opportunities, and these tech ETFs ensure that you don't have to guess the next winner."
-   },
-   {
-    "title": "Greg Abel Is Holding On to Warren Buffett's Coca-Cola Stake. New Investors Should Be Patient.",
-    "summary": "Berkshire's legendary beverage stake still looks untouchable, but today's buyers aren't getting the same deal Buffett did.",
-    "link": "https://www.fool.com/investing/2026/12/09/greg-abel-is-holding-on-to-warren-buffett-s-coca-cola-stake-new-investors-should-be-patient/",
-    "source": "Motley Fool",
-    "at": "2026-12-09T16:25:02+09:00",
+    "at": "2026-12-10T08:28:02+09:00",
     "via": "yfinance",
     "stock": "알파벳 C",
     "code": "NASDAQ:GOOG",
     "today": true,
-    "title_ko": "Greg Abel Is Holding On to Warren Buffett's Coca-Cola Stake. New Investors Should Be Patient.",
-    "summary_ko": "Berkshire's legendary beverage stake still looks untouchable, but today's buyers aren't getting the same deal Buffett did."
+    "title_ko": "Why Bitcoin Is Gaining Again",
+    "summary_ko": "A new Google paper says future quantum computers could crack a bitcoin key in about 21 seconds. Bitcoin rallied anyway."
    },
    {
-    "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
-    "summary": "The DOJ has unsealed an indictment charging a Chinese executive with facilitating Nvidia chip smuggling to China.",
-    "link": "https://finance.yahoo.com/technology/article/justice-department-indicts-chinese-executive-in-nvidia-chip-smuggling-case-174533464.html",
+    "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing",
+    "summary": "Nvidia says losing Jensen Huang, investigations as new risk factors in its latest 10-Q.",
+    "link": "https://finance.yahoo.com/technology/article/nvidia-lists-losing-jensen-huang-investigations-as-new-risk-factors-in-delayed-10-q-filing-224819578.html",
     "source": "Yahoo Finance",
-    "at": "2026-12-09T02:45:33+09:00",
+    "at": "2026-12-10T07:48:19+09:00",
     "via": "yfinance",
     "stock": "엔비디아",
     "code": "NASDAQ:NVDA",
     "today": true,
-    "title_ko": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
-    "summary_ko": "The DOJ has unsealed an indictment charging a Chinese executive with facilitating Nvidia chip smuggling to China."
+    "title_ko": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing",
+    "summary_ko": "Nvidia says losing Jensen Huang, investigations as new risk factors in its latest 10-Q."
+   },
+   {
+    "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
+    "summary": "The AI infrastructure build-out will keep heating up in 2027.",
+    "link": "https://www.fool.com/investing/2026/12/09/amd-broadcom-or-nvidia-which-ai-chip-stock-is-the-best-buy-for-2027/",
+    "source": "Motley Fool",
+    "at": "2026-12-10T05:50:01+09:00",
+    "via": "yfinance",
+    "stock": "Advanced Micro Devices Inc",
+    "code": "NASDAQ:AMD",
+    "today": true,
+    "title_ko": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
+    "summary_ko": "The AI infrastructure build-out will keep heating up in 2027."
    }
   ]
  },
  "briefing": {
-  "text": "12월 9일 브리핑 · 보유 53종목 중 상승 18, 하락 32\n## 시세\n- 상승: KODEX 현대차로보틱스맬류체인TOP3플러스 +2.6%, 버티브 홀딩스 +2.3%, 현대차 +1.7%\n- 하락: SOL AI반도체TOP2플러스 -3.1%, HEM파마 -2.9%, 아스테스 랩스 -2.9%\n## 국내 뉴스\n- [TIGER KRX금현물] ‘안전자산 金’의 배신에도 줍는 개미…안전자산 공식 깨져도 산다 - 메트로신문\n- [TIGER 미국나스닥100] 12월초 전력기기 ETF 수익률 상위권…자금유입 순위는 엇갈려 - 연합뉴스\n- [TIGER 반도체TOP10] 韓美日에 中도 넣었다 … '메모리 국가대표' 다 담은 첫 ETF - 매일경제 마켓\n## 해외 뉴스\n- [INVESCO NASDAQ 100] The 3 Best Tech ETFs for New Investors — The tech sector is filled with opportunities, and these tech ETFs ensure that you don't ha\n- [알파벳 C] Greg Abel Is Holding On to Warren Buffett's Coca-Cola Stake. New Investors Should Be Patient. — Berkshire's legendary beverage stake still looks untouchable, but today's buyers aren't ge\n- [엔비디아] Justice Department indicts Chinese executive in Nvidia chip smuggling case — The DOJ has unsealed an indictment charging a Chinese executive with facilitating Nvidia c\n투자 판단은 본인 몫입니다.",
+  "text": "12월 10일 브리핑 · 보유 53종목 중 상승 24, 하락 25\n## 시세\n- 상승: 아스테스 랩스 +6.1%, 마벨 테크놀로지 그룹 +4.8%, Advanced Micro Devices Inc +4.5%\n- 하락: 뉴스케일 파워 -4.7%, 플러그 파워 -3.5%, SOL AI반도체TOP2플러스 -3.1%\n## 국내 뉴스\n- [TIGER KRX금현물] 금값 반등에 금광주 들썩…고려아연·아이티센글로벌 '줍줍' 일어날까 - 핀포인트뉴스\n- [KODEX 삼성전자SK하이닉스채권혼합50] 500조 찍었던 ETF 시장…삼성·KB ‘선방’, 미래에셋 ‘주춤’ - 쿠키뉴스\n- [SOL AI반도체TOP2플러스] [N2 포커스] 금통위 전후 ETF 거래 보니…'KODEX 코스닥150' 4위 → 2위 - 뉴스투데이\n## 해외 뉴스\n- [알파벳 C] Why Bitcoin Is Gaining Again — A new Google paper says future quantum computers could crack a bitcoin key in about 21 sec\n- [엔비디아] Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing — Nvidia says losing Jensen Huang, investigations as new risk factors in its latest 10-Q.\n- [Advanced Micro Devices Inc] AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027? — The AI infrastructure build-out will keep heating up in 2027.\n투자 판단은 본인 몫입니다.",
   "by": "template"
  },
  "log": [
+  "구글 뉴스 RSS 실패(ACE KRX금현물): not well-formed (invalid token): line 1, column 252",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function"
  ]
