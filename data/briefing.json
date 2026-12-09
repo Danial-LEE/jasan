@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T08:45:39+09:00",
+ "at": "2026-12-09T18:37:48+09:00",
  "date": "2026-12-09",
  "count": 53,
  "prices": {
@@ -13,82 +13,82 @@
   },
   "KRX:442570": {
    "name": "RISE TDF2050액티브 적격",
-   "price": 15800,
-   "chg": 0.77,
+   "price": 15785,
+   "chg": -0.09,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "KRX:0072R0": {
    "name": "TIGER KRX금현물",
-   "price": 10745,
-   "chg": 1.27,
+   "price": 10640,
+   "chg": -0.98,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "KRX:426030": {
    "name": "TIME 미국나스닥100액브",
-   "price": 34830,
-   "chg": -0.39,
+   "price": 34100,
+   "chg": -2.1,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "KRX:459580": {
    "name": "KODEX CD금리액티브(합성)",
-   "price": 1073890,
+   "price": 1073990,
    "chg": 0.01,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "KRX:456610": {
    "name": "TIGER 미국달러SOFR금리액티브(합성)",
-   "price": 57890,
-   "chg": 0.43,
+   "price": 57870,
+   "chg": -0.03,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "KRX:161510": {
    "name": "PLUS 고배당주",
-   "price": 22470,
-   "chg": 2.02,
+   "price": 22460,
+   "chg": -0.04,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "KRX:133690": {
    "name": "TIGER 미국나스닥100",
-   "price": 155795,
-   "chg": 0.37,
+   "price": 154115,
+   "chg": -1.08,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "KRX:396500": {
    "name": "TIGER 반도체TOP10",
-   "price": 26600,
-   "chg": 1.86,
+   "price": 25895,
+   "chg": -2.65,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "KRX:0177N0": {
    "name": "KODEX 삼성전자SK하이닉스채권혼합50",
-   "price": 12365,
-   "chg": 0.53,
+   "price": 12180,
+   "chg": -1.5,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "KRX:0183J0": {
    "name": "TIGER 미국우주테크",
-   "price": 5580,
-   "chg": -0.09,
+   "price": 5540,
+   "chg": -0.72,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "NASDAQ:GOOG": {
@@ -101,10 +101,10 @@
   },
   "KRX:453850": {
    "name": "ACE 미국30년국채액티브(H)",
-   "price": 7045,
-   "chg": 0.28,
+   "price": 7050,
+   "chg": 0.07,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "NASDAQ:NVDA": {
@@ -117,10 +117,10 @@
   },
   "KRX:0167A0": {
    "name": "SOL AI반도체TOP2플러스",
-   "price": 12805,
-   "chg": 1.91,
+   "price": 12410,
+   "chg": -3.08,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "NASDAQ:AMD": {
@@ -133,50 +133,50 @@
   },
   "KRX:0041E0": {
    "name": "KODEX 미국S&P500엑티브",
-   "price": 13620,
-   "chg": 0.07,
+   "price": 13560,
+   "chg": -0.44,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "KRX:449170": {
    "name": "TIGER KOFR금리액티브(합성)",
-   "price": 110700,
-   "chg": 0.01,
+   "price": 110705,
+   "chg": 0.0,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "KRX:438080": {
    "name": "ACE S&P500미국채혼합50액티브",
-   "price": 13140,
-   "chg": 0.19,
+   "price": 13080,
+   "chg": -0.46,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "KRX:411060": {
    "name": "ACE KRX금현물",
-   "price": 22495,
-   "chg": 1.33,
+   "price": 22280,
+   "chg": -0.96,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "KRX:0204D0": {
    "name": "KODEX 현대차로보틱스맬류체인TOP3플러스",
-   "price": 4900,
-   "chg": 0.62,
+   "price": 5030,
+   "chg": 2.65,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "KRX:360750": {
    "name": "TIGER 미국S&P500",
-   "price": 23740,
-   "chg": 0.17,
+   "price": 23590,
+   "chg": -0.63,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "NYSE:BWXT": {
@@ -221,18 +221,18 @@
   },
   "KOSDAQ:376270": {
    "name": "HEM파마",
-   "price": 27550,
-   "chg": 1.47,
+   "price": 26750,
+   "chg": -2.9,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "KRX:292150": {
    "name": "TIGER 코리아Top 10",
-   "price": 28130,
-   "chg": 2.01,
+   "price": 27620,
+   "chg": -1.81,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "NYSE:CCJ": {
@@ -245,10 +245,10 @@
   },
   "KRX:471230": {
    "name": "KODEX 국고채10년액티브",
-   "price": 108930,
-   "chg": 0.26,
+   "price": 109415,
+   "chg": 0.45,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "NASDAQ:AVGO": {
@@ -269,50 +269,50 @@
   },
   "KRX:005930": {
    "name": "삼성전자",
-   "price": 186200,
-   "chg": 0.05,
+   "price": 182200,
+   "chg": -2.15,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "KRX:0138Y0": {
    "name": "PLUS 금채권혼합",
-   "price": 9005,
-   "chg": 0.45,
+   "price": 8985,
+   "chg": -0.22,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "KRX:352540": {
    "name": "KODEX 일본부동산리츠(H)",
-   "price": 10125,
-   "chg": 0.1,
+   "price": 10200,
+   "chg": 0.74,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "KRX:487240": {
    "name": "KODEX AI 전력핵심설비",
-   "price": 27925,
-   "chg": 1.14,
+   "price": 27125,
+   "chg": -2.86,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "KRX:446720": {
    "name": "SOL 미국배당다운존스",
-   "price": 13510,
-   "chg": -0.33,
+   "price": 13535,
+   "chg": 0.19,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "KRX:005380": {
    "name": "현대차",
-   "price": 270000,
-   "chg": 0.75,
+   "price": 274500,
+   "chg": 1.67,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "NASDAQ:ALAB": {
@@ -350,25 +350,25 @@
   "KRX:455030": {
    "name": "KODEX 미국달러SOFR금리액티브(합성)",
    "price": 11320,
-   "chg": 0.44,
+   "chg": 0.0,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "KRX:439870": {
    "name": "KODEX 국고채30년액티브",
-   "price": 97740,
-   "chg": 0.25,
+   "price": 98855,
+   "chg": 1.14,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "KRX:195980": {
    "name": "PLUS 신흥국MSCI(합성H)",
-   "price": 13300,
-   "chg": 1.45,
+   "price": 13150,
+   "chg": -1.13,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "NYSE:SGOV": {
@@ -390,9 +390,9 @@
   "KRX:329200": {
    "name": "TIGER 리츠부동산인프라",
    "price": 3690,
-   "chg": 1.65,
+   "chg": 0.0,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   },
   "NASDAQ:RGTI": {
@@ -421,46 +421,46 @@
   },
   "KRX:0273T0": {
    "name": "TIGER 미국3개지수액티브",
-   "price": 9905,
-   "chg": 0.35,
+   "price": 9825,
+   "chg": -0.81,
    "cur": "KRW",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "src": "pykrx"
   }
  },
  "news": {
   "kr": [
    {
-    "title": "삼성전자, 일상용 안경에 AI 입혔다 - 디일렉",
+    "title": "‘안전자산 金’의 배신에도 줍는 개미…안전자산 공식 깨져도 산다 - 메트로신문",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ibXNwWl92Vm02YklIY2lBVEsyVGZLQU12dGpwbFdEYVU5cDhWWmhYeHJNTVZxZ09qODVuVUJQa2RrV0tockwtMUZYSldHV3VzdWxjSEN4YmNXbkpuQzNvTHVLRDdQUQ?oc=5",
-    "source": "디일렉",
-    "at": "2026-12-09T00:00:00+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YNjZ4eUpiTngzVVF2bE0wWXlwZTZzSUNtSmh0bUFIeWd0Zmp0bk5MRDRBQndaQnhBemhFbzdaZGdJd2tUSTJ1SE1qWUp4Q3BiM3ZLWDhXSDEyc2ZJMTN4MQ?oc=5",
+    "source": "메트로신문",
+    "at": "2026-12-09T12:31:15+09:00",
     "via": "google-rss",
-    "stock": "삼성전자",
-    "code": "KRX:005930",
+    "stock": "TIGER KRX금현물",
+    "code": "KRX:0072R0",
     "today": true
    },
    {
-    "title": "정의선 회장 공들이는 인도 시장…현대차·기아 판매 12.5% 늘었다 - 머니투데이",
+    "title": "12월초 전력기기 ETF 수익률 상위권…자금유입 순위는 엇갈려 - 연합뉴스",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzSmdWdDJfZWZOZmNTT3AtdnJIc25DZkEyRTlJX2ZudkJNcnNRT01tUldrVHhSa0JZUlBUZkVvbVNqY0JrN0g4QzhZTGNfMDJ1WjFJYnlGOUxIN29aTHlqMXhFVVRPcmpBZERHQtIBckFVX3lxTFBOdnhNbnBOZEFMU1Z0RXNXVUpNTFlqYlpZcFppQkVjOGwwbnBwLUtZNTVaNU5vS20yR0cySkRpbnBpSzZsZF9sM2h5MDZDc3FiSmVFS2JwemlUYm5TdTdmV1JrU1F2bW93RzkxMHpnelB6Zw?oc=5",
-    "source": "머니투데이",
-    "at": "2026-12-09T05:30:00+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01cVVFQXR4VW5NeHl0NWxZcWE1UWtGQzQ3YlBJMVFkQm9zY19yenZmRFY5VWFRX1FYZmlLVUFaalV1cXplNFk5WU9jeFpIcEdkTjAxaUljYTJWLWpZMkNxY9IBYEFVX3lxTE01cVVFQXR4VW5NeHl0NWxZcWE1UWtGQzQ3YlBJMVFkQm9zY19yenZmRFY5VWFRX1FYZmlLVUFaalV1cXplNFk5WU9jeFpIcEdkTjAxaUljYTJWLWpZMkNxYw?oc=5",
+    "source": "연합뉴스",
+    "at": "2026-12-09T10:13:11+09:00",
     "via": "google-rss",
-    "stock": "현대차",
-    "code": "KRX:005380",
+    "stock": "TIGER 미국나스닥100",
+    "code": "KRX:133690",
     "today": true
    },
    {
-    "title": "삼성전자, 미국 냉각업체 모덱서스 19조원에 인수 - 조선일보",
+    "title": "韓美日에 中도 넣었다 … '메모리 국가대표' 다 담은 첫 ETF - 매일경제 마켓",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQldvUGdkaWtlYmJTbS1FM0VJWldVNVc5dVRSNEtlSmdoU0FXUkNWSmZXZVJSeUotanh3VHJUUHNXUk4xN0dsdWRsalVrQlJTQkNQR2ZoN1V2bkxoazNCXzlhSFpFUXhKVjhEbFRmRWJkRDFyUEhJMF9BU3I3YndOWE1GSQ?oc=5",
-    "source": "조선일보",
-    "at": "2026-12-09T08:03:00+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95YzVPNkR5R2RwX3JNcFplR3hja3lEZE9JTjUzdFRzWXVLaEF2ZEsyNTBXdHpBc0RiVFF6ZWZWVjRGekJ6SDROb3FkRm9SRDJUcWc?oc=5",
+    "source": "매일경제 마켓",
+    "at": "2026-12-09T17:37:36+09:00",
     "via": "google-rss",
-    "stock": "삼성전자",
-    "code": "KRX:005930",
+    "stock": "TIGER 반도체TOP10",
+    "code": "KRX:396500",
     "today": true
    }
   ],
@@ -479,17 +479,17 @@
     "summary_ko": "The tech sector is filled with opportunities, and these tech ETFs ensure that you don't have to guess the next winner."
    },
    {
-    "title": "Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic",
-    "summary": "Key TakeawaysOn Dec. 8, Microsoft called for AI safety rules, including government tests of frontier models and customer checks by cloud providers, and its stock rose 4%.",
-    "link": "https://www.tikr.com/blog/satya-nadella-says-ai-safety-cant-wait-microsoft-can-afford-rules-that-slow-openai-and-anthropic?ref=yahoofinance&tlnk=yf-261208-vpmmj5rx",
-    "source": "TIKR",
-    "at": "2026-12-09T07:35:26+09:00",
+    "title": "Greg Abel Is Holding On to Warren Buffett's Coca-Cola Stake. New Investors Should Be Patient.",
+    "summary": "Berkshire's legendary beverage stake still looks untouchable, but today's buyers aren't getting the same deal Buffett did.",
+    "link": "https://www.fool.com/investing/2026/12/09/greg-abel-is-holding-on-to-warren-buffett-s-coca-cola-stake-new-investors-should-be-patient/",
+    "source": "Motley Fool",
+    "at": "2026-12-09T16:25:02+09:00",
     "via": "yfinance",
     "stock": "알파벳 C",
     "code": "NASDAQ:GOOG",
     "today": true,
-    "title_ko": "Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic",
-    "summary_ko": "Key TakeawaysOn Dec. 8, Microsoft called for AI safety rules, including government tests of frontier models and customer checks by cloud providers, and its stock rose 4%."
+    "title_ko": "Greg Abel Is Holding On to Warren Buffett's Coca-Cola Stake. New Investors Should Be Patient.",
+    "summary_ko": "Berkshire's legendary beverage stake still looks untouchable, but today's buyers aren't getting the same deal Buffett did."
    },
    {
     "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
@@ -507,13 +507,10 @@
   ]
  },
  "briefing": {
-  "text": "12월 9일 브리핑 · 보유 53종목 중 상승 39, 하락 14\n## 시세\n- 상승: 버티브 홀딩스 +2.3%, PLUS 고배당주 +2.0%, TIGER 코리아Top 10 +2.0%\n- 하락: 아스테스 랩스 -2.9%, 오로라 이노베이션 -2.7%, 플러그 파워 -2.6%\n## 국내 뉴스\n- [삼성전자] 삼성전자, 일상용 안경에 AI 입혔다 - 디일렉\n- [현대차] 정의선 회장 공들이는 인도 시장…현대차·기아 판매 12.5% 늘었다 - 머니투데이\n- [삼성전자] 삼성전자, 미국 냉각업체 모덱서스 19조원에 인수 - 조선일보\n## 해외 뉴스\n- [INVESCO NASDAQ 100] The 3 Best Tech ETFs for New Investors — The tech sector is filled with opportunities, and these tech ETFs ensure that you don't ha\n- [알파벳 C] Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic — Key TakeawaysOn Dec.\n- [엔비디아] Justice Department indicts Chinese executive in Nvidia chip smuggling case — The DOJ has unsealed an indictment charging a Chinese executive with facilitating Nvidia c\n투자 판단은 본인 몫입니다.",
+  "text": "12월 9일 브리핑 · 보유 53종목 중 상승 18, 하락 32\n## 시세\n- 상승: KODEX 현대차로보틱스맬류체인TOP3플러스 +2.6%, 버티브 홀딩스 +2.3%, 현대차 +1.7%\n- 하락: SOL AI반도체TOP2플러스 -3.1%, HEM파마 -2.9%, 아스테스 랩스 -2.9%\n## 국내 뉴스\n- [TIGER KRX금현물] ‘안전자산 金’의 배신에도 줍는 개미…안전자산 공식 깨져도 산다 - 메트로신문\n- [TIGER 미국나스닥100] 12월초 전력기기 ETF 수익률 상위권…자금유입 순위는 엇갈려 - 연합뉴스\n- [TIGER 반도체TOP10] 韓美日에 中도 넣었다 … '메모리 국가대표' 다 담은 첫 ETF - 매일경제 마켓\n## 해외 뉴스\n- [INVESCO NASDAQ 100] The 3 Best Tech ETFs for New Investors — The tech sector is filled with opportunities, and these tech ETFs ensure that you don't ha\n- [알파벳 C] Greg Abel Is Holding On to Warren Buffett's Coca-Cola Stake. New Investors Should Be Patient. — Berkshire's legendary beverage stake still looks untouchable, but today's buyers aren't ge\n- [엔비디아] Justice Department indicts Chinese executive in Nvidia chip smuggling case — The DOJ has unsealed an indictment charging a Chinese executive with facilitating Nvidia c\n투자 판단은 본인 몫입니다.",
   "by": "template"
  },
  "log": [
-  "구글 뉴스 RSS 실패(TIGER 코리아Top 10): not well-formed (invalid token): line 1, column 252",
-  "구글 뉴스 RSS 실패(SOL 미국배당다운존스): not well-formed (invalid token): line 1, column 252",
-  "구글 뉴스 RSS 실패(TIGER 미국3개지수액티브): not well-formed (invalid token): line 1, column 252",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function"
  ]
