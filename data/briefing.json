@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T08:46:10+09:00",
+ "at": "2026-12-10T18:43:56+09:00",
  "date": "2026-12-10",
  "count": 53,
  "prices": {
@@ -14,81 +14,81 @@
   "KRX:442570": {
    "name": "RISE TDF2050액티브 적격",
    "price": 15785,
-   "chg": -0.09,
+   "chg": 0.0,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "KRX:0072R0": {
    "name": "TIGER KRX금현물",
-   "price": 10640,
-   "chg": -0.98,
+   "price": 10710,
+   "chg": 0.66,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "KRX:426030": {
    "name": "TIME 미국나스닥100액브",
-   "price": 34100,
-   "chg": -2.1,
+   "price": 34410,
+   "chg": 0.91,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "KRX:459580": {
    "name": "KODEX CD금리액티브(합성)",
-   "price": 1073990,
-   "chg": 0.01,
+   "price": 1074295,
+   "chg": 0.03,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "KRX:456610": {
    "name": "TIGER 미국달러SOFR금리액티브(합성)",
-   "price": 57870,
-   "chg": -0.03,
+   "price": 57930,
+   "chg": 0.1,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "KRX:161510": {
    "name": "PLUS 고배당주",
-   "price": 22460,
-   "chg": -0.04,
+   "price": 22420,
+   "chg": -0.18,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "KRX:133690": {
    "name": "TIGER 미국나스닥100",
-   "price": 154115,
-   "chg": -1.08,
+   "price": 155000,
+   "chg": 0.57,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "KRX:396500": {
    "name": "TIGER 반도체TOP10",
-   "price": 25895,
-   "chg": -2.65,
+   "price": 26510,
+   "chg": 2.37,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "KRX:0177N0": {
    "name": "KODEX 삼성전자SK하이닉스채권혼합50",
-   "price": 12180,
-   "chg": -1.5,
+   "price": 12425,
+   "chg": 2.01,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "KRX:0183J0": {
    "name": "TIGER 미국우주테크",
-   "price": 5540,
-   "chg": -0.72,
+   "price": 5720,
+   "chg": 3.25,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "NASDAQ:GOOG": {
@@ -101,10 +101,10 @@
   },
   "KRX:453850": {
    "name": "ACE 미국30년국채액티브(H)",
-   "price": 7050,
-   "chg": 0.07,
+   "price": 7075,
+   "chg": 0.35,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "NASDAQ:NVDA": {
@@ -117,10 +117,10 @@
   },
   "KRX:0167A0": {
    "name": "SOL AI반도체TOP2플러스",
-   "price": 12410,
-   "chg": -3.08,
+   "price": 12750,
+   "chg": 2.74,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "NASDAQ:AMD": {
@@ -133,50 +133,50 @@
   },
   "KRX:0041E0": {
    "name": "KODEX 미국S&P500엑티브",
-   "price": 13560,
-   "chg": -0.44,
+   "price": 13600,
+   "chg": 0.29,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "KRX:449170": {
    "name": "TIGER KOFR금리액티브(합성)",
-   "price": 110705,
-   "chg": 0.0,
+   "price": 110735,
+   "chg": 0.03,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "KRX:438080": {
    "name": "ACE S&P500미국채혼합50액티브",
-   "price": 13080,
-   "chg": -0.46,
+   "price": 13130,
+   "chg": 0.38,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "KRX:411060": {
    "name": "ACE KRX금현물",
-   "price": 22280,
-   "chg": -0.96,
+   "price": 22470,
+   "chg": 0.85,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "KRX:0204D0": {
    "name": "KODEX 현대차로보틱스맬류체인TOP3플러스",
-   "price": 5030,
-   "chg": 2.65,
+   "price": 5095,
+   "chg": 1.29,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "KRX:360750": {
    "name": "TIGER 미국S&P500",
-   "price": 23590,
-   "chg": -0.63,
+   "price": 23630,
+   "chg": 0.17,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "NYSE:BWXT": {
@@ -221,18 +221,18 @@
   },
   "KOSDAQ:376270": {
    "name": "HEM파마",
-   "price": 26750,
-   "chg": -2.9,
+   "price": 26850,
+   "chg": 0.37,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "KRX:292150": {
    "name": "TIGER 코리아Top 10",
-   "price": 27620,
-   "chg": -1.81,
+   "price": 28215,
+   "chg": 2.15,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "NYSE:CCJ": {
@@ -245,10 +245,10 @@
   },
   "KRX:471230": {
    "name": "KODEX 국고채10년액티브",
-   "price": 109415,
-   "chg": 0.45,
+   "price": 109405,
+   "chg": -0.01,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "NASDAQ:AVGO": {
@@ -269,50 +269,50 @@
   },
   "KRX:005930": {
    "name": "삼성전자",
-   "price": 182400,
-   "chg": -2.04,
+   "price": 186300,
+   "chg": 2.14,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "KRX:0138Y0": {
    "name": "PLUS 금채권혼합",
-   "price": 8985,
-   "chg": -0.22,
+   "price": 8995,
+   "chg": 0.11,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "KRX:352540": {
    "name": "KODEX 일본부동산리츠(H)",
-   "price": 10200,
-   "chg": 0.74,
+   "price": 10230,
+   "chg": 0.29,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "KRX:487240": {
    "name": "KODEX AI 전력핵심설비",
-   "price": 27125,
-   "chg": -2.86,
+   "price": 27585,
+   "chg": 1.7,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "KRX:446720": {
    "name": "SOL 미국배당다운존스",
-   "price": 13535,
-   "chg": 0.19,
+   "price": 13485,
+   "chg": -0.37,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "KRX:005380": {
    "name": "현대차",
-   "price": 273500,
-   "chg": 1.3,
+   "price": 276000,
+   "chg": 0.91,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "NASDAQ:ALAB": {
@@ -349,26 +349,26 @@
   },
   "KRX:455030": {
    "name": "KODEX 미국달러SOFR금리액티브(합성)",
-   "price": 11320,
-   "chg": 0.0,
+   "price": 11305,
+   "chg": -0.13,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "KRX:439870": {
    "name": "KODEX 국고채30년액티브",
-   "price": 98855,
-   "chg": 1.14,
+   "price": 99300,
+   "chg": 0.45,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "KRX:195980": {
    "name": "PLUS 신흥국MSCI(합성H)",
-   "price": 13150,
-   "chg": -1.13,
+   "price": 13295,
+   "chg": 1.1,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "NYSE:SGOV": {
@@ -389,10 +389,10 @@
   },
   "KRX:329200": {
    "name": "TIGER 리츠부동산인프라",
-   "price": 3690,
-   "chg": 0.0,
+   "price": 3665,
+   "chg": -0.68,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   },
   "NASDAQ:RGTI": {
@@ -421,10 +421,10 @@
   },
   "KRX:0273T0": {
    "name": "TIGER 미국3개지수액티브",
-   "price": 9825,
-   "chg": -0.81,
+   "price": 9845,
+   "chg": 0.2,
    "cur": "KRW",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "pykrx"
   }
  },
@@ -433,85 +433,84 @@
    {
     "title": "금값 반등에 금광주 들썩…고려아연·아이티센글로벌 '줍줍' 일어날까 - 핀포인트뉴스",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96QjNZdU9nNnk0ckRwMFVYNEc4VFFOekQwRzdEeVllN0VXeUZUWVJsY2FMN0I2OFRzZmoyZloyZzFkbGtPZVBTS3hfMHROd1FROFF3YktZUl9tNlhNZVlwUExWUFZ2VUxkcDFrb2d6NFVzRXfSAXdBVV95cUxOX3p2Ql92cFBFbEFoVjA0eWotdzlIMkhidlRGdkNMcHZXV09KMnJqQ1V1WkxIM1k3QUJyWmsxRTg4bWxtRTYxT3pNUUw3MlJkVVlHSk9JM0lXeWRhX05lMExlS1lZZlVvMVdSbzl6TDJKcE4ybG5YNA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fenZCX3ZwUEVsQWhWMDR5ai13OUgySGJ2VEZ2Q0xwdldXT0oycmpDVXVaTEgzWTdBQnJaazFFODhtbG1FNjFPek1RTDcyUmRVWUdKT0kzSVd5ZGFfTmUwTGVLWVlmVW8xV1JvOXpMMkpwTjJsblg00gF3QVVfeXFMTl96dkJfdnBQRWxBaFYwNHlqLXc5SDJIYnZURnZDTHB2V1dPSjJyakNVdVpMSDNZN0FCclprMUU4OG1sbUU2MU96TVFMNzJSZFVZR0pPSTNJV3lkYV9OZTBMZUtZWWZVbzFXUm85ekwySnBOMmxuWDQ?oc=5",
     "source": "핀포인트뉴스",
-    "at": "2026-12-10T07:21:15+09:00",
+    "at": "2026-12-10T07:24:11+09:00",
     "via": "google-rss",
     "stock": "TIGER KRX금현물",
     "code": "KRX:0072R0",
     "today": true
    },
    {
-    "title": "500조 찍었던 ETF 시장…삼성·KB ‘선방’, 미래에셋 ‘주춤’ - 쿠키뉴스",
+    "title": "미래에셋운용, TIGER 미국3개지수액티브 ETF 출시 기념 이벤트 진행 - Korea IT Times",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rODQ4bjRRcVdjbVBBUG9ibkVmTXFrVHFGSVM1VFluTmdKTUFYWThsSHA3RGlvTXdmV3FyYnZTQzRqUXQwUTMyZmxObmNWc01QM2lFTW5iLUZvck9DQ05QQWtHbw?oc=5",
-    "source": "쿠키뉴스",
-    "at": "2026-12-10T06:00:07+09:00",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwYUtNOGZta2VaTnpuc09icnUzUXlQVFpaTExjbV9RQU5HelRtd0dFdTNTeWQ2enFWX3hwYWJZVzFnZVpveHhzUnpRT0p4WXhubXNqWkpzcEpKamtuclViTlBPTm5HaFUySkcxV2NOc3E?oc=5",
+    "source": "Korea IT Times",
+    "at": "2026-12-10T10:17:52+09:00",
     "via": "google-rss",
-    "stock": "KODEX 삼성전자SK하이닉스채권혼합50",
-    "code": "KRX:0177N0",
+    "stock": "TIGER 미국나스닥100",
+    "code": "KRX:133690",
     "today": true
    },
    {
-    "title": "[N2 포커스] 금통위 전후 ETF 거래 보니…'KODEX 코스닥150' 4위 → 2위 - 뉴스투데이",
+    "title": "반도체 주춤한 사이 기지개 켠 2차전지株…ESS가 구원투수 될까 - 매일신문",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uYTJveks0RHJwdWpqY2ZrVVA2cFM0UC1QN0h0S3FqRUxPb3NxVHZxQlZPa3RHb0IweUMwSU5mZDdQQlZ3RjhNam9sVWJLOENMT3hNOWYxRi1ybkdmemc?oc=5",
-    "source": "뉴스투데이",
-    "at": "2026-12-10T05:41:00+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2WUgzN05BLUt2NFFDRWNXcVMtZVlQWnR5Vi1nekp0WEJhM19zbllXYlNDdWUwV3doeVIzY1VYUFdtT0NwRjUyNkVITWdZY0hEaEl3cHlOTjhrVHFITkkzdkJB?oc=5",
+    "source": "매일신문",
+    "at": "2026-12-10T09:56:10+09:00",
     "via": "google-rss",
-    "stock": "SOL AI반도체TOP2플러스",
-    "code": "KRX:0167A0",
+    "stock": "TIGER 반도체TOP10",
+    "code": "KRX:396500",
     "today": true
    }
   ],
   "us": [
    {
-    "title": "Why Bitcoin Is Gaining Again",
-    "summary": "A new Google paper says future quantum computers could crack a bitcoin key in about 21 seconds. Bitcoin rallied anyway.",
-    "link": "https://www.fool.com/investing/2026/12/09/why-bitcoin-is-gaining-again/",
-    "source": "Motley Fool",
-    "at": "2026-12-10T08:28:02+09:00",
+    "title": "Google Backs Upgrade of 16 Hydropower Plants in Japan",
+    "summary": "Sumitomo and TEPCO Renewable Power are upgrading 16 Japanese hydropower plants backed by a long-term renewable energy agreement with Google.",
+    "link": "https://finance.yahoo.com/energy/articles/google-backs-upgrade-16-hydropower-081500774.html",
+    "source": "Oilprice.com",
+    "at": "2026-12-10T17:15:00+09:00",
     "via": "yfinance",
     "stock": "알파벳 C",
     "code": "NASDAQ:GOOG",
     "today": true,
-    "title_ko": "Why Bitcoin Is Gaining Again",
-    "summary_ko": "A new Google paper says future quantum computers could crack a bitcoin key in about 21 seconds. Bitcoin rallied anyway."
+    "title_ko": "Google Backs Upgrade of 16 Hydropower Plants in Japan",
+    "summary_ko": "Sumitomo and TEPCO Renewable Power are upgrading 16 Japanese hydropower plants backed by a long-term renewable energy agreement with Google."
    },
    {
-    "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing",
-    "summary": "Nvidia says losing Jensen Huang, investigations as new risk factors in its latest 10-Q.",
-    "link": "https://finance.yahoo.com/technology/article/nvidia-lists-losing-jensen-huang-investigations-as-new-risk-factors-in-delayed-10-q-filing-224819578.html",
+    "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
+    "summary": "Nvidia filed its delayed third quarter 10-Q report with the Securities and Exchange Commission on Wednesday, days after missing its Friday deadline.",
+    "link": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html",
     "source": "Yahoo Finance",
-    "at": "2026-12-10T07:48:19+09:00",
+    "at": "2026-12-10T06:57:06+09:00",
     "via": "yfinance",
     "stock": "엔비디아",
     "code": "NASDAQ:NVDA",
     "today": true,
-    "title_ko": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing",
-    "summary_ko": "Nvidia says losing Jensen Huang, investigations as new risk factors in its latest 10-Q."
+    "title_ko": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
+    "summary_ko": "Nvidia filed its delayed third quarter 10-Q report with the Securities and Exchange Commission on Wednesday, days after missing its Friday deadline."
    },
    {
-    "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
-    "summary": "The AI infrastructure build-out will keep heating up in 2027.",
-    "link": "https://www.fool.com/investing/2026/12/09/amd-broadcom-or-nvidia-which-ai-chip-stock-is-the-best-buy-for-2027/",
-    "source": "Motley Fool",
-    "at": "2026-12-10T05:50:01+09:00",
+    "title": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
+    "summary": "Through its ARK Innovation ETF, the firm bought 206,421 XE shares worth roughly $1.6 million, marking a purchase in the nuclear firm for a second consecutive day.",
+    "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-doubles-down-on-xe-beam-crsp-ktos-stocks-offloads-amd-nvda-pltr-shop/cN5ZMh2R9Ds",
+    "source": "Stocktwits",
+    "at": "2026-12-10T15:50:35+09:00",
     "via": "yfinance",
     "stock": "Advanced Micro Devices Inc",
     "code": "NASDAQ:AMD",
     "today": true,
-    "title_ko": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
-    "summary_ko": "The AI infrastructure build-out will keep heating up in 2027."
+    "title_ko": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
+    "summary_ko": "Through its ARK Innovation ETF, the firm bought 206,421 XE shares worth roughly $1.6 million, marking a purchase in the nuclear firm for a second consecutive day."
    }
   ]
  },
  "briefing": {
-  "text": "12월 10일 브리핑 · 보유 53종목 중 상승 24, 하락 25\n## 시세\n- 상승: 아스테스 랩스 +6.1%, 마벨 테크놀로지 그룹 +4.8%, Advanced Micro Devices Inc +4.5%\n- 하락: 뉴스케일 파워 -4.7%, 플러그 파워 -3.5%, SOL AI반도체TOP2플러스 -3.1%\n## 국내 뉴스\n- [TIGER KRX금현물] 금값 반등에 금광주 들썩…고려아연·아이티센글로벌 '줍줍' 일어날까 - 핀포인트뉴스\n- [KODEX 삼성전자SK하이닉스채권혼합50] 500조 찍었던 ETF 시장…삼성·KB ‘선방’, 미래에셋 ‘주춤’ - 쿠키뉴스\n- [SOL AI반도체TOP2플러스] [N2 포커스] 금통위 전후 ETF 거래 보니…'KODEX 코스닥150' 4위 → 2위 - 뉴스투데이\n## 해외 뉴스\n- [알파벳 C] Why Bitcoin Is Gaining Again — A new Google paper says future quantum computers could crack a bitcoin key in about 21 sec\n- [엔비디아] Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing — Nvidia says losing Jensen Huang, investigations as new risk factors in its latest 10-Q.\n- [Advanced Micro Devices Inc] AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027? — The AI infrastructure build-out will keep heating up in 2027.\n투자 판단은 본인 몫입니다.",
+  "text": "12월 10일 브리핑 · 보유 53종목 중 상승 42, 하락 9\n## 시세\n- 상승: 아스테스 랩스 +6.1%, 마벨 테크놀로지 그룹 +4.8%, Advanced Micro Devices Inc +4.5%\n- 하락: 뉴스케일 파워 -4.7%, 플러그 파워 -3.5%, 오로라 이노베이션 -1.9%\n## 국내 뉴스\n- [TIGER KRX금현물] 금값 반등에 금광주 들썩…고려아연·아이티센글로벌 '줍줍' 일어날까 - 핀포인트뉴스\n- [TIGER 미국나스닥100] 미래에셋운용, TIGER 미국3개지수액티브 ETF 출시 기념 이벤트 진행 - Korea IT Times\n- [TIGER 반도체TOP10] 반도체 주춤한 사이 기지개 켠 2차전지株…ESS가 구원투수 될까 - 매일신문\n## 해외 뉴스\n- [알파벳 C] Google Backs Upgrade of 16 Hydropower Plants in Japan — Sumitomo and TEPCO Renewable Power are upgrading 16 Japanese hydropower plants backed by a\n- [엔비디아] Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1 — Nvidia filed its delayed third quarter 10-Q report with the Securities and Exchange Commis\n- [Advanced Micro Devices Inc] Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP — Through its ARK Innovation ETF, the firm bought 206,421 XE shares worth roughly $1.6 milli\n투자 판단은 본인 몫입니다.",
   "by": "template"
  },
  "log": [
-  "구글 뉴스 RSS 실패(ACE KRX금현물): not well-formed (invalid token): line 1, column 252",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function"
  ]
