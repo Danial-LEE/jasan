@@ -1,14 +1,14 @@
 {
- "at": "2026-12-10T18:43:56+09:00",
- "date": "2026-12-10",
+ "at": "2026-12-11T08:55:44+09:00",
+ "date": "2026-12-11",
  "count": 53,
  "prices": {
   "NASDAQ:QQQM": {
    "name": "INVESCO NASDAQ 100",
-   "price": 269.17,
-   "chg": 0.61,
+   "price": 260.51,
+   "chg": -3.22,
    "cur": "USD",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "yfinance"
   },
   "KRX:442570": {
@@ -93,10 +93,10 @@
   },
   "NASDAQ:GOOG": {
    "name": "알파벳 C",
-   "price": 278.59,
-   "chg": -0.52,
+   "price": 268.34,
+   "chg": -3.68,
    "cur": "USD",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "yfinance"
   },
   "KRX:453850": {
@@ -109,10 +109,10 @@
   },
   "NASDAQ:NVDA": {
    "name": "엔비디아",
-   "price": 132.82,
-   "chg": 2.28,
+   "price": 125.57,
+   "chg": -5.46,
    "cur": "USD",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "yfinance"
   },
   "KRX:0167A0": {
@@ -125,10 +125,10 @@
   },
   "NASDAQ:AMD": {
    "name": "Advanced Micro Devices Inc",
-   "price": 437.85,
-   "chg": 4.51,
+   "price": 407.45,
+   "chg": -6.94,
    "cur": "USD",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "yfinance"
   },
   "KRX:0041E0": {
@@ -181,48 +181,48 @@
   },
   "NYSE:BWXT": {
    "name": "BWX 테크놀로지스",
-   "price": 135.13,
-   "chg": 2.88,
+   "price": 126.24,
+   "chg": -6.58,
    "cur": "USD",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "yfinance"
   },
   "NASDAQ:MRVL": {
    "name": "마벨 테크놀로지 그룹",
-   "price": 153.88,
-   "chg": 4.83,
+   "price": 145.17,
+   "chg": -5.66,
    "cur": "USD",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "yfinance"
   },
   "NYSE:FCX": {
    "name": "프리포트 맥모란",
-   "price": 53.89,
-   "chg": 2.05,
+   "price": 51.36,
+   "chg": -4.69,
    "cur": "USD",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "yfinance"
   },
   "NYSE:LHX": {
    "name": "L3 해리스 테크놀로지스",
-   "price": 263.5,
-   "chg": 0.57,
+   "price": 265.06,
+   "chg": 0.59,
    "cur": "USD",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "yfinance"
   },
   "NYSE:GLW": {
    "name": "코닝",
-   "price": 108.51,
-   "chg": 1.55,
+   "price": 101.04,
+   "chg": -6.88,
    "cur": "USD",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "yfinance"
   },
   "KOSDAQ:376270": {
    "name": "HEM파마",
-   "price": 26850,
-   "chg": 0.37,
+   "price": 26700,
+   "chg": -0.19,
    "cur": "KRW",
    "date": "2026-12-10",
    "src": "pykrx"
@@ -237,10 +237,10 @@
   },
   "NYSE:CCJ": {
    "name": "카메코",
-   "price": 65.91,
-   "chg": 0.81,
+   "price": 62.6,
+   "chg": -5.02,
    "cur": "USD",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "yfinance"
   },
   "KRX:471230": {
@@ -253,24 +253,24 @@
   },
   "NASDAQ:AVGO": {
    "name": "브로드컴",
-   "price": 316.37,
-   "chg": 1.39,
+   "price": 322.66,
+   "chg": 1.99,
    "cur": "USD",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "yfinance"
   },
   "NASDAQ:RMBS": {
    "name": "램버스",
-   "price": 81.94,
-   "chg": 4.34,
+   "price": 77.88,
+   "chg": -4.95,
    "cur": "USD",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "yfinance"
   },
   "KRX:005930": {
    "name": "삼성전자",
-   "price": 186300,
-   "chg": 2.14,
+   "price": 186700,
+   "chg": 2.36,
    "cur": "KRW",
    "date": "2026-12-10",
    "src": "pykrx"
@@ -309,42 +309,42 @@
   },
   "KRX:005380": {
    "name": "현대차",
-   "price": 276000,
-   "chg": 0.91,
+   "price": 276500,
+   "chg": 1.1,
    "cur": "KRW",
    "date": "2026-12-10",
    "src": "pykrx"
   },
   "NASDAQ:ALAB": {
    "name": "아스테스 랩스",
-   "price": 192.18,
-   "chg": 6.06,
+   "price": 179.5,
+   "chg": -6.6,
    "cur": "USD",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "yfinance"
   },
   "NYSE:VRT": {
    "name": "버티브 홀딩스",
-   "price": 185.03,
-   "chg": 3.46,
+   "price": 170.46,
+   "chg": -7.87,
    "cur": "USD",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "yfinance"
   },
   "NYSE:IONQ": {
    "name": "아이온큐",
-   "price": 32.17,
-   "chg": 3.61,
+   "price": 30.02,
+   "chg": -6.68,
    "cur": "USD",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "yfinance"
   },
   "NASDAQ:PLUG": {
    "name": "플러그 파워",
-   "price": 1.09,
-   "chg": -3.54,
+   "price": 1.06,
+   "chg": -2.75,
    "cur": "USD",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "yfinance"
   },
   "KRX:455030": {
@@ -373,18 +373,18 @@
   },
   "NYSE:SGOV": {
    "name": "ISHARES 0-3TREASURY BOND",
-   "price": 100.49,
-   "chg": 0.0,
+   "price": 100.5,
+   "chg": 0.01,
    "cur": "USD",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "yfinance"
   },
   "NASDAQ:AUR": {
    "name": "오로라 이노베이션",
-   "price": 3.59,
-   "chg": -1.91,
+   "price": 3.34,
+   "chg": -6.96,
    "cur": "USD",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "yfinance"
   },
   "KRX:329200": {
@@ -397,26 +397,26 @@
   },
   "NASDAQ:RGTI": {
    "name": "리케티 컴퓨팅",
-   "price": 11.3,
-   "chg": 3.29,
+   "price": 10.66,
+   "chg": -5.66,
    "cur": "USD",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "yfinance"
   },
   "NYSE:SMR": {
    "name": "뉴스케일 파워",
-   "price": 3.07,
-   "chg": -4.66,
+   "price": 2.78,
+   "chg": -9.45,
    "cur": "USD",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "yfinance"
   },
   "NASDAQ:QS": {
    "name": "퀀텀스케이프",
-   "price": 2.92,
-   "chg": 2.46,
+   "price": 2.75,
+   "chg": -5.82,
    "cur": "USD",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "src": "yfinance"
   },
   "KRX:0273T0": {
@@ -431,86 +431,88 @@
  "news": {
   "kr": [
    {
-    "title": "금값 반등에 금광주 들썩…고려아연·아이티센글로벌 '줍줍' 일어날까 - 핀포인트뉴스",
+    "title": "'19조 빅딜' 삼성전자-모덱서스 M&A…무산되면 위약금만 7000억 - 머니투데이",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fenZCX3ZwUEVsQWhWMDR5ai13OUgySGJ2VEZ2Q0xwdldXT0oycmpDVXVaTEgzWTdBQnJaazFFODhtbG1FNjFPek1RTDcyUmRVWUdKT0kzSVd5ZGFfTmUwTGVLWVlmVW8xV1JvOXpMMkpwTjJsblg00gF3QVVfeXFMTl96dkJfdnBQRWxBaFYwNHlqLXc5SDJIYnZURnZDTHB2V1dPSjJyakNVdVpMSDNZN0FCclprMUU4OG1sbUU2MU96TVFMNzJSZFVZR0pPSTNJV3lkYV9OZTBMZUtZWWZVbzFXUm85ekwySnBOMmxuWDQ?oc=5",
-    "source": "핀포인트뉴스",
-    "at": "2026-12-10T07:24:11+09:00",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wTnVPcldLQ2hfTGhXdmRaajJXM1JUOHBmM2ZkU1I5bmN1MU5EREcwUU9fUG5IZ21QSVVzMTlialIyN1BTNHQ4NkFON0RPekZ4eDVVODJPc3VRMHNod2NrTXNtYkFGekdhR2xVMdIBckFVX3lxTE9MVVJKQmxadjFkNUtQcTdVRHoxZEREY2ZpaEhQc0NCWDBrZVJ6NllrMDBHQk5kZjFpcEhBQjVCT01yNkhmV3JyQzFHZmJuVW5ZY3k2NzlEVFFTcVdwZUFsNlRIUkE5d1BpcFp2VHdVZFh4QQ?oc=5",
+    "source": "머니투데이",
+    "at": "2026-12-11T07:27:32+09:00",
     "via": "google-rss",
-    "stock": "TIGER KRX금현물",
-    "code": "KRX:0072R0",
+    "stock": "삼성전자",
+    "code": "KRX:005930",
     "today": true
    },
    {
-    "title": "미래에셋운용, TIGER 미국3개지수액티브 ETF 출시 기념 이벤트 진행 - Korea IT Times",
+    "title": "\"내 계좌만 -17% 주르륵\"...다른 AI전력 ETF '수익률 40%' 찍을 때...왜[ETFvsETF] - 머니투데이",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwYUtNOGZta2VaTnpuc09icnUzUXlQVFpaTExjbV9RQU5HelRtd0dFdTNTeWQ2enFWX3hwYWJZVzFnZVpveHhzUnpRT0p4WXhubXNqWkpzcEpKamtuclViTlBPTm5HaFUySkcxV2NOc3E?oc=5",
-    "source": "Korea IT Times",
-    "at": "2026-12-10T10:17:52+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FTlN4M1Z2aTlxeTVoamUzdUJrUWh3WTBYSUdHQmtJUWlWZWEta1YxZVBJTEgxdkZEZjlPVWM4TFlXdFpfck1DUFRKc3Bqc0tFdFhnQlgycXFNVnphR2lnQ2pGNWs2MmNH0gFuQVVfeXFMT3ZWLUV1bVRXeDY1cGxoR0FmMGhvYTNGWHYzbXdzcFZrb0J6SFEyZGxheGMtOEtYVDBfNUZLbUJqY3dxb2d2NjlPTHRxb2hFWHRqTDdscl8zdERYVVl1eDBHSnJBOW14N2xOaW5IUmc?oc=5",
+    "source": "머니투데이",
+    "at": "2026-12-11T05:00:23+09:00",
     "via": "google-rss",
-    "stock": "TIGER 미국나스닥100",
-    "code": "KRX:133690",
+    "stock": "KODEX AI 전력핵심설비",
+    "code": "KRX:487240",
     "today": true
    },
    {
-    "title": "반도체 주춤한 사이 기지개 켠 2차전지株…ESS가 구원투수 될까 - 매일신문",
+    "title": "[단독] 현대차그룹, 협력사 대미관세 보전…\"車산업 생태계 뿌리 지켜야\" - 한국경제",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2WUgzN05BLUt2NFFDRWNXcVMtZVlQWnR5Vi1nekp0WEJhM19zbllXYlNDdWUwV3doeVIzY1VYUFdtT0NwRjUyNkVITWdZY0hEaEl3cHlOTjhrVHFITkkzdkJB?oc=5",
-    "source": "매일신문",
-    "at": "2026-12-10T09:56:10+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzbnY3emFjcXM3aTNmVVlPSnA4cUdQbFVNdTF2NDdJYUl1T0pGOGZJUjVBRWQzSmdXRmxrMVRRN2xsRGlWMlpMQVh4ZnNQdlBub1ZXdThoVWNPQQ?oc=5",
+    "source": "한국경제",
+    "at": "2026-12-11T07:59:00+09:00",
     "via": "google-rss",
-    "stock": "TIGER 반도체TOP10",
-    "code": "KRX:396500",
+    "stock": "현대차",
+    "code": "KRX:005380",
     "today": true
    }
   ],
   "us": [
    {
-    "title": "Google Backs Upgrade of 16 Hydropower Plants in Japan",
-    "summary": "Sumitomo and TEPCO Renewable Power are upgrading 16 Japanese hydropower plants backed by a long-term renewable energy agreement with Google.",
-    "link": "https://finance.yahoo.com/energy/articles/google-backs-upgrade-16-hydropower-081500774.html",
-    "source": "Oilprice.com",
-    "at": "2026-12-10T17:15:00+09:00",
+    "title": "Could Broadcom Actually Climb 114%? Or Is Baird Totally Wrong?",
+    "summary": "Key TakeawaysBaird raised its Broadcom price target to $690 from $630 on Dec. 10.",
+    "link": "https://www.tikr.com/blog/could-broadcom-actually-climb-114-or-is-baird-totally-wrong?ref=yahoofinance&tlnk=yf-261210-pvqwm76w",
+    "source": "TIKR",
+    "at": "2026-12-11T07:53:24+09:00",
     "via": "yfinance",
     "stock": "알파벳 C",
     "code": "NASDAQ:GOOG",
     "today": true,
-    "title_ko": "Google Backs Upgrade of 16 Hydropower Plants in Japan",
-    "summary_ko": "Sumitomo and TEPCO Renewable Power are upgrading 16 Japanese hydropower plants backed by a long-term renewable energy agreement with Google."
+    "title_ko": "Could Broadcom Actually Climb 114%? Or Is Baird Totally Wrong?",
+    "summary_ko": "Key TakeawaysBaird raised its Broadcom price target to $690 from $630 on Dec. 10."
    },
    {
-    "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
-    "summary": "Nvidia filed its delayed third quarter 10-Q report with the Securities and Exchange Commission on Wednesday, days after missing its Friday deadline.",
-    "link": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html",
-    "source": "Yahoo Finance",
-    "at": "2026-12-10T06:57:06+09:00",
+    "title": "Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry",
+    "summary": "Palantir (PLTR) CEO Alex Karp joins Deirdre Bosa, Live from AIPCon to discuss the state of the AI revolution, Palantir's role in shaping AI adoption in the US and abroad, and his views on Nvidia (NVDA) and its CEO, Jensen Huang. \"Jensen is an incredibly strong leader,\" said Karp.",
+    "link": "https://finance.yahoo.com/video/palantirs-alex-karp-praises-nvidia-ceo-jensen-huang-as-a-titan-of-ai-industry-220944735.html",
+    "source": "Yahoo Finance Video",
+    "at": "2026-12-11T07:09:44+09:00",
     "via": "yfinance",
     "stock": "엔비디아",
     "code": "NASDAQ:NVDA",
     "today": true,
-    "title_ko": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
-    "summary_ko": "Nvidia filed its delayed third quarter 10-Q report with the Securities and Exchange Commission on Wednesday, days after missing its Friday deadline."
+    "title_ko": "Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry",
+    "summary_ko": "Palantir (PLTR) CEO Alex Karp joins Deirdre Bosa, Live from AIPCon to discuss the state of the AI revolution, Palantir's role in shaping AI adoption in the US and abroad, and his views on Nvidia (NVDA) and its CEO, Jensen Huang. \"Jensen is an incredibly strong leader,\" said Karp."
    },
    {
-    "title": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
-    "summary": "Through its ARK Innovation ETF, the firm bought 206,421 XE shares worth roughly $1.6 million, marking a purchase in the nuclear firm for a second consecutive day.",
-    "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-doubles-down-on-xe-beam-crsp-ktos-stocks-offloads-amd-nvda-pltr-shop/cN5ZMh2R9Ds",
-    "source": "Stocktwits",
-    "at": "2026-12-10T15:50:35+09:00",
+    "title": "AMD Lost 17% in a Week on AI Spending Fears. Citi Still Sees $720",
+    "summary": "Key TakeawaysAMD shares fell 17% in a week, along with Nvidia, after a report on OpenAI’s slowing revenue, Nvidia’s delayed filing and worries about how AI build-outs get financed. AMD put out no bad news of its own and still expects 2027 revenue to grow more than 80%, but much of that growth depends on OpenAI and one other customer, the two investors are most worried about.",
+    "link": "https://www.tikr.com/blog/amd-lost-17-in-a-week-on-ai-spending-fears-citi-still-sees-720?ref=yahoofinance&tlnk=yf-261210-cp6c7v9j",
+    "source": "TIKR",
+    "at": "2026-12-11T08:16:47+09:00",
     "via": "yfinance",
     "stock": "Advanced Micro Devices Inc",
     "code": "NASDAQ:AMD",
     "today": true,
-    "title_ko": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
-    "summary_ko": "Through its ARK Innovation ETF, the firm bought 206,421 XE shares worth roughly $1.6 million, marking a purchase in the nuclear firm for a second consecutive day."
+    "title_ko": "AMD Lost 17% in a Week on AI Spending Fears. Citi Still Sees $720",
+    "summary_ko": "Key TakeawaysAMD shares fell 17% in a week, along with Nvidia, after a report on OpenAI’s slowing revenue, Nvidia’s delayed filing and worries about how AI build-outs get financed. AMD put out no bad news of its own and still expects 2027 revenue to grow more than 80%, but much of that growth depends on OpenAI and one other customer, the two investors are most worried about."
    }
   ]
  },
  "briefing": {
-  "text": "12월 10일 브리핑 · 보유 53종목 중 상승 42, 하락 9\n## 시세\n- 상승: 아스테스 랩스 +6.1%, 마벨 테크놀로지 그룹 +4.8%, Advanced Micro Devices Inc +4.5%\n- 하락: 뉴스케일 파워 -4.7%, 플러그 파워 -3.5%, 오로라 이노베이션 -1.9%\n## 국내 뉴스\n- [TIGER KRX금현물] 금값 반등에 금광주 들썩…고려아연·아이티센글로벌 '줍줍' 일어날까 - 핀포인트뉴스\n- [TIGER 미국나스닥100] 미래에셋운용, TIGER 미국3개지수액티브 ETF 출시 기념 이벤트 진행 - Korea IT Times\n- [TIGER 반도체TOP10] 반도체 주춤한 사이 기지개 켠 2차전지株…ESS가 구원투수 될까 - 매일신문\n## 해외 뉴스\n- [알파벳 C] Google Backs Upgrade of 16 Hydropower Plants in Japan — Sumitomo and TEPCO Renewable Power are upgrading 16 Japanese hydropower plants backed by a\n- [엔비디아] Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1 — Nvidia filed its delayed third quarter 10-Q report with the Securities and Exchange Commis\n- [Advanced Micro Devices Inc] Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP — Through its ARK Innovation ETF, the firm bought 206,421 XE shares worth roughly $1.6 milli\n투자 판단은 본인 몫입니다.",
+  "text": "12월 11일 브리핑 · 보유 53종목 중 상승 28, 하락 24\n## 시세\n- 상승: TIGER 미국우주테크 +3.2%, SOL AI반도체TOP2플러스 +2.7%, TIGER 반도체TOP10 +2.4%\n- 하락: 뉴스케일 파워 -9.4%, 버티브 홀딩스 -7.9%, 오로라 이노베이션 -7.0%\n## 국내 뉴스\n- [삼성전자] '19조 빅딜' 삼성전자-모덱서스 M&A…무산되면 위약금만 7000억 - 머니투데이\n- [KODEX AI 전력핵심설비] \"내 계좌만 -17% 주르륵\"...다른 AI전력 ETF '수익률 40%' 찍을 때...왜[ETFvsETF] - 머니투데이\n- [현대차] [단독] 현대차그룹, 협력사 대미관세 보전…\"車산업 생태계 뿌리 지켜야\" - 한국경제\n## 해외 뉴스\n- [알파벳 C] Could Broadcom Actually Climb 114%? Or Is Baird Totally Wrong? — Key TakeawaysBaird raised its Broadcom price target to $690 from $630 on Dec.\n- [엔비디아] Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry — Palantir (PLTR) CEO Alex Karp joins Deirdre Bosa, Live from AIPCon to discuss the state of\n- [Advanced Micro Devices Inc] AMD Lost 17% in a Week on AI Spending Fears. Citi Still Sees $720 — Key TakeawaysAMD shares fell 17% in a week, along with Nvidia, after a report on OpenAI’s \n투자 판단은 본인 몫입니다.",
   "by": "template"
  },
  "log": [
+  "구글 뉴스 RSS 실패(ACE 미국30년국채액티브(H)): not well-formed (invalid token): line 1, column 252",
+  "구글 뉴스 RSS 실패(SOL AI반도체TOP2플러스): not well-formed (invalid token): line 1, column 252",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function"
  ]
