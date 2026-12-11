@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T08:55:44+09:00",
+ "at": "2026-12-11T18:28:55+09:00",
  "date": "2026-12-11",
  "count": 53,
  "prices": {
@@ -13,82 +13,82 @@
   },
   "KRX:442570": {
    "name": "RISE TDF2050액티브 적격",
-   "price": 15785,
-   "chg": 0.0,
+   "price": 15565,
+   "chg": -1.39,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "KRX:0072R0": {
    "name": "TIGER KRX금현물",
-   "price": 10710,
-   "chg": 0.66,
+   "price": 10415,
+   "chg": -2.75,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "KRX:426030": {
    "name": "TIME 미국나스닥100액브",
-   "price": 34410,
-   "chg": 0.91,
+   "price": 33215,
+   "chg": -3.47,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "KRX:459580": {
    "name": "KODEX CD금리액티브(합성)",
-   "price": 1074295,
-   "chg": 0.03,
+   "price": 1074400,
+   "chg": 0.01,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "KRX:456610": {
    "name": "TIGER 미국달러SOFR금리액티브(합성)",
-   "price": 57930,
-   "chg": 0.1,
+   "price": 58185,
+   "chg": 0.44,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "KRX:161510": {
    "name": "PLUS 고배당주",
-   "price": 22420,
-   "chg": -0.18,
+   "price": 21720,
+   "chg": -3.12,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "KRX:133690": {
    "name": "TIGER 미국나스닥100",
-   "price": 155000,
-   "chg": 0.57,
+   "price": 151275,
+   "chg": -2.4,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "KRX:396500": {
    "name": "TIGER 반도체TOP10",
-   "price": 26510,
-   "chg": 2.37,
+   "price": 24410,
+   "chg": -7.92,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "KRX:0177N0": {
    "name": "KODEX 삼성전자SK하이닉스채권혼합50",
-   "price": 12425,
-   "chg": 2.01,
+   "price": 11965,
+   "chg": -3.7,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "KRX:0183J0": {
    "name": "TIGER 미국우주테크",
-   "price": 5720,
-   "chg": 3.25,
+   "price": 5525,
+   "chg": -3.41,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "NASDAQ:GOOG": {
@@ -101,10 +101,10 @@
   },
   "KRX:453850": {
    "name": "ACE 미국30년국채액티브(H)",
-   "price": 7075,
-   "chg": 0.35,
+   "price": 7170,
+   "chg": 1.34,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "NASDAQ:NVDA": {
@@ -117,10 +117,10 @@
   },
   "KRX:0167A0": {
    "name": "SOL AI반도체TOP2플러스",
-   "price": 12750,
-   "chg": 2.74,
+   "price": 11820,
+   "chg": -7.29,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "NASDAQ:AMD": {
@@ -133,50 +133,50 @@
   },
   "KRX:0041E0": {
    "name": "KODEX 미국S&P500엑티브",
-   "price": 13600,
-   "chg": 0.29,
+   "price": 13225,
+   "chg": -2.76,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "KRX:449170": {
    "name": "TIGER KOFR금리액티브(합성)",
-   "price": 110735,
-   "chg": 0.03,
+   "price": 110745,
+   "chg": 0.01,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "KRX:438080": {
    "name": "ACE S&P500미국채혼합50액티브",
-   "price": 13130,
-   "chg": 0.38,
+   "price": 13010,
+   "chg": -0.91,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "KRX:411060": {
    "name": "ACE KRX금현물",
-   "price": 22470,
-   "chg": 0.85,
+   "price": 21785,
+   "chg": -3.05,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "KRX:0204D0": {
    "name": "KODEX 현대차로보틱스맬류체인TOP3플러스",
-   "price": 5095,
-   "chg": 1.29,
+   "price": 5010,
+   "chg": -1.67,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "KRX:360750": {
    "name": "TIGER 미국S&P500",
-   "price": 23630,
-   "chg": 0.17,
+   "price": 23095,
+   "chg": -2.26,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "NYSE:BWXT": {
@@ -221,18 +221,18 @@
   },
   "KOSDAQ:376270": {
    "name": "HEM파마",
-   "price": 26700,
-   "chg": -0.19,
+   "price": 25300,
+   "chg": -5.24,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "KRX:292150": {
    "name": "TIGER 코리아Top 10",
-   "price": 28215,
-   "chg": 2.15,
+   "price": 26545,
+   "chg": -5.92,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "NYSE:CCJ": {
@@ -245,10 +245,10 @@
   },
   "KRX:471230": {
    "name": "KODEX 국고채10년액티브",
-   "price": 109405,
-   "chg": -0.01,
+   "price": 110245,
+   "chg": 0.77,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "NASDAQ:AVGO": {
@@ -269,50 +269,50 @@
   },
   "KRX:005930": {
    "name": "삼성전자",
-   "price": 186700,
-   "chg": 2.36,
+   "price": 177200,
+   "chg": -5.09,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "KRX:0138Y0": {
    "name": "PLUS 금채권혼합",
-   "price": 8995,
-   "chg": 0.11,
+   "price": 8925,
+   "chg": -0.78,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "KRX:352540": {
    "name": "KODEX 일본부동산리츠(H)",
-   "price": 10230,
-   "chg": 0.29,
+   "price": 10300,
+   "chg": 0.68,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "KRX:487240": {
    "name": "KODEX AI 전력핵심설비",
-   "price": 27585,
-   "chg": 1.7,
+   "price": 26000,
+   "chg": -5.75,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "KRX:446720": {
    "name": "SOL 미국배당다운존스",
-   "price": 13485,
-   "chg": -0.37,
+   "price": 13275,
+   "chg": -1.56,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "KRX:005380": {
    "name": "현대차",
-   "price": 276500,
-   "chg": 1.1,
+   "price": 270500,
+   "chg": -2.17,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "NASDAQ:ALAB": {
@@ -349,26 +349,26 @@
   },
   "KRX:455030": {
    "name": "KODEX 미국달러SOFR금리액티브(합성)",
-   "price": 11305,
-   "chg": -0.13,
+   "price": 11390,
+   "chg": 0.75,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "KRX:439870": {
    "name": "KODEX 국고채30년액티브",
-   "price": 99300,
-   "chg": 0.45,
+   "price": 100925,
+   "chg": 1.64,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "KRX:195980": {
    "name": "PLUS 신흥국MSCI(합성H)",
-   "price": 13295,
-   "chg": 1.1,
+   "price": 12900,
+   "chg": -2.97,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "NYSE:SGOV": {
@@ -389,10 +389,10 @@
   },
   "KRX:329200": {
    "name": "TIGER 리츠부동산인프라",
-   "price": 3665,
-   "chg": -0.68,
+   "price": 3670,
+   "chg": 0.14,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   },
   "NASDAQ:RGTI": {
@@ -421,98 +421,98 @@
   },
   "KRX:0273T0": {
    "name": "TIGER 미국3개지수액티브",
-   "price": 9845,
-   "chg": 0.2,
+   "price": 9630,
+   "chg": -2.18,
    "cur": "KRW",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "pykrx"
   }
  },
  "news": {
   "kr": [
    {
-    "title": "'19조 빅딜' 삼성전자-모덱서스 M&A…무산되면 위약금만 7000억 - 머니투데이",
+    "title": "미래에셋자산운용 'TIGER 미국3개지수액티브' 상장 열흘만에 줄잇는 호평...\"쉽고 편하다\" - 빅데이터뉴스",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wTnVPcldLQ2hfTGhXdmRaajJXM1JUOHBmM2ZkU1I5bmN1MU5EREcwUU9fUG5IZ21QSVVzMTlialIyN1BTNHQ4NkFON0RPekZ4eDVVODJPc3VRMHNod2NrTXNtYkFGekdhR2xVMdIBckFVX3lxTE9MVVJKQmxadjFkNUtQcTdVRHoxZEREY2ZpaEhQc0NCWDBrZVJ6NllrMDBHQk5kZjFpcEhBQjVCT01yNkhmV3JyQzFHZmJuVW5ZY3k2NzlEVFFTcVdwZUFsNlRIUkE5d1BpcFp2VHdVZFh4QQ?oc=5",
-    "source": "머니투데이",
-    "at": "2026-12-11T07:27:32+09:00",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BR3pLVEFxZEJKTGVkd3J6dVZJQ0MxX3EydEs4Z3g5M044R1hublUxY0w5V1VlOXVudWRIV3l4bXdFa0V5ck1IVDBoSHB2ZlBSWDVtSXJpR0RwY2FSaVhsazNuelBQbzd1dkg5Um1WTEpfRTRKNXBZUFBienA?oc=5",
+    "source": "빅데이터뉴스",
+    "at": "2026-12-11T12:14:28+09:00",
     "via": "google-rss",
-    "stock": "삼성전자",
-    "code": "KRX:005930",
+    "stock": "TIGER 미국나스닥100",
+    "code": "KRX:133690",
     "today": true
    },
    {
-    "title": "\"내 계좌만 -17% 주르륵\"...다른 AI전력 ETF '수익률 40%' 찍을 때...왜[ETFvsETF] - 머니투데이",
+    "title": "[표] 미래에셋자산운용 TIGER 월중 배당 ETF 12월 분배금 내역 - 스마트투데이",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FTlN4M1Z2aTlxeTVoamUzdUJrUWh3WTBYSUdHQmtJUWlWZWEta1YxZVBJTEgxdkZEZjlPVWM4TFlXdFpfck1DUFRKc3Bqc0tFdFhnQlgycXFNVnphR2lnQ2pGNWs2MmNH0gFuQVVfeXFMT3ZWLUV1bVRXeDY1cGxoR0FmMGhvYTNGWHYzbXdzcFZrb0J6SFEyZGxheGMtOEtYVDBfNUZLbUJqY3dxb2d2NjlPTHRxb2hFWHRqTDdscl8zdERYVVl1eDBHSnJBOW14N2xOaW5IUmc?oc=5",
-    "source": "머니투데이",
-    "at": "2026-12-11T05:00:23+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qSm1Wa3pGczNPdE1FU2lrTXFBWmdnYkRqcmpxb29uTnBOSjEwM1p1bFlSQ3lHNkstVkdMOE40dkpIb0Nmd2ZVR0JBUUJra2ZiT3Y4UmswTWtWUlphY0RJ?oc=5",
+    "source": "스마트투데이",
+    "at": "2026-12-11T10:59:13+09:00",
     "via": "google-rss",
-    "stock": "KODEX AI 전력핵심설비",
-    "code": "KRX:487240",
+    "stock": "TIGER 반도체TOP10",
+    "code": "KRX:396500",
     "today": true
    },
    {
-    "title": "[단독] 현대차그룹, 협력사 대미관세 보전…\"車산업 생태계 뿌리 지켜야\" - 한국경제",
+    "title": "[표] 삼성자산운용 KODEX 월중 배당 ETF 12월 분배금 내역 - 스마트투데이",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzbnY3emFjcXM3aTNmVVlPSnA4cUdQbFVNdTF2NDdJYUl1T0pGOGZJUjVBRWQzSmdXRmxrMVRRN2xsRGlWMlpMQVh4ZnNQdlBub1ZXdThoVWNPQQ?oc=5",
-    "source": "한국경제",
-    "at": "2026-12-11T07:59:00+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ITTk5RVZwRm5uUmFEdHcxNW1MUWhqZ21yeEdCN0dORU1WcDgxUm5zMmZPeEJ6SXFmMXk0UmE1elpMdjVOcWN4eVlYLURsMjR5UkhZU0JDNXA3VXM4S3kw?oc=5",
+    "source": "스마트투데이",
+    "at": "2026-12-11T10:59:08+09:00",
     "via": "google-rss",
-    "stock": "현대차",
-    "code": "KRX:005380",
+    "stock": "KODEX 삼성전자SK하이닉스채권혼합50",
+    "code": "KRX:0177N0",
     "today": true
    }
   ],
   "us": [
    {
-    "title": "Could Broadcom Actually Climb 114%? Or Is Baird Totally Wrong?",
-    "summary": "Key TakeawaysBaird raised its Broadcom price target to $690 from $630 on Dec. 10.",
-    "link": "https://www.tikr.com/blog/could-broadcom-actually-climb-114-or-is-baird-totally-wrong?ref=yahoofinance&tlnk=yf-261210-pvqwm76w",
-    "source": "TIKR",
-    "at": "2026-12-11T07:53:24+09:00",
+    "title": "2 Unstoppable AI Stocks to Buy After the Nasdaq Correction",
+    "summary": "The Nasdaq's slide has made these two AI leaders cheaper.",
+    "link": "https://www.fool.com/investing/2026/12/11/2-unstoppable-ai-stocks-buy-after-nasdaq-correction/",
+    "source": "Motley Fool",
+    "at": "2026-12-11T18:15:02+09:00",
     "via": "yfinance",
     "stock": "알파벳 C",
     "code": "NASDAQ:GOOG",
     "today": true,
-    "title_ko": "Could Broadcom Actually Climb 114%? Or Is Baird Totally Wrong?",
-    "summary_ko": "Key TakeawaysBaird raised its Broadcom price target to $690 from $630 on Dec. 10."
+    "title_ko": "2 Unstoppable AI Stocks to Buy After the Nasdaq Correction",
+    "summary_ko": "The Nasdaq's slide has made these two AI leaders cheaper."
    },
    {
-    "title": "Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry",
-    "summary": "Palantir (PLTR) CEO Alex Karp joins Deirdre Bosa, Live from AIPCon to discuss the state of the AI revolution, Palantir's role in shaping AI adoption in the US and abroad, and his views on Nvidia (NVDA) and its CEO, Jensen Huang. \"Jensen is an incredibly strong leader,\" said Karp.",
-    "link": "https://finance.yahoo.com/video/palantirs-alex-karp-praises-nvidia-ceo-jensen-huang-as-a-titan-of-ai-industry-220944735.html",
-    "source": "Yahoo Finance Video",
-    "at": "2026-12-11T07:09:44+09:00",
+    "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries",
+    "summary": "Stocks were under pressure as central bank tightening, setbacks in the AI build-out, and worries about neocloud companies spooked markets.",
+    "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
+    "source": "Yahoo Finance",
+    "at": "2026-12-11T18:18:20+09:00",
     "via": "yfinance",
     "stock": "엔비디아",
     "code": "NASDAQ:NVDA",
     "today": true,
-    "title_ko": "Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry",
-    "summary_ko": "Palantir (PLTR) CEO Alex Karp joins Deirdre Bosa, Live from AIPCon to discuss the state of the AI revolution, Palantir's role in shaping AI adoption in the US and abroad, and his views on Nvidia (NVDA) and its CEO, Jensen Huang. \"Jensen is an incredibly strong leader,\" said Karp."
+    "title_ko": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries",
+    "summary_ko": "Stocks were under pressure as central bank tightening, setbacks in the AI build-out, and worries about neocloud companies spooked markets."
    },
    {
-    "title": "AMD Lost 17% in a Week on AI Spending Fears. Citi Still Sees $720",
-    "summary": "Key TakeawaysAMD shares fell 17% in a week, along with Nvidia, after a report on OpenAI’s slowing revenue, Nvidia’s delayed filing and worries about how AI build-outs get financed. AMD put out no bad news of its own and still expects 2027 revenue to grow more than 80%, but much of that growth depends on OpenAI and one other customer, the two investors are most worried about.",
-    "link": "https://www.tikr.com/blog/amd-lost-17-in-a-week-on-ai-spending-fears-citi-still-sees-720?ref=yahoofinance&tlnk=yf-261210-cp6c7v9j",
-    "source": "TIKR",
-    "at": "2026-12-11T08:16:47+09:00",
+    "title": "Schneider Electric (ENXTPA:SU) Deepens AI Infrastructure Push With Two Global Partnerships",
+    "summary": "Schneider Electric (ENXTPA:SU) is partnering with AMD to co-develop rack-scale AI data center reference designs tailored for high-performance workloads. The business has also agreed a collaboration with SK Telecom in Korea that focuses on national AI data center power and cooling infrastructure. Together, the AMD rack-scale project and SK Telecom AI data center tie-up raise new questions that deserve space in a wider Schneider Electric view. Take a look at 1 warning sign we have identified...",
+    "link": "https://finance.yahoo.com/technology/ai/articles/schneider-electric-enxtpa-su-deepens-032254487.html",
+    "source": "Simply Wall St.",
+    "at": "2026-12-11T12:22:54+09:00",
     "via": "yfinance",
     "stock": "Advanced Micro Devices Inc",
     "code": "NASDAQ:AMD",
     "today": true,
-    "title_ko": "AMD Lost 17% in a Week on AI Spending Fears. Citi Still Sees $720",
-    "summary_ko": "Key TakeawaysAMD shares fell 17% in a week, along with Nvidia, after a report on OpenAI’s slowing revenue, Nvidia’s delayed filing and worries about how AI build-outs get financed. AMD put out no bad news of its own and still expects 2027 revenue to grow more than 80%, but much of that growth depends on OpenAI and one other customer, the two investors are most worried about."
+    "title_ko": "Schneider Electric (ENXTPA:SU) Deepens AI Infrastructure Push With Two Global Partnerships",
+    "summary_ko": "Schneider Electric (ENXTPA:SU) is partnering with AMD to co-develop rack-scale AI data center reference designs tailored for high-performance workloads. The business has also agreed a collaboration with SK Telecom in Korea that focuses on national AI data center power and cooling infrastructure. Together, the AMD rack-scale project and SK Telecom AI data center tie-up raise new questions that deserve space in a wider Schneider Electric view. Take a look at 1 warning sign we have identified..."
    }
   ]
  },
  "briefing": {
-  "text": "12월 11일 브리핑 · 보유 53종목 중 상승 28, 하락 24\n## 시세\n- 상승: TIGER 미국우주테크 +3.2%, SOL AI반도체TOP2플러스 +2.7%, TIGER 반도체TOP10 +2.4%\n- 하락: 뉴스케일 파워 -9.4%, 버티브 홀딩스 -7.9%, 오로라 이노베이션 -7.0%\n## 국내 뉴스\n- [삼성전자] '19조 빅딜' 삼성전자-모덱서스 M&A…무산되면 위약금만 7000억 - 머니투데이\n- [KODEX AI 전력핵심설비] \"내 계좌만 -17% 주르륵\"...다른 AI전력 ETF '수익률 40%' 찍을 때...왜[ETFvsETF] - 머니투데이\n- [현대차] [단독] 현대차그룹, 협력사 대미관세 보전…\"車산업 생태계 뿌리 지켜야\" - 한국경제\n## 해외 뉴스\n- [알파벳 C] Could Broadcom Actually Climb 114%? Or Is Baird Totally Wrong? — Key TakeawaysBaird raised its Broadcom price target to $690 from $630 on Dec.\n- [엔비디아] Palantir's Alex Karp praises Nvidia CEO Jensen Huang as a 'titan' of AI industry — Palantir (PLTR) CEO Alex Karp joins Deirdre Bosa, Live from AIPCon to discuss the state of\n- [Advanced Micro Devices Inc] AMD Lost 17% in a Week on AI Spending Fears. Citi Still Sees $720 — Key TakeawaysAMD shares fell 17% in a week, along with Nvidia, after a report on OpenAI’s \n투자 판단은 본인 몫입니다.",
+  "text": "12월 11일 브리핑 · 보유 53종목 중 상승 12, 하락 41\n## 시세\n- 상승: 브로드컴 +2.0%, KODEX 국고채30년액티브 +1.6%, ACE 미국30년국채액티브(H) +1.3%\n- 하락: 뉴스케일 파워 -9.4%, TIGER 반도체TOP10 -7.9%, 버티브 홀딩스 -7.9%\n## 국내 뉴스\n- [TIGER 미국나스닥100] 미래에셋자산운용 'TIGER 미국3개지수액티브' 상장 열흘만에 줄잇는 호평...\"쉽고 편하다\" - 빅데이터뉴스\n- [TIGER 반도체TOP10] [표] 미래에셋자산운용 TIGER 월중 배당 ETF 12월 분배금 내역 - 스마트투데이\n- [KODEX 삼성전자SK하이닉스채권혼합50] [표] 삼성자산운용 KODEX 월중 배당 ETF 12월 분배금 내역 - 스마트투데이\n## 해외 뉴스\n- [알파벳 C] 2 Unstoppable AI Stocks to Buy After the Nasdaq Correction — The Nasdaq's slide has made these two AI leaders cheaper.\n- [엔비디아] Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries — Stocks were under pressure as central bank tightening, setbacks in the AI build-out, and w\n- [Advanced Micro Devices Inc] Schneider Electric (ENXTPA:SU) Deepens AI Infrastructure Push With Two Global Partnerships — Schneider Electric (ENXTPA:SU) is partnering with AMD to co-develop rack-scale AI data cen\n투자 판단은 본인 몫입니다.",
   "by": "template"
  },
  "log": [
-  "구글 뉴스 RSS 실패(ACE 미국30년국채액티브(H)): not well-formed (invalid token): line 1, column 252",
-  "구글 뉴스 RSS 실패(SOL AI반도체TOP2플러스): not well-formed (invalid token): line 1, column 252",
+  "구글 뉴스 RSS 실패(TIGER KRX금현물): not well-formed (invalid token): line 1, column 252",
+  "구글 뉴스 RSS 실패(KODEX CD금리액티브(합성)): not well-formed (invalid token): line 1, column 252",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function"
  ]
