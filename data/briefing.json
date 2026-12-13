@@ -1,14 +1,14 @@
 {
- "at": "2026-12-11T18:28:55+09:00",
- "date": "2026-12-11",
+ "at": "2026-12-14T08:42:45+09:00",
+ "date": "2026-12-14",
  "count": 53,
  "prices": {
   "NASDAQ:QQQM": {
    "name": "INVESCO NASDAQ 100",
-   "price": 260.51,
-   "chg": -3.22,
+   "price": 263.72,
+   "chg": 1.23,
    "cur": "USD",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "yfinance"
   },
   "KRX:442570": {
@@ -77,7 +77,7 @@
   },
   "KRX:0177N0": {
    "name": "KODEX 삼성전자SK하이닉스채권혼합50",
-   "price": 11965,
+   "price": 11829,
    "chg": -3.7,
    "cur": "KRW",
    "date": "2026-12-11",
@@ -93,10 +93,10 @@
   },
   "NASDAQ:GOOG": {
    "name": "알파벳 C",
-   "price": 268.34,
-   "chg": -3.68,
+   "price": 264.8,
+   "chg": -1.32,
    "cur": "USD",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "yfinance"
   },
   "KRX:453850": {
@@ -109,10 +109,10 @@
   },
   "NASDAQ:NVDA": {
    "name": "엔비디아",
-   "price": 125.57,
-   "chg": -5.46,
+   "price": 127.53,
+   "chg": 1.56,
    "cur": "USD",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "yfinance"
   },
   "KRX:0167A0": {
@@ -125,10 +125,10 @@
   },
   "NASDAQ:AMD": {
    "name": "Advanced Micro Devices Inc",
-   "price": 407.45,
-   "chg": -6.94,
+   "price": 420.28,
+   "chg": 3.15,
    "cur": "USD",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "yfinance"
   },
   "KRX:0041E0": {
@@ -181,48 +181,48 @@
   },
   "NYSE:BWXT": {
    "name": "BWX 테크놀로지스",
-   "price": 126.24,
-   "chg": -6.58,
+   "price": 125.85,
+   "chg": -0.31,
    "cur": "USD",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "yfinance"
   },
   "NASDAQ:MRVL": {
    "name": "마벨 테크놀로지 그룹",
-   "price": 145.17,
-   "chg": -5.66,
+   "price": 148.86,
+   "chg": 2.54,
    "cur": "USD",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "yfinance"
   },
   "NYSE:FCX": {
    "name": "프리포트 맥모란",
-   "price": 51.36,
-   "chg": -4.69,
+   "price": 51.04,
+   "chg": -0.62,
    "cur": "USD",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "yfinance"
   },
   "NYSE:LHX": {
    "name": "L3 해리스 테크놀로지스",
-   "price": 265.06,
-   "chg": 0.59,
+   "price": 265.89,
+   "chg": 0.31,
    "cur": "USD",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "yfinance"
   },
   "NYSE:GLW": {
    "name": "코닝",
-   "price": 101.04,
-   "chg": -6.88,
+   "price": 101.88,
+   "chg": 0.83,
    "cur": "USD",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "yfinance"
   },
   "KOSDAQ:376270": {
    "name": "HEM파마",
-   "price": 25300,
-   "chg": -5.24,
+   "price": 25500,
+   "chg": -4.49,
    "cur": "KRW",
    "date": "2026-12-11",
    "src": "pykrx"
@@ -237,15 +237,15 @@
   },
   "NYSE:CCJ": {
    "name": "카메코",
-   "price": 62.6,
-   "chg": -5.02,
+   "price": 63.53,
+   "chg": 1.49,
    "cur": "USD",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "yfinance"
   },
   "KRX:471230": {
    "name": "KODEX 국고채10년액티브",
-   "price": 110245,
+   "price": 106934,
    "chg": 0.77,
    "cur": "KRW",
    "date": "2026-12-11",
@@ -253,24 +253,24 @@
   },
   "NASDAQ:AVGO": {
    "name": "브로드컴",
-   "price": 322.66,
-   "chg": 1.99,
+   "price": 350.8,
+   "chg": 8.72,
    "cur": "USD",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "yfinance"
   },
   "NASDAQ:RMBS": {
    "name": "램버스",
-   "price": 77.88,
-   "chg": -4.95,
+   "price": 82.71,
+   "chg": 6.2,
    "cur": "USD",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "yfinance"
   },
   "KRX:005930": {
    "name": "삼성전자",
-   "price": 177200,
-   "chg": -5.09,
+   "price": 179500,
+   "chg": -3.86,
    "cur": "KRW",
    "date": "2026-12-11",
    "src": "pykrx"
@@ -309,42 +309,42 @@
   },
   "KRX:005380": {
    "name": "현대차",
-   "price": 270500,
-   "chg": -2.17,
+   "price": 274000,
+   "chg": -0.9,
    "cur": "KRW",
    "date": "2026-12-11",
    "src": "pykrx"
   },
   "NASDAQ:ALAB": {
    "name": "아스테스 랩스",
-   "price": 179.5,
-   "chg": -6.6,
+   "price": 187.07,
+   "chg": 4.22,
    "cur": "USD",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "yfinance"
   },
   "NYSE:VRT": {
    "name": "버티브 홀딩스",
-   "price": 170.46,
-   "chg": -7.87,
+   "price": 172.29,
+   "chg": 1.07,
    "cur": "USD",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "yfinance"
   },
   "NYSE:IONQ": {
    "name": "아이온큐",
-   "price": 30.02,
-   "chg": -6.68,
+   "price": 29.0,
+   "chg": -3.4,
    "cur": "USD",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "yfinance"
   },
   "NASDAQ:PLUG": {
    "name": "플러그 파워",
-   "price": 1.06,
-   "chg": -2.75,
+   "price": 1.07,
+   "chg": 0.94,
    "cur": "USD",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "yfinance"
   },
   "KRX:455030": {
@@ -357,7 +357,7 @@
   },
   "KRX:439870": {
    "name": "KODEX 국고채30년액티브",
-   "price": 100925,
+   "price": 97445,
    "chg": 1.64,
    "cur": "KRW",
    "date": "2026-12-11",
@@ -373,18 +373,18 @@
   },
   "NYSE:SGOV": {
    "name": "ISHARES 0-3TREASURY BOND",
-   "price": 100.5,
-   "chg": 0.01,
+   "price": 100.55,
+   "chg": 0.05,
    "cur": "USD",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "yfinance"
   },
   "NASDAQ:AUR": {
    "name": "오로라 이노베이션",
-   "price": 3.34,
-   "chg": -6.96,
+   "price": 3.42,
+   "chg": 2.4,
    "cur": "USD",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "yfinance"
   },
   "KRX:329200": {
@@ -397,26 +397,26 @@
   },
   "NASDAQ:RGTI": {
    "name": "리케티 컴퓨팅",
-   "price": 10.66,
-   "chg": -5.66,
+   "price": 10.27,
+   "chg": -3.66,
    "cur": "USD",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "yfinance"
   },
   "NYSE:SMR": {
    "name": "뉴스케일 파워",
-   "price": 2.78,
-   "chg": -9.45,
+   "price": 2.74,
+   "chg": -1.44,
    "cur": "USD",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "yfinance"
   },
   "NASDAQ:QS": {
    "name": "퀀텀스케이프",
-   "price": 2.75,
-   "chg": -5.82,
+   "price": 2.73,
+   "chg": -0.73,
    "cur": "USD",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "src": "yfinance"
   },
   "KRX:0273T0": {
@@ -431,88 +431,86 @@
  "news": {
   "kr": [
    {
-    "title": "미래에셋자산운용 'TIGER 미국3개지수액티브' 상장 열흘만에 줄잇는 호평...\"쉽고 편하다\" - 빅데이터뉴스",
+    "title": "올해만 24% 빠진 금값, KRX 금시장 개장 이후 최대 낙폭 - 데일리바이트",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BR3pLVEFxZEJKTGVkd3J6dVZJQ0MxX3EydEs4Z3g5M044R1hublUxY0w5V1VlOXVudWRIV3l4bXdFa0V5ck1IVDBoSHB2ZlBSWDVtSXJpR0RwY2FSaVhsazNuelBQbzd1dkg5Um1WTEpfRTRKNXBZUFBienA?oc=5",
-    "source": "빅데이터뉴스",
-    "at": "2026-12-11T12:14:28+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNU1pOVVloUFhlcDg2TTVlb1NDQXdsSm8wa1FuQlVhNDk3VWFGOWVpRlBWVmFIa1pUcU9ocC1GQkVMWlhSdDhwWFRINVBGdnM0V0RiTEFBQk9vWmZnZUNaeXFyX2JEOE9aNlhaamhLX1pFMkVtZWRwOXM0QVExSVlpQURWNzQtV3hxWkFEYTJjWGJEMnFZTzZ0MENBTGs4NWlwTDhvUm9NampEdERTNVU4QnhzVlpBdXd4b2pVaFJPOTlnbDVLRm1ISy13VHdzMy1QU25Wa0dFQy1aQ2wwQVQ5b2ROTG9pSkU3UmxsSm81aFpDcnR6dWdOakZNVHJIMzVWaDM3dWczTXhPdw?oc=5",
+    "source": "데일리바이트",
+    "at": "2026-12-14T00:03:17+09:00",
+    "via": "google-rss",
+    "stock": "TIGER KRX금현물",
+    "code": "KRX:0072R0",
+    "today": true
+   },
+   {
+    "title": "로봇 ETF 12% 오를 때...반도체 레버리지는 17% 급락 [주간 ETF] - 매일일보",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OVlBwbXdTbDBYeHdqMi10Wjh6bk5KQXEyN29DTW4tS0RlbFZGM3pMcFc5MFhqU2FXTDJLMF9NSjhpOGdWMHR2NGNSZlVudFRkTXhJOE1zbkZIeURmRU8ySldHSkQ?oc=5",
+    "source": "매일일보",
+    "at": "2026-12-14T08:17:16+09:00",
+    "via": "google-rss",
+    "stock": "KODEX CD금리액티브(합성)",
+    "code": "KRX:459580",
+    "today": true
+   },
+   {
+    "title": "​미래에셋, 1만 원으로 美 3대 지수 동시 투자…“형식은 액티브, 실질은 패시브” [SS금융] - 스포츠서울",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aQWMtSFJucEhtcURuQko3eWd3dUdRUkhsdXdUN2dXNWRfNUhhNTZMR2ttbzFCN1VKS0lSWWFYUktHS3BjZmkwX2dZUXV5V1VZd0VEMTNBdi0?oc=5",
+    "source": "스포츠서울",
+    "at": "2026-12-14T06:00:00+09:00",
     "via": "google-rss",
     "stock": "TIGER 미국나스닥100",
     "code": "KRX:133690",
-    "today": true
-   },
-   {
-    "title": "[표] 미래에셋자산운용 TIGER 월중 배당 ETF 12월 분배금 내역 - 스마트투데이",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qSm1Wa3pGczNPdE1FU2lrTXFBWmdnYkRqcmpxb29uTnBOSjEwM1p1bFlSQ3lHNkstVkdMOE40dkpIb0Nmd2ZVR0JBUUJra2ZiT3Y4UmswTWtWUlphY0RJ?oc=5",
-    "source": "스마트투데이",
-    "at": "2026-12-11T10:59:13+09:00",
-    "via": "google-rss",
-    "stock": "TIGER 반도체TOP10",
-    "code": "KRX:396500",
-    "today": true
-   },
-   {
-    "title": "[표] 삼성자산운용 KODEX 월중 배당 ETF 12월 분배금 내역 - 스마트투데이",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ITTk5RVZwRm5uUmFEdHcxNW1MUWhqZ21yeEdCN0dORU1WcDgxUm5zMmZPeEJ6SXFmMXk0UmE1elpMdjVOcWN4eVlYLURsMjR5UkhZU0JDNXA3VXM4S3kw?oc=5",
-    "source": "스마트투데이",
-    "at": "2026-12-11T10:59:08+09:00",
-    "via": "google-rss",
-    "stock": "KODEX 삼성전자SK하이닉스채권혼합50",
-    "code": "KRX:0177N0",
     "today": true
    }
   ],
   "us": [
    {
-    "title": "2 Unstoppable AI Stocks to Buy After the Nasdaq Correction",
-    "summary": "The Nasdaq's slide has made these two AI leaders cheaper.",
-    "link": "https://www.fool.com/investing/2026/12/11/2-unstoppable-ai-stocks-buy-after-nasdaq-correction/",
-    "source": "Motley Fool",
-    "at": "2026-12-11T18:15:02+09:00",
+    "title": "TeraWulf Wins From Nscale’s Anthropic Pause: Its $19 Billion Lease Has a Backstop",
+    "summary": "Key TakeawaysNscale paused work on the West Virginia campus behind Anthropic’s roughly $45 billion commitment while it looks for financing. TeraWulf’s $19 billion Anthropic lease has a credit backstop from Alphabet’s Google, which Nscale’s campus lacks.",
+    "link": "https://www.tikr.com/blog/terawulf-wins-from-nscales-anthropic-pause-its-19-billion-lease-has-a-backstop?ref=yahoofinance&tlnk=yf-261213-q2mq7pwc",
+    "source": "TIKR",
+    "at": "2026-12-14T07:20:31+09:00",
     "via": "yfinance",
     "stock": "알파벳 C",
     "code": "NASDAQ:GOOG",
     "today": true,
-    "title_ko": "2 Unstoppable AI Stocks to Buy After the Nasdaq Correction",
-    "summary_ko": "The Nasdaq's slide has made these two AI leaders cheaper."
+    "title_ko": "TeraWulf Wins From Nscale’s Anthropic Pause: Its $19 Billion Lease Has a Backstop",
+    "summary_ko": "Key TakeawaysNscale paused work on the West Virginia campus behind Anthropic’s roughly $45 billion commitment while it looks for financing. TeraWulf’s $19 billion Anthropic lease has a credit backstop from Alphabet’s Google, which Nscale’s campus lacks."
    },
    {
-    "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries",
-    "summary": "Stocks were under pressure as central bank tightening, setbacks in the AI build-out, and worries about neocloud companies spooked markets.",
-    "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
+    "title": "Nvidia investors may be walking into a dangerous trap",
+    "summary": "It's time to debate AI trades: Nvidia vs. Broadcom.",
+    "link": "https://finance.yahoo.com/markets/stocks/article/nvidia-investors-may-be-walking-into-a-dangerous-trap-170000698.html",
     "source": "Yahoo Finance",
-    "at": "2026-12-11T18:18:20+09:00",
+    "at": "2026-12-14T02:00:00+09:00",
     "via": "yfinance",
     "stock": "엔비디아",
     "code": "NASDAQ:NVDA",
     "today": true,
-    "title_ko": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries",
-    "summary_ko": "Stocks were under pressure as central bank tightening, setbacks in the AI build-out, and worries about neocloud companies spooked markets."
+    "title_ko": "Nvidia investors may be walking into a dangerous trap",
+    "summary_ko": "It's time to debate AI trades: Nvidia vs. Broadcom."
    },
    {
-    "title": "Schneider Electric (ENXTPA:SU) Deepens AI Infrastructure Push With Two Global Partnerships",
-    "summary": "Schneider Electric (ENXTPA:SU) is partnering with AMD to co-develop rack-scale AI data center reference designs tailored for high-performance workloads. The business has also agreed a collaboration with SK Telecom in Korea that focuses on national AI data center power and cooling infrastructure. Together, the AMD rack-scale project and SK Telecom AI data center tie-up raise new questions that deserve space in a wider Schneider Electric view. Take a look at 1 warning sign we have identified...",
-    "link": "https://finance.yahoo.com/technology/ai/articles/schneider-electric-enxtpa-su-deepens-032254487.html",
-    "source": "Simply Wall St.",
-    "at": "2026-12-11T12:22:54+09:00",
+    "title": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.",
+    "summary": "Marvell Technology is a rising star in the AI world.",
+    "link": "https://www.fool.com/investing/2026/12/13/not-nvidia-not-broadcom-this-ai-chip-just-posted-record-revenue-and-raised-its-outlook/",
+    "source": "Motley Fool",
+    "at": "2026-12-14T07:30:02+09:00",
     "via": "yfinance",
     "stock": "Advanced Micro Devices Inc",
     "code": "NASDAQ:AMD",
     "today": true,
-    "title_ko": "Schneider Electric (ENXTPA:SU) Deepens AI Infrastructure Push With Two Global Partnerships",
-    "summary_ko": "Schneider Electric (ENXTPA:SU) is partnering with AMD to co-develop rack-scale AI data center reference designs tailored for high-performance workloads. The business has also agreed a collaboration with SK Telecom in Korea that focuses on national AI data center power and cooling infrastructure. Together, the AMD rack-scale project and SK Telecom AI data center tie-up raise new questions that deserve space in a wider Schneider Electric view. Take a look at 1 warning sign we have identified..."
+    "title_ko": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.",
+    "summary_ko": "Marvell Technology is a rising star in the AI world."
    }
   ]
  },
  "briefing": {
-  "text": "12월 11일 브리핑 · 보유 53종목 중 상승 12, 하락 41\n## 시세\n- 상승: 브로드컴 +2.0%, KODEX 국고채30년액티브 +1.6%, ACE 미국30년국채액티브(H) +1.3%\n- 하락: 뉴스케일 파워 -9.4%, TIGER 반도체TOP10 -7.9%, 버티브 홀딩스 -7.9%\n## 국내 뉴스\n- [TIGER 미국나스닥100] 미래에셋자산운용 'TIGER 미국3개지수액티브' 상장 열흘만에 줄잇는 호평...\"쉽고 편하다\" - 빅데이터뉴스\n- [TIGER 반도체TOP10] [표] 미래에셋자산운용 TIGER 월중 배당 ETF 12월 분배금 내역 - 스마트투데이\n- [KODEX 삼성전자SK하이닉스채권혼합50] [표] 삼성자산운용 KODEX 월중 배당 ETF 12월 분배금 내역 - 스마트투데이\n## 해외 뉴스\n- [알파벳 C] 2 Unstoppable AI Stocks to Buy After the Nasdaq Correction — The Nasdaq's slide has made these two AI leaders cheaper.\n- [엔비디아] Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries — Stocks were under pressure as central bank tightening, setbacks in the AI build-out, and w\n- [Advanced Micro Devices Inc] Schneider Electric (ENXTPA:SU) Deepens AI Infrastructure Push With Two Global Partnerships — Schneider Electric (ENXTPA:SU) is partnering with AMD to co-develop rack-scale AI data cen\n투자 판단은 본인 몫입니다.",
+  "text": "12월 14일 브리핑 · 보유 53종목 중 상승 23, 하락 30\n## 시세\n- 상승: 브로드컴 +8.7%, 램버스 +6.2%, 아스테스 랩스 +4.2%\n- 하락: TIGER 반도체TOP10 -7.9%, SOL AI반도체TOP2플러스 -7.3%, TIGER 코리아Top 10 -5.9%\n## 국내 뉴스\n- [TIGER KRX금현물] 올해만 24% 빠진 금값, KRX 금시장 개장 이후 최대 낙폭 - 데일리바이트\n- [KODEX CD금리액티브(합성)] 로봇 ETF 12% 오를 때...반도체 레버리지는 17% 급락 [주간 ETF] - 매일일보\n- [TIGER 미국나스닥100] ​미래에셋, 1만 원으로 美 3대 지수 동시 투자…“형식은 액티브, 실질은 패시브” [SS금융] - 스포츠서울\n## 해외 뉴스\n- [알파벳 C] TeraWulf Wins From Nscale’s Anthropic Pause: Its $19 Billion Lease Has a Backstop — Key TakeawaysNscale paused work on the West Virginia campus behind Anthropic’s roughly $45\n- [엔비디아] Nvidia investors may be walking into a dangerous trap — It's time to debate AI trades: Nvidia vs.\n- [Advanced Micro Devices Inc] Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook. — Marvell Technology is a rising star in the AI world.\n투자 판단은 본인 몫입니다.",
   "by": "template"
  },
  "log": [
-  "구글 뉴스 RSS 실패(TIGER KRX금현물): not well-formed (invalid token): line 1, column 252",
-  "구글 뉴스 RSS 실패(KODEX CD금리액티브(합성)): not well-formed (invalid token): line 1, column 252",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function"
  ]
