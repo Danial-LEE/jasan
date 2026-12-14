@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T08:42:45+09:00",
+ "at": "2026-12-14T19:00:40+09:00",
  "date": "2026-12-14",
  "count": 53,
  "prices": {
@@ -13,82 +13,82 @@
   },
   "KRX:442570": {
    "name": "RISE TDF2050액티브 적격",
-   "price": 15565,
-   "chg": -1.39,
+   "price": 15655,
+   "chg": 0.58,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "KRX:0072R0": {
    "name": "TIGER KRX금현물",
-   "price": 10415,
-   "chg": -2.75,
+   "price": 10525,
+   "chg": 1.06,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "KRX:426030": {
    "name": "TIME 미국나스닥100액브",
-   "price": 33215,
-   "chg": -3.47,
+   "price": 33840,
+   "chg": 1.88,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "KRX:459580": {
    "name": "KODEX CD금리액티브(합성)",
-   "price": 1074400,
+   "price": 1074500,
    "chg": 0.01,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "KRX:456610": {
    "name": "TIGER 미국달러SOFR금리액티브(합성)",
-   "price": 58185,
-   "chg": 0.44,
+   "price": 57950,
+   "chg": -0.4,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "KRX:161510": {
    "name": "PLUS 고배당주",
-   "price": 21720,
-   "chg": -3.12,
+   "price": 21755,
+   "chg": 0.16,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "KRX:133690": {
    "name": "TIGER 미국나스닥100",
-   "price": 151275,
-   "chg": -2.4,
+   "price": 154415,
+   "chg": 2.08,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "KRX:396500": {
    "name": "TIGER 반도체TOP10",
-   "price": 24410,
-   "chg": -7.92,
+   "price": 24775,
+   "chg": 1.5,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "KRX:0177N0": {
    "name": "KODEX 삼성전자SK하이닉스채권혼합50",
-   "price": 11829,
-   "chg": -3.7,
+   "price": 11880,
+   "chg": 0.43,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "KRX:0183J0": {
    "name": "TIGER 미국우주테크",
-   "price": 5525,
-   "chg": -3.41,
+   "price": 5660,
+   "chg": 2.44,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "NASDAQ:GOOG": {
@@ -101,10 +101,10 @@
   },
   "KRX:453850": {
    "name": "ACE 미국30년국채액티브(H)",
-   "price": 7170,
-   "chg": 1.34,
+   "price": 7145,
+   "chg": -0.35,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "NASDAQ:NVDA": {
@@ -117,10 +117,10 @@
   },
   "KRX:0167A0": {
    "name": "SOL AI반도체TOP2플러스",
-   "price": 11820,
-   "chg": -7.29,
+   "price": 11920,
+   "chg": 0.85,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "NASDAQ:AMD": {
@@ -133,50 +133,50 @@
   },
   "KRX:0041E0": {
    "name": "KODEX 미국S&P500엑티브",
-   "price": 13225,
-   "chg": -2.76,
+   "price": 13360,
+   "chg": 1.02,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "KRX:449170": {
    "name": "TIGER KOFR금리액티브(합성)",
-   "price": 110745,
-   "chg": 0.01,
+   "price": 110750,
+   "chg": 0.0,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "KRX:438080": {
    "name": "ACE S&P500미국채혼합50액티브",
-   "price": 13010,
-   "chg": -0.91,
+   "price": 13055,
+   "chg": 0.35,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "KRX:411060": {
    "name": "ACE KRX금현물",
-   "price": 21785,
-   "chg": -3.05,
+   "price": 22060,
+   "chg": 1.26,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "KRX:0204D0": {
    "name": "KODEX 현대차로보틱스맬류체인TOP3플러스",
-   "price": 5010,
-   "chg": -1.67,
+   "price": 5075,
+   "chg": 1.3,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "KRX:360750": {
    "name": "TIGER 미국S&P500",
-   "price": 23095,
-   "chg": -2.26,
+   "price": 23300,
+   "chg": 0.89,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "NYSE:BWXT": {
@@ -221,18 +221,18 @@
   },
   "KOSDAQ:376270": {
    "name": "HEM파마",
-   "price": 25500,
-   "chg": -4.49,
+   "price": 25850,
+   "chg": 1.37,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "KRX:292150": {
    "name": "TIGER 코리아Top 10",
-   "price": 26545,
-   "chg": -5.92,
+   "price": 26745,
+   "chg": 0.75,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "NYSE:CCJ": {
@@ -245,10 +245,10 @@
   },
   "KRX:471230": {
    "name": "KODEX 국고채10년액티브",
-   "price": 106934,
-   "chg": 0.77,
+   "price": 106955,
+   "chg": 0.02,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "NASDAQ:AVGO": {
@@ -269,50 +269,50 @@
   },
   "KRX:005930": {
    "name": "삼성전자",
-   "price": 179500,
-   "chg": -3.86,
+   "price": 176000,
+   "chg": -1.95,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "KRX:0138Y0": {
    "name": "PLUS 금채권혼합",
-   "price": 8925,
-   "chg": -0.78,
+   "price": 8955,
+   "chg": 0.34,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "KRX:352540": {
    "name": "KODEX 일본부동산리츠(H)",
-   "price": 10300,
-   "chg": 0.68,
+   "price": 10520,
+   "chg": 2.14,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "KRX:487240": {
    "name": "KODEX AI 전력핵심설비",
-   "price": 26000,
-   "chg": -5.75,
+   "price": 26100,
+   "chg": 0.38,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "KRX:446720": {
    "name": "SOL 미국배당다운존스",
-   "price": 13275,
-   "chg": -1.56,
+   "price": 13150,
+   "chg": -0.94,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "KRX:005380": {
    "name": "현대차",
-   "price": 274000,
-   "chg": -0.9,
+   "price": 271500,
+   "chg": -0.91,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "NASDAQ:ALAB": {
@@ -349,26 +349,26 @@
   },
   "KRX:455030": {
    "name": "KODEX 미국달러SOFR금리액티브(합성)",
-   "price": 11390,
-   "chg": 0.75,
+   "price": 11340,
+   "chg": -0.44,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "KRX:439870": {
    "name": "KODEX 국고채30년액티브",
-   "price": 97445,
-   "chg": 1.64,
+   "price": 97720,
+   "chg": 0.28,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "KRX:195980": {
    "name": "PLUS 신흥국MSCI(합성H)",
-   "price": 12900,
-   "chg": -2.97,
+   "price": 12885,
+   "chg": -0.12,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "NYSE:SGOV": {
@@ -390,9 +390,9 @@
   "KRX:329200": {
    "name": "TIGER 리츠부동산인프라",
    "price": 3670,
-   "chg": 0.14,
+   "chg": 0.0,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   },
   "NASDAQ:RGTI": {
@@ -421,20 +421,20 @@
   },
   "KRX:0273T0": {
    "name": "TIGER 미국3개지수액티브",
-   "price": 9630,
-   "chg": -2.18,
+   "price": 9735,
+   "chg": 1.09,
    "cur": "KRW",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "src": "pykrx"
   }
  },
  "news": {
   "kr": [
    {
-    "title": "올해만 24% 빠진 금값, KRX 금시장 개장 이후 최대 낙폭 - 데일리바이트",
+    "title": "올해만 24% 빠진 금값, KRX 금시장 개장 이후 최대 낙폭 - 데일리바이트(DAILY BYTE)",
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNU1pOVVloUFhlcDg2TTVlb1NDQXdsSm8wa1FuQlVhNDk3VWFGOWVpRlBWVmFIa1pUcU9ocC1GQkVMWlhSdDhwWFRINVBGdnM0V0RiTEFBQk9vWmZnZUNaeXFyX2JEOE9aNlhaamhLX1pFMkVtZWRwOXM0QVExSVlpQURWNzQtV3hxWkFEYTJjWGJEMnFZTzZ0MENBTGs4NWlwTDhvUm9NampEdERTNVU4QnhzVlpBdXd4b2pVaFJPOTlnbDVLRm1ISy13VHdzMy1QU25Wa0dFQy1aQ2wwQVQ5b2ROTG9pSkU3UmxsSm81aFpDcnR6dWdOakZNVHJIMzVWaDM3dWczTXhPdw?oc=5",
-    "source": "데일리바이트",
+    "source": "데일리바이트(DAILY BYTE)",
     "at": "2026-12-14T00:03:17+09:00",
     "via": "google-rss",
     "stock": "TIGER KRX금현물",
@@ -453,11 +453,11 @@
     "today": true
    },
    {
-    "title": "​미래에셋, 1만 원으로 美 3대 지수 동시 투자…“형식은 액티브, 실질은 패시브” [SS금융] - 스포츠서울",
+    "title": "앤트로픽 나스닥100 입성…국내 ETF 25조원도 재편 - 딜사이트",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aQWMtSFJucEhtcURuQko3eWd3dUdRUkhsdXdUN2dXNWRfNUhhNTZMR2ttbzFCN1VKS0lSWWFYUktHS3BjZmkwX2dZUXV5V1VZd0VEMTNBdi0?oc=5",
-    "source": "스포츠서울",
-    "at": "2026-12-14T06:00:00+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrS2NzV1RPQjBnMHlCa054R1N3YnJiZk1mREdPeVo1Z283UVhIT2E1TF9DOVZGQjN0VUJpS2FUQldzdzJzeDF6NjZLU0dNNWs?oc=5",
+    "source": "딜사이트",
+    "at": "2026-12-14T12:03:04+09:00",
     "via": "google-rss",
     "stock": "TIGER 미국나스닥100",
     "code": "KRX:133690",
@@ -466,17 +466,17 @@
   ],
   "us": [
    {
-    "title": "TeraWulf Wins From Nscale’s Anthropic Pause: Its $19 Billion Lease Has a Backstop",
-    "summary": "Key TakeawaysNscale paused work on the West Virginia campus behind Anthropic’s roughly $45 billion commitment while it looks for financing. TeraWulf’s $19 billion Anthropic lease has a credit backstop from Alphabet’s Google, which Nscale’s campus lacks.",
-    "link": "https://www.tikr.com/blog/terawulf-wins-from-nscales-anthropic-pause-its-19-billion-lease-has-a-backstop?ref=yahoofinance&tlnk=yf-261213-q2mq7pwc",
-    "source": "TIKR",
-    "at": "2026-12-14T07:20:31+09:00",
+    "title": "In 1998, Jeff Bezos Wrote A $250,000 Check To Two Stanford Students. Their Names Were Larry Page And Sergey Brin. By 2004, Bezos’ Google Stock Was Worth $280 Million",
+    "summary": "Bezos got in at four cents a share, years before the public could touch Google stock. Now the company he backed is selling new shares again to fund its AI race, and one upcoming report could decide whether today's buyers get a similar payoff.",
+    "link": "https://247wallst.com/investing/2026/12/14/in-1998-jeff-bezos-wrote-a-250000-check-to-two-stanford-students-their-names-were-larry-page-and-sergey-brin-by-2004-bezos-google-stock-was-worth-280-million/",
+    "source": "24/7 Wall St.",
+    "at": "2026-12-14T18:24:22+09:00",
     "via": "yfinance",
     "stock": "알파벳 C",
     "code": "NASDAQ:GOOG",
     "today": true,
-    "title_ko": "TeraWulf Wins From Nscale’s Anthropic Pause: Its $19 Billion Lease Has a Backstop",
-    "summary_ko": "Key TakeawaysNscale paused work on the West Virginia campus behind Anthropic’s roughly $45 billion commitment while it looks for financing. TeraWulf’s $19 billion Anthropic lease has a credit backstop from Alphabet’s Google, which Nscale’s campus lacks."
+    "title_ko": "In 1998, Jeff Bezos Wrote A $250,000 Check To Two Stanford Students. Their Names Were Larry Page And Sergey Brin. By 2004, Bezos’ Google Stock Was Worth $280 Million",
+    "summary_ko": "Bezos got in at four cents a share, years before the public could touch Google stock. Now the company he backed is selling new shares again to fund its AI race, and one upcoming report could decide whether today's buyers get a similar payoff."
    },
    {
     "title": "Nvidia investors may be walking into a dangerous trap",
@@ -492,25 +492,26 @@
     "summary_ko": "It's time to debate AI trades: Nvidia vs. Broadcom."
    },
    {
-    "title": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.",
-    "summary": "Marvell Technology is a rising star in the AI world.",
-    "link": "https://www.fool.com/investing/2026/12/13/not-nvidia-not-broadcom-this-ai-chip-just-posted-record-revenue-and-raised-its-outlook/",
-    "source": "Motley Fool",
-    "at": "2026-12-14T07:30:02+09:00",
+    "title": "Trump on His Support for Jensen Huang: “There Are Always Limits.” That’s a Big Risk for Nvidia Holders",
+    "summary": "Key TakeawaysTrump said “there are always limits” when asked about his support for Nvidia CEO Jensen Huang on Dec. 10.",
+    "link": "https://www.tikr.com/blog/trump-on-his-support-for-jensen-huang-there-are-always-limits-thats-a-big-risk-for-nvidia-holders?ref=yahoofinance&tlnk=yf-261214-263mqx55",
+    "source": "TIKR",
+    "at": "2026-12-14T09:25:37+09:00",
     "via": "yfinance",
     "stock": "Advanced Micro Devices Inc",
     "code": "NASDAQ:AMD",
     "today": true,
-    "title_ko": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.",
-    "summary_ko": "Marvell Technology is a rising star in the AI world."
+    "title_ko": "Trump on His Support for Jensen Huang: “There Are Always Limits.” That’s a Big Risk for Nvidia Holders",
+    "summary_ko": "Key TakeawaysTrump said “there are always limits” when asked about his support for Nvidia CEO Jensen Huang on Dec. 10."
    }
   ]
  },
  "briefing": {
-  "text": "12월 14일 브리핑 · 보유 53종목 중 상승 23, 하락 30\n## 시세\n- 상승: 브로드컴 +8.7%, 램버스 +6.2%, 아스테스 랩스 +4.2%\n- 하락: TIGER 반도체TOP10 -7.9%, SOL AI반도체TOP2플러스 -7.3%, TIGER 코리아Top 10 -5.9%\n## 국내 뉴스\n- [TIGER KRX금현물] 올해만 24% 빠진 금값, KRX 금시장 개장 이후 최대 낙폭 - 데일리바이트\n- [KODEX CD금리액티브(합성)] 로봇 ETF 12% 오를 때...반도체 레버리지는 17% 급락 [주간 ETF] - 매일일보\n- [TIGER 미국나스닥100] ​미래에셋, 1만 원으로 美 3대 지수 동시 투자…“형식은 액티브, 실질은 패시브” [SS금융] - 스포츠서울\n## 해외 뉴스\n- [알파벳 C] TeraWulf Wins From Nscale’s Anthropic Pause: Its $19 Billion Lease Has a Backstop — Key TakeawaysNscale paused work on the West Virginia campus behind Anthropic’s roughly $45\n- [엔비디아] Nvidia investors may be walking into a dangerous trap — It's time to debate AI trades: Nvidia vs.\n- [Advanced Micro Devices Inc] Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook. — Marvell Technology is a rising star in the AI world.\n투자 판단은 본인 몫입니다.",
+  "text": "12월 14일 브리핑 · 보유 53종목 중 상승 37, 하락 14\n## 시세\n- 상승: 브로드컴 +8.7%, 램버스 +6.2%, 아스테스 랩스 +4.2%\n- 하락: 리케티 컴퓨팅 -3.7%, 아이온큐 -3.4%, 삼성전자 -1.9%\n## 국내 뉴스\n- [TIGER KRX금현물] 올해만 24% 빠진 금값, KRX 금시장 개장 이후 최대 낙폭 - 데일리바이트(DAILY BYTE)\n- [KODEX CD금리액티브(합성)] 로봇 ETF 12% 오를 때...반도체 레버리지는 17% 급락 [주간 ETF] - 매일일보\n- [TIGER 미국나스닥100] 앤트로픽 나스닥100 입성…국내 ETF 25조원도 재편 - 딜사이트\n## 해외 뉴스\n- [알파벳 C] In 1998, Jeff Bezos Wrote A $250,000 Check To Two Stanford Students. Their Names Were Larry Page And Sergey Brin. By 2004, Bezos’ Google Stock Was Worth $280 Million — Bezos got in at four cents a share, years before the public could touch Google stock.\n- [엔비디아] Nvidia investors may be walking into a dangerous trap — It's time to debate AI trades: Nvidia vs.\n- [Advanced Micro Devices Inc] Trump on His Support for Jensen Huang: “There Are Always Limits.” That’s a Big Risk for Nvidia Holders — Key TakeawaysTrump said “there are always limits” when asked about his support for Nvidia \n투자 판단은 본인 몫입니다.",
   "by": "template"
  },
  "log": [
+  "구글 뉴스 RSS 실패(PLUS 신흥국MSCI(합성H)): not well-formed (invalid token): line 1, column 252",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function"
  ]
