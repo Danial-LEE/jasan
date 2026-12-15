@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T08:55:15+09:00",
+ "at": "2026-12-15T18:39:57+09:00",
  "date": "2026-12-15",
  "count": 53,
  "prices": {
@@ -13,82 +13,82 @@
   },
   "KRX:442570": {
    "name": "RISE TDF2050액티브 적격",
-   "price": 15655,
-   "chg": 0.58,
+   "price": 15665,
+   "chg": 0.06,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "KRX:0072R0": {
    "name": "TIGER KRX금현물",
-   "price": 10525,
-   "chg": 1.06,
+   "price": 10650,
+   "chg": 1.19,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "KRX:426030": {
    "name": "TIME 미국나스닥100액브",
-   "price": 33840,
-   "chg": 1.88,
+   "price": 34335,
+   "chg": 1.46,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "KRX:459580": {
    "name": "KODEX CD금리액티브(합성)",
-   "price": 1074500,
+   "price": 1074610,
    "chg": 0.01,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "KRX:456610": {
    "name": "TIGER 미국달러SOFR금리액티브(합성)",
-   "price": 57950,
-   "chg": -0.4,
+   "price": 58885,
+   "chg": 1.61,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "KRX:161510": {
    "name": "PLUS 고배당주",
-   "price": 21755,
-   "chg": 0.16,
+   "price": 21070,
+   "chg": -3.15,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "KRX:133690": {
    "name": "TIGER 미국나스닥100",
-   "price": 154415,
-   "chg": 2.08,
+   "price": 155500,
+   "chg": 0.7,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "KRX:396500": {
    "name": "TIGER 반도체TOP10",
-   "price": 24775,
-   "chg": 1.5,
+   "price": 24320,
+   "chg": -1.84,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "KRX:0177N0": {
    "name": "KODEX 삼성전자SK하이닉스채권혼합50",
-   "price": 11880,
-   "chg": 0.43,
+   "price": 11720,
+   "chg": -1.35,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "KRX:0183J0": {
    "name": "TIGER 미국우주테크",
-   "price": 5660,
-   "chg": 2.44,
+   "price": 5670,
+   "chg": 0.18,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "NASDAQ:GOOG": {
@@ -101,10 +101,10 @@
   },
   "KRX:453850": {
    "name": "ACE 미국30년국채액티브(H)",
-   "price": 7145,
-   "chg": -0.35,
+   "price": 7180,
+   "chg": 0.49,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "NASDAQ:NVDA": {
@@ -117,10 +117,10 @@
   },
   "KRX:0167A0": {
    "name": "SOL AI반도체TOP2플러스",
-   "price": 11920,
-   "chg": 0.85,
+   "price": 11755,
+   "chg": -1.38,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "NASDAQ:AMD": {
@@ -133,50 +133,50 @@
   },
   "KRX:0041E0": {
    "name": "KODEX 미국S&P500엑티브",
-   "price": 13360,
-   "chg": 1.02,
+   "price": 13480,
+   "chg": 0.9,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "KRX:449170": {
    "name": "TIGER KOFR금리액티브(합성)",
-   "price": 110750,
-   "chg": 0.0,
+   "price": 110770,
+   "chg": 0.02,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "KRX:438080": {
    "name": "ACE S&P500미국채혼합50액티브",
-   "price": 13055,
-   "chg": 0.35,
+   "price": 13200,
+   "chg": 1.11,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "KRX:411060": {
    "name": "ACE KRX금현물",
-   "price": 22060,
-   "chg": 1.26,
+   "price": 22295,
+   "chg": 1.07,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "KRX:0204D0": {
    "name": "KODEX 현대차로보틱스맬류체인TOP3플러스",
-   "price": 5075,
-   "chg": 1.3,
+   "price": 5050,
+   "chg": -0.49,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "KRX:360750": {
    "name": "TIGER 미국S&P500",
-   "price": 23300,
-   "chg": 0.89,
+   "price": 23460,
+   "chg": 0.69,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "NYSE:BWXT": {
@@ -221,18 +221,18 @@
   },
   "KOSDAQ:376270": {
    "name": "HEM파마",
-   "price": 25900,
-   "chg": 1.57,
+   "price": 25700,
+   "chg": -0.77,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "KRX:292150": {
    "name": "TIGER 코리아Top 10",
-   "price": 26745,
-   "chg": 0.75,
+   "price": 25975,
+   "chg": -2.88,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "NYSE:CCJ": {
@@ -245,10 +245,10 @@
   },
   "KRX:471230": {
    "name": "KODEX 국고채10년액티브",
-   "price": 106955,
-   "chg": 0.02,
+   "price": 107250,
+   "chg": 0.28,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "NASDAQ:AVGO": {
@@ -269,50 +269,50 @@
   },
   "KRX:005930": {
    "name": "삼성전자",
-   "price": 175200,
-   "chg": -2.4,
+   "price": 172700,
+   "chg": -1.43,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "KRX:0138Y0": {
    "name": "PLUS 금채권혼합",
-   "price": 8955,
-   "chg": 0.34,
+   "price": 8990,
+   "chg": 0.39,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "KRX:352540": {
    "name": "KODEX 일본부동산리츠(H)",
-   "price": 10520,
-   "chg": 2.14,
+   "price": 10625,
+   "chg": 1.0,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "KRX:487240": {
    "name": "KODEX AI 전력핵심설비",
-   "price": 26100,
-   "chg": 0.38,
+   "price": 26160,
+   "chg": 0.23,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "KRX:446720": {
    "name": "SOL 미국배당다운존스",
-   "price": 13150,
-   "chg": -0.94,
+   "price": 13225,
+   "chg": 0.57,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "KRX:005380": {
    "name": "현대차",
-   "price": 271000,
-   "chg": -1.09,
+   "price": 268500,
+   "chg": -0.92,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "NASDAQ:ALAB": {
@@ -349,26 +349,26 @@
   },
   "KRX:455030": {
    "name": "KODEX 미국달러SOFR금리액티브(합성)",
-   "price": 11340,
-   "chg": -0.44,
+   "price": 11490,
+   "chg": 1.32,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "KRX:439870": {
    "name": "KODEX 국고채30년액티브",
-   "price": 97720,
-   "chg": 0.28,
+   "price": 97795,
+   "chg": 0.08,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "KRX:195980": {
    "name": "PLUS 신흥국MSCI(합성H)",
-   "price": 12885,
-   "chg": -0.12,
+   "price": 12655,
+   "chg": -1.79,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "NYSE:SGOV": {
@@ -389,10 +389,10 @@
   },
   "KRX:329200": {
    "name": "TIGER 리츠부동산인프라",
-   "price": 3670,
-   "chg": 0.0,
+   "price": 3650,
+   "chg": -0.54,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   },
   "NASDAQ:RGTI": {
@@ -421,62 +421,62 @@
   },
   "KRX:0273T0": {
    "name": "TIGER 미국3개지수액티브",
-   "price": 9735,
-   "chg": 1.09,
+   "price": 9795,
+   "chg": 0.62,
    "cur": "KRW",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "pykrx"
   }
  },
  "news": {
   "kr": [
    {
-    "title": "한투운용 \"2027년 ETF 투자, 'SHEEP' 다섯 키워드로 대비하라\" - 서울경제TV",
+    "title": "금값 고점 대비 41% 뚝…금 현물 ETF 시장 선점한 한투운용 '주목' - 뉴스투데이",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MOE5zYjFrWFk5d0dNSzNlR3ZrZ0YyVHc4QlB2RzJkR2JwTVBhb2paZ1UtZEhJbmlzZ1Ywd3E3YXZfbEFwWW1pRmVuemhIQXBPVG4tMmY3Q3pGcnU0cUs3aXQxZ3k?oc=5",
-    "source": "서울경제TV",
-    "at": "2026-12-15T08:52:34+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDS3BnQkl1dDhfX1RhRHY0TTBBYzlyNko1SzhFbHVMUmNWckowQWxQOUs4VVozTEwwM2R0NUZObGtWM0VNUUVIb3YzeXhZYmdRd0w1d1dpVEI1c0c3cFE?oc=5",
+    "source": "뉴스투데이",
+    "at": "2026-12-15T15:48:00+09:00",
+    "via": "google-rss",
+    "stock": "TIGER KRX금현물",
+    "code": "KRX:0072R0",
+    "today": true
+   },
+   {
+    "title": "100원대 곱버스 vs 100만원대 금리형…ETF도 합치고 쪼갠다 - 비즈워치",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hN0xyb09qUHV6QmFXVWRCbHM0c2xGbzhUS1Nsem9PX1BGOEl0ZThJMUhpd2JpOFNrX1FxNTY1bnZFd281X016WUtxMDJ2WFBmbFI2dzlCQkdBT1phTlBwMzZxOHZvaWRPR2c?oc=5",
+    "source": "비즈워치",
+    "at": "2026-12-15T13:00:03+09:00",
+    "via": "google-rss",
+    "stock": "KODEX CD금리액티브(합성)",
+    "code": "KRX:459580",
+    "today": true
+   },
+   {
+    "title": "고배당주 오른 삼성전자?...ETF 편입 계속될까 - 뉴스프리존",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRdmFxNjl1cjRkb2JlbThISTVkWDBvVExKSi1QOGxGRnZwWlAzajhEcFZKVWRtdkV6UE5UeENwSnlqT0o3akI3S2VxalhoUV9USzlQOF91YWdjSkE5YVZEOFVVMlhGX3JfSGFqVU5tSE9McTDSAXdBVV95cUxQOUt0WmxOUWp3bFlVaEVPMC1faUZRbkpIa0M1clgyRGhCLV85Y2NjdE5tdUVDaHBYZ3VtdHNwcFdwcXB0dTc5MkNIenJraTlrRTlSemFZbENiMnM2MVRtMm83UUhKSFNnRG1yRzVXUU1zUlZQLXdIOA?oc=5",
+    "source": "뉴스프리존",
+    "at": "2026-12-15T17:16:19+09:00",
     "via": "google-rss",
     "stock": "PLUS 고배당주",
     "code": "KRX:161510",
-    "today": true
-   },
-   {
-    "title": "앤트로픽 나스닥100 입성…국내 ETF 25조원도 재편 : 네이버 블로그 - Naver Blog",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWW4tbWNTb0pOTU1Ic1FYSlJucE91XzA2eTlxb2VfTG5oOWNHbV85ejF6YkhlRXlHZ29yUTZiS3NvRm9IWmZhUmVabVpnNEI3Qk5XNGkwNVA0SDVyVmN0TWN2SUhvUVR4ZDNrUDhMRFdjZUdTXzFVdTJMNHoyQl9OWGI2dU1xQTU2cUpfc3NaQQ?oc=5",
-    "source": "Naver Blog",
-    "at": "2026-12-15T07:23:53+09:00",
-    "via": "google-rss",
-    "stock": "TIGER 미국나스닥100",
-    "code": "KRX:133690",
-    "today": true
-   },
-   {
-    "title": "한투운용, ACE ETF 투자 키워드로 'S.H.E.E.P' 제시 - 아시아경제",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkbEhwdkRuRnRBVkdQSTVleXFtT3VnY3N6czUzQnh1a0VyT1Flb0RQcTFUWnRrNkV5NmVJM092U05QdDRFY24tZ0ctYncxcmE2ekVJQ2NJdWF4REp3WXhvdw?oc=5",
-    "source": "아시아경제",
-    "at": "2026-12-15T08:51:03+09:00",
-    "via": "google-rss",
-    "stock": "ACE 미국30년국채액티브(H)",
-    "code": "KRX:453850",
     "today": true
    }
   ],
   "us": [
    {
-    "title": "'Everything has a trade-off ': Quiet data centers may come at a cost to communities",
-    "summary": "Karman Industries co-founder and CEO David Tearse joins Yahoo Finance's Deirdre Bosa to discuss the trade-offs of quieter data centers tied to on-site power generation and cooling choices.",
-    "link": "https://finance.yahoo.com/video/everything-has-a-trade-off--quiet-data-centers-may-come-at-a-cost-to-communities-221018594.html",
-    "source": "Yahoo Finance Video",
-    "at": "2026-12-15T07:10:18+09:00",
+    "title": "Market Chatter: Intel Joins Toray Engineering in Tackling Chip-Packaging Bottleneck",
+    "summary": "Intel (INTC) is working with Japan's Toray Engineering on a key technology for AI chips to improve c",
+    "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-intel-joins-toray-092511563.html",
+    "source": "MT Newswires",
+    "at": "2026-12-15T18:25:11+09:00",
     "via": "yfinance",
     "stock": "알파벳 C",
     "code": "NASDAQ:GOOG",
     "today": true,
-    "title_ko": "'Everything has a trade-off ': Quiet data centers may come at a cost to communities",
-    "summary_ko": "Karman Industries co-founder and CEO David Tearse joins Yahoo Finance's Deirdre Bosa to discuss the trade-offs of quieter data centers tied to on-site power generation and cooling choices."
+    "title_ko": "Market Chatter: Intel Joins Toray Engineering in Tackling Chip-Packaging Bottleneck",
+    "summary_ko": "Intel (INTC) is working with Japan's Toray Engineering on a key technology for AI chips to improve c"
    },
    {
     "title": "DeepSeek's Huawei Chips Challenge US AI Export Controls",
@@ -507,7 +507,7 @@
   ]
  },
  "briefing": {
-  "text": "12월 15일 브리핑 · 보유 53종목 중 상승 29, 하락 22\n## 시세\n- 상승: TIGER 미국우주테크 +2.4%, KODEX 일본부동산리츠(H) +2.1%, TIGER 미국나스닥100 +2.1%\n- 하락: 프리포트 맥모란 -4.4%, 램버스 -3.1%, 엔비디아 -3.1%\n## 국내 뉴스\n- [PLUS 고배당주] 한투운용 \"2027년 ETF 투자, 'SHEEP' 다섯 키워드로 대비하라\" - 서울경제TV\n- [TIGER 미국나스닥100] 앤트로픽 나스닥100 입성…국내 ETF 25조원도 재편 : 네이버 블로그 - Naver Blog\n- [ACE 미국30년국채액티브(H)] 한투운용, ACE ETF 투자 키워드로 'S.H.E.E.P' 제시 - 아시아경제\n## 해외 뉴스\n- [알파벳 C] 'Everything has a trade-off ': Quiet data centers may come at a cost to communities — Karman Industries co-founder and CEO David Tearse joins Yahoo Finance's Deirdre Bosa to di\n- [엔비디아] DeepSeek's Huawei Chips Challenge US AI Export Controls — Washington is still fighting yesterday's war on AI chips.\n- [Advanced Micro Devices Inc] AMD just delivered a massive AI demand signal, not unlike Broadcom — AMD still looks to be a winner in tech.\n투자 판단은 본인 몫입니다.",
+  "text": "12월 15일 브리핑 · 보유 53종목 중 상승 27, 하락 26\n## 시세\n- 상승: BWX 테크놀로지스 +1.7%, TIGER 미국달러SOFR금리액티브(합성) +1.6%, TIME 미국나스닥100액브 +1.5%\n- 하락: 프리포트 맥모란 -4.4%, PLUS 고배당주 -3.1%, 램버스 -3.1%\n## 국내 뉴스\n- [TIGER KRX금현물] 금값 고점 대비 41% 뚝…금 현물 ETF 시장 선점한 한투운용 '주목' - 뉴스투데이\n- [KODEX CD금리액티브(합성)] 100원대 곱버스 vs 100만원대 금리형…ETF도 합치고 쪼갠다 - 비즈워치\n- [PLUS 고배당주] 고배당주 오른 삼성전자?...ETF 편입 계속될까 - 뉴스프리존\n## 해외 뉴스\n- [알파벳 C] Market Chatter: Intel Joins Toray Engineering in Tackling Chip-Packaging Bottleneck — Intel (INTC) is working with Japan's Toray Engineering on a key technology for AI chips to\n- [엔비디아] DeepSeek's Huawei Chips Challenge US AI Export Controls — Washington is still fighting yesterday's war on AI chips.\n- [Advanced Micro Devices Inc] AMD just delivered a massive AI demand signal, not unlike Broadcom — AMD still looks to be a winner in tech.\n투자 판단은 본인 몫입니다.",
   "by": "template"
  },
  "log": [
