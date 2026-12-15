@@ -1,14 +1,14 @@
 {
- "at": "2026-12-15T18:39:57+09:00",
- "date": "2026-12-15",
+ "at": "2026-12-16T08:57:48+09:00",
+ "date": "2026-12-16",
  "count": 53,
  "prices": {
   "NASDAQ:QQQM": {
    "name": "INVESCO NASDAQ 100",
-   "price": 260.22,
-   "chg": -1.33,
+   "price": 257.95,
+   "chg": -0.87,
    "cur": "USD",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "yfinance"
   },
   "KRX:442570": {
@@ -93,10 +93,10 @@
   },
   "NASDAQ:GOOG": {
    "name": "알파벳 C",
-   "price": 263.04,
-   "chg": -0.66,
+   "price": 258.92,
+   "chg": -1.57,
    "cur": "USD",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "yfinance"
   },
   "KRX:453850": {
@@ -109,10 +109,10 @@
   },
   "NASDAQ:NVDA": {
    "name": "엔비디아",
-   "price": 123.62,
-   "chg": -3.07,
+   "price": 119.22,
+   "chg": -3.56,
    "cur": "USD",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "yfinance"
   },
   "KRX:0167A0": {
@@ -125,10 +125,10 @@
   },
   "NASDAQ:AMD": {
    "name": "Advanced Micro Devices Inc",
-   "price": 408.5,
-   "chg": -2.8,
+   "price": 415.79,
+   "chg": 1.78,
    "cur": "USD",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "yfinance"
   },
   "KRX:0041E0": {
@@ -181,48 +181,48 @@
   },
   "NYSE:BWXT": {
    "name": "BWX 테크놀로지스",
-   "price": 127.99,
-   "chg": 1.7,
+   "price": 126.27,
+   "chg": -1.34,
    "cur": "USD",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "yfinance"
   },
   "NASDAQ:MRVL": {
    "name": "마벨 테크놀로지 그룹",
-   "price": 147.51,
-   "chg": -0.91,
+   "price": 149.16,
+   "chg": 1.12,
    "cur": "USD",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "yfinance"
   },
   "NYSE:FCX": {
    "name": "프리포트 맥모란",
-   "price": 48.78,
-   "chg": -4.43,
+   "price": 47.79,
+   "chg": -2.03,
    "cur": "USD",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "yfinance"
   },
   "NYSE:LHX": {
    "name": "L3 해리스 테크놀로지스",
-   "price": 266.07,
-   "chg": 0.07,
+   "price": 262.19,
+   "chg": -1.46,
    "cur": "USD",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "yfinance"
   },
   "NYSE:GLW": {
    "name": "코닝",
-   "price": 100.25,
-   "chg": -1.6,
+   "price": 99.16,
+   "chg": -1.09,
    "cur": "USD",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "yfinance"
   },
   "KOSDAQ:376270": {
    "name": "HEM파마",
-   "price": 25700,
-   "chg": -0.77,
+   "price": 25850,
+   "chg": -0.19,
    "cur": "KRW",
    "date": "2026-12-15",
    "src": "pykrx"
@@ -237,10 +237,10 @@
   },
   "NYSE:CCJ": {
    "name": "카메코",
-   "price": 63.57,
-   "chg": 0.06,
+   "price": 63.81,
+   "chg": 0.38,
    "cur": "USD",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "yfinance"
   },
   "KRX:471230": {
@@ -253,24 +253,24 @@
   },
   "NASDAQ:AVGO": {
    "name": "브로드컴",
-   "price": 348.12,
-   "chg": -0.76,
+   "price": 349.95,
+   "chg": 0.53,
    "cur": "USD",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "yfinance"
   },
   "NASDAQ:RMBS": {
    "name": "램버스",
-   "price": 80.15,
-   "chg": -3.1,
+   "price": 81.81,
+   "chg": 2.07,
    "cur": "USD",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "yfinance"
   },
   "KRX:005930": {
    "name": "삼성전자",
-   "price": 172700,
-   "chg": -1.43,
+   "price": 172000,
+   "chg": -1.83,
    "cur": "KRW",
    "date": "2026-12-15",
    "src": "pykrx"
@@ -317,34 +317,34 @@
   },
   "NASDAQ:ALAB": {
    "name": "아스테스 랩스",
-   "price": 184.34,
-   "chg": -1.46,
+   "price": 187.8,
+   "chg": 1.88,
    "cur": "USD",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "yfinance"
   },
   "NYSE:VRT": {
    "name": "버티브 홀딩스",
-   "price": 170.58,
-   "chg": -0.99,
+   "price": 168.22,
+   "chg": -1.38,
    "cur": "USD",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "yfinance"
   },
   "NYSE:IONQ": {
    "name": "아이온큐",
-   "price": 28.4,
-   "chg": -2.07,
+   "price": 29.76,
+   "chg": 4.79,
    "cur": "USD",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "yfinance"
   },
   "NASDAQ:PLUG": {
    "name": "플러그 파워",
-   "price": 1.04,
-   "chg": -2.8,
+   "price": 1.01,
+   "chg": -2.88,
    "cur": "USD",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "yfinance"
   },
   "KRX:455030": {
@@ -373,18 +373,18 @@
   },
   "NYSE:SGOV": {
    "name": "ISHARES 0-3TREASURY BOND",
-   "price": 100.56,
+   "price": 100.57,
    "chg": 0.01,
    "cur": "USD",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "yfinance"
   },
   "NASDAQ:AUR": {
    "name": "오로라 이노베이션",
-   "price": 3.47,
-   "chg": 1.46,
+   "price": 3.32,
+   "chg": -4.32,
    "cur": "USD",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "yfinance"
   },
   "KRX:329200": {
@@ -397,26 +397,26 @@
   },
   "NASDAQ:RGTI": {
    "name": "리케티 컴퓨팅",
-   "price": 9.98,
-   "chg": -2.82,
+   "price": 10.69,
+   "chg": 7.11,
    "cur": "USD",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "yfinance"
   },
   "NYSE:SMR": {
    "name": "뉴스케일 파워",
-   "price": 2.78,
-   "chg": 1.46,
+   "price": 2.72,
+   "chg": -2.16,
    "cur": "USD",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "yfinance"
   },
   "NASDAQ:QS": {
    "name": "퀀텀스케이프",
-   "price": 2.69,
-   "chg": -1.47,
+   "price": 2.6,
+   "chg": -3.35,
    "cur": "USD",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "src": "yfinance"
   },
   "KRX:0273T0": {
@@ -431,86 +431,87 @@
  "news": {
   "kr": [
    {
-    "title": "금값 고점 대비 41% 뚝…금 현물 ETF 시장 선점한 한투운용 '주목' - 뉴스투데이",
+    "title": "“국장은 안됩니다” 증권사 속내였나…미국 ETF 줄줄이 출시 - 매일경제",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDS3BnQkl1dDhfX1RhRHY0TTBBYzlyNko1SzhFbHVMUmNWckowQWxQOUs4VVozTEwwM2R0NUZObGtWM0VNUUVIb3YzeXhZYmdRd0w1d1dpVEI1c0c3cFE?oc=5",
-    "source": "뉴스투데이",
-    "at": "2026-12-15T15:48:00+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zRWJ0dXNFNk54YmlOczdDaXd5elB0MWZYajFWZ0oxaWhITE04cTM5anJ2c1p5WkRMU3FmUFFiVnJXMWlGSS1yd0VZbjVPWmJ1UWc?oc=5",
+    "source": "매일경제",
+    "at": "2026-12-16T06:03:13+09:00",
     "via": "google-rss",
-    "stock": "TIGER KRX금현물",
-    "code": "KRX:0072R0",
+    "stock": "TIGER 미국나스닥100",
+    "code": "KRX:133690",
     "today": true
    },
    {
-    "title": "100원대 곱버스 vs 100만원대 금리형…ETF도 합치고 쪼갠다 - 비즈워치",
+    "title": "미국 S&P500 ETF 순매수 1위…주가 하락에 자금 유입 - 재경일보",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hN0xyb09qUHV6QmFXVWRCbHM0c2xGbzhUS1Nsem9PX1BGOEl0ZThJMUhpd2JpOFNrX1FxNTY1bnZFd281X016WUtxMDJ2WFBmbFI2dzlCQkdBT1phTlBwMzZxOHZvaWRPR2c?oc=5",
-    "source": "비즈워치",
-    "at": "2026-12-15T13:00:03+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BcTRoeFVBTWU4LXBjSHUtbHF5U3RTVTFLM0ZVU2lVUmRyM24zMUFiY3plQTgxUVJLQkZ3ZTByWlJtRUxDekMxZjhOYw?oc=5",
+    "source": "재경일보",
+    "at": "2026-12-16T08:22:00+09:00",
     "via": "google-rss",
-    "stock": "KODEX CD금리액티브(합성)",
-    "code": "KRX:459580",
+    "stock": "KODEX 삼성전자SK하이닉스채권혼합50",
+    "code": "KRX:0177N0",
     "today": true
    },
    {
-    "title": "고배당주 오른 삼성전자?...ETF 편입 계속될까 - 뉴스프리존",
+    "title": "개인 순매수 1위 S&P500…국내 급락에 美 ETF로 - 재경일보",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRdmFxNjl1cjRkb2JlbThISTVkWDBvVExKSi1QOGxGRnZwWlAzajhEcFZKVWRtdkV6UE5UeENwSnlqT0o3akI3S2VxalhoUV9USzlQOF91YWdjSkE5YVZEOFVVMlhGX3JfSGFqVU5tSE9McTDSAXdBVV95cUxQOUt0WmxOUWp3bFlVaEVPMC1faUZRbkpIa0M1clgyRGhCLV85Y2NjdE5tdUVDaHBYZ3VtdHNwcFdwcXB0dTc5MkNIenJraTlrRTlSemFZbENiMnM2MVRtMm83UUhKSFNnRG1yRzVXUU1zUlZQLXdIOA?oc=5",
-    "source": "뉴스프리존",
-    "at": "2026-12-15T17:16:19+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WZ0xsdm5sMFBnaGZmLTcwWG0xWDBWa1Q1b2stZFd4aDZJYXh0SDBQazFheFh2S3lBWXlVaGYzekJfUVdCcU5xLTFYWQ?oc=5",
+    "source": "재경일보",
+    "at": "2026-12-16T08:22:00+09:00",
     "via": "google-rss",
-    "stock": "PLUS 고배당주",
-    "code": "KRX:161510",
+    "stock": "KODEX 미국S&P500엑티브",
+    "code": "KRX:0041E0",
     "today": true
    }
   ],
   "us": [
    {
-    "title": "Market Chatter: Intel Joins Toray Engineering in Tackling Chip-Packaging Bottleneck",
-    "summary": "Intel (INTC) is working with Japan's Toray Engineering on a key technology for AI chips to improve c",
-    "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-intel-joins-toray-092511563.html",
-    "source": "MT Newswires",
-    "at": "2026-12-15T18:25:11+09:00",
+    "title": "Stocks fall with energy shares, US Treasury yields dip",
+    "summary": "By Caroline Valetkevitch and Johann M Cherian Dec 15 (Reuters) - Major stock indexes fell on Tuesday as energy shares dropped with oil prices, while US Treasury yields dipped as the selloff in stocks",
+    "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html",
+    "source": "Reuters",
+    "at": "2026-12-16T08:45:19+09:00",
     "via": "yfinance",
     "stock": "알파벳 C",
     "code": "NASDAQ:GOOG",
     "today": true,
-    "title_ko": "Market Chatter: Intel Joins Toray Engineering in Tackling Chip-Packaging Bottleneck",
-    "summary_ko": "Intel (INTC) is working with Japan's Toray Engineering on a key technology for AI chips to improve c"
+    "title_ko": "Stocks fall with energy shares, US Treasury yields dip",
+    "summary_ko": "By Caroline Valetkevitch and Johann M Cherian Dec 15 (Reuters) - Major stock indexes fell on Tuesday as energy shares dropped with oil prices, while US Treasury yields dipped as the selloff in stocks"
    },
    {
-    "title": "DeepSeek's Huawei Chips Challenge US AI Export Controls",
-    "summary": "Washington is still fighting yesterday's war on AI chips. DeepSeek says it trained its latest AI model using both Nvidia (NVDA) and Huawei chips, raising fresh questions about whether US export controls are working. The development comes as Commerce Secretary Howard Lutnick faces lawmakers over Nvidia chips reaching China. Despite restrictions, DeepSeek said its new model can compete with leading AI systems at a fraction of the cost. Deirdre Bosa is joined by Anish Acharya, general partner at Andreessen Horowitz, to discuss what China's progress means for the AI race, startups, open-source models, and the future of the AI industry.",
-    "link": "https://finance.yahoo.com/video/deepseeks-huawei-chips-challenge-us-ai-export-controls-223010687.html",
+    "title": "Nvidia stock hits lowest level since May 2025",
+    "summary": "Yahoo Finance's Deirdre Bosa reports that Nvidia (NVDA) is reportedly behind the $15.7 billion in vendor financing disclosed by Oracle (ORCL) in its latest earnings, while its stock hits its lowest close since May 2025 and slips to fourth in market cap.",
+    "link": "https://finance.yahoo.com/video/nvidia-stock-hits-lowest-level-since-may-2025-215840343.html",
     "source": "Yahoo Finance Video",
-    "at": "2026-12-15T07:30:10+09:00",
+    "at": "2026-12-16T06:58:40+09:00",
     "via": "yfinance",
     "stock": "엔비디아",
     "code": "NASDAQ:NVDA",
     "today": true,
-    "title_ko": "DeepSeek's Huawei Chips Challenge US AI Export Controls",
-    "summary_ko": "Washington is still fighting yesterday's war on AI chips. DeepSeek says it trained its latest AI model using both Nvidia (NVDA) and Huawei chips, raising fresh questions about whether US export controls are working. The development comes as Commerce Secretary Howard Lutnick faces lawmakers over Nvidia chips reaching China. Despite restrictions, DeepSeek said its new model can compete with leading AI systems at a fraction of the cost. Deirdre Bosa is joined by Anish Acharya, general partner at Andreessen Horowitz, to discuss what China's progress means for the AI race, startups, open-source models, and the future of the AI industry."
+    "title_ko": "Nvidia stock hits lowest level since May 2025",
+    "summary_ko": "Yahoo Finance's Deirdre Bosa reports that Nvidia (NVDA) is reportedly behind the $15.7 billion in vendor financing disclosed by Oracle (ORCL) in its latest earnings, while its stock hits its lowest close since May 2025 and slips to fourth in market cap."
    },
    {
-    "title": "AMD just delivered a massive AI demand signal, not unlike Broadcom",
-    "summary": "AMD still looks to be a winner in tech.",
-    "link": "https://finance.yahoo.com/markets/article/amd-just-delivered-a-massive-ai-demand-signal-not-unlike-broadcom-180056253.html",
-    "source": "Yahoo Finance",
-    "at": "2026-12-15T03:00:56+09:00",
+    "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
+    "summary": "Nvidia shares extended their recent decline Tuesday as fresh uncertainty surrounding China chip exports and intensifying competition raised new questions about the AI giant's growth outlook.",
+    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/",
+    "source": "Motley Fool",
+    "at": "2026-12-16T07:11:35+09:00",
     "via": "yfinance",
     "stock": "Advanced Micro Devices Inc",
     "code": "NASDAQ:AMD",
     "today": true,
-    "title_ko": "AMD just delivered a massive AI demand signal, not unlike Broadcom",
-    "summary_ko": "AMD still looks to be a winner in tech."
+    "title_ko": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
+    "summary_ko": "Nvidia shares extended their recent decline Tuesday as fresh uncertainty surrounding China chip exports and intensifying competition raised new questions about the AI giant's growth outlook."
    }
   ]
  },
  "briefing": {
-  "text": "12월 15일 브리핑 · 보유 53종목 중 상승 27, 하락 26\n## 시세\n- 상승: BWX 테크놀로지스 +1.7%, TIGER 미국달러SOFR금리액티브(합성) +1.6%, TIME 미국나스닥100액브 +1.5%\n- 하락: 프리포트 맥모란 -4.4%, PLUS 고배당주 -3.1%, 램버스 -3.1%\n## 국내 뉴스\n- [TIGER KRX금현물] 금값 고점 대비 41% 뚝…금 현물 ETF 시장 선점한 한투운용 '주목' - 뉴스투데이\n- [KODEX CD금리액티브(합성)] 100원대 곱버스 vs 100만원대 금리형…ETF도 합치고 쪼갠다 - 비즈워치\n- [PLUS 고배당주] 고배당주 오른 삼성전자?...ETF 편입 계속될까 - 뉴스프리존\n## 해외 뉴스\n- [알파벳 C] Market Chatter: Intel Joins Toray Engineering in Tackling Chip-Packaging Bottleneck — Intel (INTC) is working with Japan's Toray Engineering on a key technology for AI chips to\n- [엔비디아] DeepSeek's Huawei Chips Challenge US AI Export Controls — Washington is still fighting yesterday's war on AI chips.\n- [Advanced Micro Devices Inc] AMD just delivered a massive AI demand signal, not unlike Broadcom — AMD still looks to be a winner in tech.\n투자 판단은 본인 몫입니다.",
+  "text": "12월 16일 브리핑 · 보유 53종목 중 상승 30, 하락 23\n## 시세\n- 상승: 리케티 컴퓨팅 +7.1%, 아이온큐 +4.8%, 램버스 +2.1%\n- 하락: 오로라 이노베이션 -4.3%, 엔비디아 -3.6%, 퀀텀스케이프 -3.4%\n## 국내 뉴스\n- [TIGER 미국나스닥100] “국장은 안됩니다” 증권사 속내였나…미국 ETF 줄줄이 출시 - 매일경제\n- [KODEX 삼성전자SK하이닉스채권혼합50] 미국 S&P500 ETF 순매수 1위…주가 하락에 자금 유입 - 재경일보\n- [KODEX 미국S&P500엑티브] 개인 순매수 1위 S&P500…국내 급락에 美 ETF로 - 재경일보\n## 해외 뉴스\n- [알파벳 C] Stocks fall with energy shares, US Treasury yields dip — By Caroline Valetkevitch and Johann M Cherian Dec 15 (Reuters) - Major stock indexes fell \n- [엔비디아] Nvidia stock hits lowest level since May 2025 — Yahoo Finance's Deirdre Bosa reports that Nvidia (NVDA) is reportedly behind the $15.7 bil\n- [Advanced Micro Devices Inc] Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off — Nvidia shares extended their recent decline Tuesday as fresh uncertainty surrounding China\n투자 판단은 본인 몫입니다.",
   "by": "template"
  },
  "log": [
+  "구글 뉴스 RSS 실패(SOL 미국배당다운존스): not well-formed (invalid token): line 1, column 252",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function"
  ]
