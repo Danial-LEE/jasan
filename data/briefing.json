@@ -1,100 +1,100 @@
 {
- "at": "2026-12-16T08:57:48+09:00",
+ "at": "2026-12-16T17:30:23+09:00",
  "date": "2026-12-16",
  "count": 53,
  "prices": {
   "NASDAQ:QQQM": {
    "name": "INVESCO NASDAQ 100",
-   "price": 257.95,
-   "chg": -0.87,
+   "price": 260.22,
+   "chg": -1.33,
    "cur": "USD",
    "date": "2026-12-15",
    "src": "yfinance"
   },
   "KRX:442570": {
    "name": "RISE TDF2050액티브 적격",
-   "price": 15665,
-   "chg": 0.06,
+   "price": 15695,
+   "chg": 0.19,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "KRX:0072R0": {
    "name": "TIGER KRX금현물",
-   "price": 10650,
-   "chg": 1.19,
+   "price": 10675,
+   "chg": 0.23,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "KRX:426030": {
    "name": "TIME 미국나스닥100액브",
-   "price": 34335,
-   "chg": 1.46,
+   "price": 34675,
+   "chg": 0.99,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "KRX:459580": {
    "name": "KODEX CD금리액티브(합성)",
-   "price": 1074610,
+   "price": 1074715,
    "chg": 0.01,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "KRX:456610": {
    "name": "TIGER 미국달러SOFR금리액티브(합성)",
-   "price": 58885,
-   "chg": 1.61,
+   "price": 59275,
+   "chg": 0.66,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "KRX:161510": {
    "name": "PLUS 고배당주",
-   "price": 21070,
-   "chg": -3.15,
+   "price": 20610,
+   "chg": -2.18,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "KRX:133690": {
    "name": "TIGER 미국나스닥100",
-   "price": 155500,
-   "chg": 0.7,
+   "price": 155285,
+   "chg": -0.14,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "KRX:396500": {
    "name": "TIGER 반도체TOP10",
-   "price": 24320,
-   "chg": -1.84,
+   "price": 25040,
+   "chg": 2.96,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "KRX:0177N0": {
    "name": "KODEX 삼성전자SK하이닉스채권혼합50",
-   "price": 11720,
-   "chg": -1.35,
+   "price": 11870,
+   "chg": 1.28,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "KRX:0183J0": {
    "name": "TIGER 미국우주테크",
-   "price": 5670,
-   "chg": 0.18,
+   "price": 5675,
+   "chg": 0.09,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "NASDAQ:GOOG": {
    "name": "알파벳 C",
-   "price": 258.92,
-   "chg": -1.57,
+   "price": 263.04,
+   "chg": -0.66,
    "cur": "USD",
    "date": "2026-12-15",
    "src": "yfinance"
@@ -102,278 +102,278 @@
   "KRX:453850": {
    "name": "ACE 미국30년국채액티브(H)",
    "price": 7180,
-   "chg": 0.49,
+   "chg": 0.0,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "NASDAQ:NVDA": {
    "name": "엔비디아",
-   "price": 119.22,
-   "chg": -3.56,
+   "price": 123.62,
+   "chg": -3.07,
    "cur": "USD",
    "date": "2026-12-15",
    "src": "yfinance"
   },
   "KRX:0167A0": {
    "name": "SOL AI반도체TOP2플러스",
-   "price": 11755,
-   "chg": -1.38,
+   "price": 12050,
+   "chg": 2.51,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "NASDAQ:AMD": {
    "name": "Advanced Micro Devices Inc",
-   "price": 415.79,
-   "chg": 1.78,
+   "price": 408.5,
+   "chg": -2.8,
    "cur": "USD",
    "date": "2026-12-15",
    "src": "yfinance"
   },
   "KRX:0041E0": {
    "name": "KODEX 미국S&P500엑티브",
-   "price": 13480,
-   "chg": 0.9,
+   "price": 13380,
+   "chg": -0.74,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "KRX:449170": {
    "name": "TIGER KOFR금리액티브(합성)",
-   "price": 110770,
-   "chg": 0.02,
+   "price": 110780,
+   "chg": 0.01,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "KRX:438080": {
    "name": "ACE S&P500미국채혼합50액티브",
-   "price": 13200,
-   "chg": 1.11,
+   "price": 13150,
+   "chg": -0.38,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "KRX:411060": {
    "name": "ACE KRX금현물",
-   "price": 22295,
-   "chg": 1.07,
+   "price": 22325,
+   "chg": 0.13,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "KRX:0204D0": {
    "name": "KODEX 현대차로보틱스맬류체인TOP3플러스",
-   "price": 5050,
-   "chg": -0.49,
+   "price": 4985,
+   "chg": -1.29,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "KRX:360750": {
    "name": "TIGER 미국S&P500",
-   "price": 23460,
-   "chg": 0.69,
+   "price": 23220,
+   "chg": -1.02,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "NYSE:BWXT": {
    "name": "BWX 테크놀로지스",
-   "price": 126.27,
-   "chg": -1.34,
+   "price": 127.99,
+   "chg": 1.7,
    "cur": "USD",
    "date": "2026-12-15",
    "src": "yfinance"
   },
   "NASDAQ:MRVL": {
    "name": "마벨 테크놀로지 그룹",
-   "price": 149.16,
-   "chg": 1.12,
+   "price": 147.51,
+   "chg": -0.91,
    "cur": "USD",
    "date": "2026-12-15",
    "src": "yfinance"
   },
   "NYSE:FCX": {
    "name": "프리포트 맥모란",
-   "price": 47.79,
-   "chg": -2.03,
+   "price": 48.78,
+   "chg": -4.43,
    "cur": "USD",
    "date": "2026-12-15",
    "src": "yfinance"
   },
   "NYSE:LHX": {
    "name": "L3 해리스 테크놀로지스",
-   "price": 262.19,
-   "chg": -1.46,
+   "price": 266.07,
+   "chg": 0.07,
    "cur": "USD",
    "date": "2026-12-15",
    "src": "yfinance"
   },
   "NYSE:GLW": {
    "name": "코닝",
-   "price": 99.16,
-   "chg": -1.09,
+   "price": 100.25,
+   "chg": -1.6,
    "cur": "USD",
    "date": "2026-12-15",
    "src": "yfinance"
   },
   "KOSDAQ:376270": {
    "name": "HEM파마",
-   "price": 25850,
-   "chg": -0.19,
+   "price": 25300,
+   "chg": -2.13,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "KRX:292150": {
    "name": "TIGER 코리아Top 10",
-   "price": 25975,
-   "chg": -2.88,
+   "price": 26230,
+   "chg": 0.98,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "NYSE:CCJ": {
    "name": "카메코",
-   "price": 63.81,
-   "chg": 0.38,
+   "price": 63.57,
+   "chg": 0.06,
    "cur": "USD",
    "date": "2026-12-15",
    "src": "yfinance"
   },
   "KRX:471230": {
    "name": "KODEX 국고채10년액티브",
-   "price": 107250,
-   "chg": 0.28,
+   "price": 107445,
+   "chg": 0.18,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "NASDAQ:AVGO": {
    "name": "브로드컴",
-   "price": 349.95,
-   "chg": 0.53,
+   "price": 348.12,
+   "chg": -0.76,
    "cur": "USD",
    "date": "2026-12-15",
    "src": "yfinance"
   },
   "NASDAQ:RMBS": {
    "name": "램버스",
-   "price": 81.81,
-   "chg": 2.07,
+   "price": 80.15,
+   "chg": -3.1,
    "cur": "USD",
    "date": "2026-12-15",
    "src": "yfinance"
   },
   "KRX:005930": {
    "name": "삼성전자",
-   "price": 172000,
-   "chg": -1.83,
+   "price": 174000,
+   "chg": 1.16,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "KRX:0138Y0": {
    "name": "PLUS 금채권혼합",
-   "price": 8990,
+   "price": 9025,
    "chg": 0.39,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "KRX:352540": {
    "name": "KODEX 일본부동산리츠(H)",
-   "price": 10625,
-   "chg": 1.0,
+   "price": 10580,
+   "chg": -0.42,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "KRX:487240": {
    "name": "KODEX AI 전력핵심설비",
-   "price": 26160,
-   "chg": 0.23,
+   "price": 26615,
+   "chg": 1.74,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "KRX:446720": {
    "name": "SOL 미국배당다운존스",
-   "price": 13225,
-   "chg": 0.57,
+   "price": 12990,
+   "chg": -1.78,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "KRX:005380": {
    "name": "현대차",
-   "price": 268500,
-   "chg": -0.92,
+   "price": 265000,
+   "chg": -1.3,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "NASDAQ:ALAB": {
    "name": "아스테스 랩스",
-   "price": 187.8,
-   "chg": 1.88,
+   "price": 184.34,
+   "chg": -1.46,
    "cur": "USD",
    "date": "2026-12-15",
    "src": "yfinance"
   },
   "NYSE:VRT": {
    "name": "버티브 홀딩스",
-   "price": 168.22,
-   "chg": -1.38,
+   "price": 170.58,
+   "chg": -0.99,
    "cur": "USD",
    "date": "2026-12-15",
    "src": "yfinance"
   },
   "NYSE:IONQ": {
    "name": "아이온큐",
-   "price": 29.76,
-   "chg": 4.79,
+   "price": 28.4,
+   "chg": -2.07,
    "cur": "USD",
    "date": "2026-12-15",
    "src": "yfinance"
   },
   "NASDAQ:PLUG": {
    "name": "플러그 파워",
-   "price": 1.01,
-   "chg": -2.88,
+   "price": 1.04,
+   "chg": -2.8,
    "cur": "USD",
    "date": "2026-12-15",
    "src": "yfinance"
   },
   "KRX:455030": {
    "name": "KODEX 미국달러SOFR금리액티브(합성)",
-   "price": 11490,
-   "chg": 1.32,
+   "price": 11555,
+   "chg": 0.57,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "KRX:439870": {
    "name": "KODEX 국고채30년액티브",
-   "price": 97795,
-   "chg": 0.08,
+   "price": 97435,
+   "chg": -0.37,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "KRX:195980": {
    "name": "PLUS 신흥국MSCI(합성H)",
-   "price": 12655,
-   "chg": -1.79,
+   "price": 12750,
+   "chg": 0.75,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "NYSE:SGOV": {
    "name": "ISHARES 0-3TREASURY BOND",
-   "price": 100.57,
+   "price": 100.56,
    "chg": 0.01,
    "cur": "USD",
    "date": "2026-12-15",
@@ -381,8 +381,8 @@
   },
   "NASDAQ:AUR": {
    "name": "오로라 이노베이션",
-   "price": 3.32,
-   "chg": -4.32,
+   "price": 3.47,
+   "chg": 1.46,
    "cur": "USD",
    "date": "2026-12-15",
    "src": "yfinance"
@@ -390,46 +390,57 @@
   "KRX:329200": {
    "name": "TIGER 리츠부동산인프라",
    "price": 3650,
-   "chg": -0.54,
+   "chg": 0.0,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   },
   "NASDAQ:RGTI": {
    "name": "리케티 컴퓨팅",
-   "price": 10.69,
-   "chg": 7.11,
+   "price": 9.98,
+   "chg": -2.82,
    "cur": "USD",
    "date": "2026-12-15",
    "src": "yfinance"
   },
   "NYSE:SMR": {
    "name": "뉴스케일 파워",
-   "price": 2.72,
-   "chg": -2.16,
+   "price": 2.78,
+   "chg": 1.46,
    "cur": "USD",
    "date": "2026-12-15",
    "src": "yfinance"
   },
   "NASDAQ:QS": {
    "name": "퀀텀스케이프",
-   "price": 2.6,
-   "chg": -3.35,
+   "price": 2.69,
+   "chg": -1.47,
    "cur": "USD",
    "date": "2026-12-15",
    "src": "yfinance"
   },
   "KRX:0273T0": {
    "name": "TIGER 미국3개지수액티브",
-   "price": 9795,
-   "chg": 0.62,
+   "price": 9720,
+   "chg": -0.77,
    "cur": "KRW",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "src": "pykrx"
   }
  },
  "news": {
   "kr": [
+   {
+    "title": "ETF 투자 키워드 'S.H.E.E.P' 뭐길래 - 스마트투데이",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqbUhGTHN2b3RTaVkwS2wwZmFoeUo5dkxZaGVwR28zUjVtdDRGZ25IVnFaUklPc1ozZUJqZXI2bTJFY2hZVS1zY1FRbVRxTEdTeDJvNVppaHRDZWFoOWhv?oc=5",
+    "source": "스마트투데이",
+    "at": "2026-12-16T10:37:00+09:00",
+    "via": "google-rss",
+    "stock": "PLUS 고배당주",
+    "code": "KRX:161510",
+    "today": true
+   },
    {
     "title": "“국장은 안됩니다” 증권사 속내였나…미국 ETF 줄줄이 출시 - 매일경제",
     "summary": "",
@@ -442,41 +453,30 @@
     "today": true
    },
    {
-    "title": "미국 S&P500 ETF 순매수 1위…주가 하락에 자금 유입 - 재경일보",
+    "title": "하반기 ETF 수익률 희비⋯원유·화장품 웃고 AI 반도체 울고 - 이투데이",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BcTRoeFVBTWU4LXBjSHUtbHF5U3RTVTFLM0ZVU2lVUmRyM24zMUFiY3plQTgxUVJLQkZ3ZTByWlJtRUxDekMxZjhOYw?oc=5",
-    "source": "재경일보",
-    "at": "2026-12-16T08:22:00+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6a3pnSVJacjFzNHlXb2xPQm94bjFubkhIRHVEcDZkRVdqODhNdGV4cld5U0tJUWZydldVY0FxV1FEU2cwNHcyV3RLZVktTTE1RlMtOQ?oc=5",
+    "source": "이투데이",
+    "at": "2026-12-16T17:01:00+09:00",
     "via": "google-rss",
-    "stock": "KODEX 삼성전자SK하이닉스채권혼합50",
-    "code": "KRX:0177N0",
-    "today": true
-   },
-   {
-    "title": "개인 순매수 1위 S&P500…국내 급락에 美 ETF로 - 재경일보",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WZ0xsdm5sMFBnaGZmLTcwWG0xWDBWa1Q1b2stZFd4aDZJYXh0SDBQazFheFh2S3lBWXlVaGYzekJfUVdCcU5xLTFYWQ?oc=5",
-    "source": "재경일보",
-    "at": "2026-12-16T08:22:00+09:00",
-    "via": "google-rss",
-    "stock": "KODEX 미국S&P500엑티브",
-    "code": "KRX:0041E0",
+    "stock": "TIGER 반도체TOP10",
+    "code": "KRX:396500",
     "today": true
    }
   ],
   "us": [
    {
-    "title": "Stocks fall with energy shares, US Treasury yields dip",
-    "summary": "By Caroline Valetkevitch and Johann M Cherian Dec 15 (Reuters) - Major stock indexes fell on Tuesday as energy shares dropped with oil prices, while US Treasury yields dipped as the selloff in stocks",
-    "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html",
-    "source": "Reuters",
-    "at": "2026-12-16T08:45:19+09:00",
+    "title": "Caught Out By TeraWulf's Fall? Here's What Bears Saw",
+    "summary": "If you backed the AI data center story at TeraWulf off the Google partnership, Fluidstack contract and Cayuga lease pitch back in December 2025, the result has been painful. For TeraWulf shareholders, the loss over the past year was 29.1%, including dividends. If that decision point were today, how would you judge the original case that assumed rapid revenue growth, a swing to strong margins and a modest future P/E on 2028 earnings? The useful thing about a Narrative is that the reasoning is...",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/caught-terawulfs-fall-heres-bears-061041751.html",
+    "source": "Simply Wall St.",
+    "at": "2026-12-16T15:10:41+09:00",
     "via": "yfinance",
     "stock": "알파벳 C",
     "code": "NASDAQ:GOOG",
     "today": true,
-    "title_ko": "Stocks fall with energy shares, US Treasury yields dip",
-    "summary_ko": "By Caroline Valetkevitch and Johann M Cherian Dec 15 (Reuters) - Major stock indexes fell on Tuesday as energy shares dropped with oil prices, while US Treasury yields dipped as the selloff in stocks"
+    "title_ko": "Caught Out By TeraWulf's Fall? Here's What Bears Saw",
+    "summary_ko": "If you backed the AI data center story at TeraWulf off the Google partnership, Fluidstack contract and Cayuga lease pitch back in December 2025, the result has been painful. For TeraWulf shareholders, the loss over the past year was 29.1%, including dividends. If that decision point were today, how would you judge the original case that assumed rapid revenue growth, a swing to strong margins and a modest future P/E on 2028 earnings? The useful thing about a Narrative is that the reasoning is..."
    },
    {
     "title": "Nvidia stock hits lowest level since May 2025",
@@ -492,26 +492,25 @@
     "summary_ko": "Yahoo Finance's Deirdre Bosa reports that Nvidia (NVDA) is reportedly behind the $15.7 billion in vendor financing disclosed by Oracle (ORCL) in its latest earnings, while its stock hits its lowest close since May 2025 and slips to fourth in market cap."
    },
    {
-    "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
-    "summary": "Nvidia shares extended their recent decline Tuesday as fresh uncertainty surrounding China chip exports and intensifying competition raised new questions about the AI giant's growth outlook.",
-    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/",
-    "source": "Motley Fool",
-    "at": "2026-12-16T07:11:35+09:00",
+    "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
+    "summary": "Micron made BofA’s top five alongside Marvell, Coherent and Synopsys despite a price target cut ahead of Thursday’s earnings.",
+    "link": "https://stocktwits.com/news-articles/markets/equity/nvda-avgo-mu-amd-china-trump-chip-exports-nvidia-misses-bofa-top-5-2027/cNdGbpxRaRp",
+    "source": "Stocktwits",
+    "at": "2026-12-16T16:44:36+09:00",
     "via": "yfinance",
     "stock": "Advanced Micro Devices Inc",
     "code": "NASDAQ:AMD",
     "today": true,
-    "title_ko": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
-    "summary_ko": "Nvidia shares extended their recent decline Tuesday as fresh uncertainty surrounding China chip exports and intensifying competition raised new questions about the AI giant's growth outlook."
+    "title_ko": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
+    "summary_ko": "Micron made BofA’s top five alongside Marvell, Coherent and Synopsys despite a price target cut ahead of Thursday’s earnings."
    }
   ]
  },
  "briefing": {
-  "text": "12월 16일 브리핑 · 보유 53종목 중 상승 30, 하락 23\n## 시세\n- 상승: 리케티 컴퓨팅 +7.1%, 아이온큐 +4.8%, 램버스 +2.1%\n- 하락: 오로라 이노베이션 -4.3%, 엔비디아 -3.6%, 퀀텀스케이프 -3.4%\n## 국내 뉴스\n- [TIGER 미국나스닥100] “국장은 안됩니다” 증권사 속내였나…미국 ETF 줄줄이 출시 - 매일경제\n- [KODEX 삼성전자SK하이닉스채권혼합50] 미국 S&P500 ETF 순매수 1위…주가 하락에 자금 유입 - 재경일보\n- [KODEX 미국S&P500엑티브] 개인 순매수 1위 S&P500…국내 급락에 美 ETF로 - 재경일보\n## 해외 뉴스\n- [알파벳 C] Stocks fall with energy shares, US Treasury yields dip — By Caroline Valetkevitch and Johann M Cherian Dec 15 (Reuters) - Major stock indexes fell \n- [엔비디아] Nvidia stock hits lowest level since May 2025 — Yahoo Finance's Deirdre Bosa reports that Nvidia (NVDA) is reportedly behind the $15.7 bil\n- [Advanced Micro Devices Inc] Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off — Nvidia shares extended their recent decline Tuesday as fresh uncertainty surrounding China\n투자 판단은 본인 몫입니다.",
+  "text": "12월 16일 브리핑 · 보유 53종목 중 상승 24, 하락 27\n## 시세\n- 상승: TIGER 반도체TOP10 +3.0%, SOL AI반도체TOP2플러스 +2.5%, KODEX AI 전력핵심설비 +1.7%\n- 하락: 프리포트 맥모란 -4.4%, 램버스 -3.1%, 엔비디아 -3.1%\n## 국내 뉴스\n- [PLUS 고배당주] ETF 투자 키워드 'S.H.E.E.P' 뭐길래 - 스마트투데이\n- [TIGER 미국나스닥100] “국장은 안됩니다” 증권사 속내였나…미국 ETF 줄줄이 출시 - 매일경제\n- [TIGER 반도체TOP10] 하반기 ETF 수익률 희비⋯원유·화장품 웃고 AI 반도체 울고 - 이투데이\n## 해외 뉴스\n- [알파벳 C] Caught Out By TeraWulf's Fall? Here's What Bears Saw — If you backed the AI data center story at TeraWulf off the Google partnership, Fluidstack \n- [엔비디아] Nvidia stock hits lowest level since May 2025 — Yahoo Finance's Deirdre Bosa reports that Nvidia (NVDA) is reportedly behind the $15.7 bil\n- [Advanced Micro Devices Inc] NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027 — Micron made BofA’s top five alongside Marvell, Coherent and Synopsys despite a price targe\n투자 판단은 본인 몫입니다.",
   "by": "template"
  },
  "log": [
-  "구글 뉴스 RSS 실패(SOL 미국배당다운존스): not well-formed (invalid token): line 1, column 252",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function"
  ]
