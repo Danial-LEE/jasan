@@ -1,14 +1,14 @@
 {
- "at": "2026-12-17T17:27:14+09:00",
- "date": "2026-12-17",
+ "at": "2026-12-18T08:15:38+09:00",
+ "date": "2026-12-18",
  "count": 53,
  "prices": {
   "NASDAQ:QQQM": {
    "name": "INVESCO NASDAQ 100",
-   "price": 263.01,
-   "chg": 1.96,
+   "price": 274.84,
+   "chg": 4.5,
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "yfinance"
   },
   "KRX:442570": {
@@ -93,10 +93,10 @@
   },
   "NASDAQ:GOOG": {
    "name": "알파벳 C",
-   "price": 261.96,
-   "chg": 1.17,
+   "price": 275.29,
+   "chg": 5.09,
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "yfinance"
   },
   "KRX:453850": {
@@ -109,10 +109,10 @@
   },
   "NASDAQ:NVDA": {
    "name": "엔비디아",
-   "price": 123.28,
-   "chg": 3.41,
+   "price": 137.77,
+   "chg": 11.75,
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "yfinance"
   },
   "KRX:0167A0": {
@@ -125,10 +125,10 @@
   },
   "NASDAQ:AMD": {
    "name": "Advanced Micro Devices Inc",
-   "price": 454.45,
-   "chg": 9.3,
+   "price": 507.18,
+   "chg": 11.6,
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "yfinance"
   },
   "KRX:0041E0": {
@@ -181,48 +181,48 @@
   },
   "NYSE:BWXT": {
    "name": "BWX 테크놀로지스",
-   "price": 128.6,
-   "chg": 1.85,
+   "price": 133.09,
+   "chg": 3.49,
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "yfinance"
   },
   "NASDAQ:MRVL": {
    "name": "마벨 테크놀로지 그룹",
-   "price": 159.15,
-   "chg": 6.7,
+   "price": 176.68,
+   "chg": 11.02,
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "yfinance"
   },
   "NYSE:FCX": {
    "name": "프리포트 맥모란",
-   "price": 48.11,
-   "chg": 0.67,
+   "price": 50.49,
+   "chg": 4.95,
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "yfinance"
   },
   "NYSE:LHX": {
    "name": "L3 해리스 테크놀로지스",
-   "price": 256.42,
-   "chg": -2.2,
+   "price": 257.97,
+   "chg": 0.6,
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "yfinance"
   },
   "NYSE:GLW": {
    "name": "코닝",
-   "price": 105.59,
-   "chg": 6.48,
+   "price": 111.99,
+   "chg": 6.06,
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "yfinance"
   },
   "KOSDAQ:376270": {
    "name": "HEM파마",
-   "price": 24750,
-   "chg": -1.59,
+   "price": 24800,
+   "chg": -1.39,
    "cur": "KRW",
    "date": "2026-12-17",
    "src": "pykrx"
@@ -237,10 +237,10 @@
   },
   "NYSE:CCJ": {
    "name": "카메코",
-   "price": 64.29,
-   "chg": 0.75,
+   "price": 67.82,
+   "chg": 5.49,
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "yfinance"
   },
   "KRX:471230": {
@@ -253,24 +253,24 @@
   },
   "NASDAQ:AVGO": {
    "name": "브로드컴",
-   "price": 360.68,
-   "chg": 3.07,
+   "price": 389.05,
+   "chg": 7.87,
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "yfinance"
   },
   "NASDAQ:RMBS": {
    "name": "램버스",
-   "price": 87.92,
-   "chg": 7.47,
+   "price": 95.55,
+   "chg": 8.68,
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "yfinance"
   },
   "KRX:005930": {
    "name": "삼성전자",
-   "price": 179200,
-   "chg": 2.52,
+   "price": 180800,
+   "chg": 3.43,
    "cur": "KRW",
    "date": "2026-12-17",
    "src": "pykrx"
@@ -309,42 +309,42 @@
   },
   "KRX:005380": {
    "name": "현대차",
-   "price": 265000,
-   "chg": -0.19,
+   "price": 266500,
+   "chg": 0.38,
    "cur": "KRW",
    "date": "2026-12-17",
    "src": "pykrx"
   },
   "NASDAQ:ALAB": {
    "name": "아스테스 랩스",
-   "price": 207.41,
-   "chg": 10.44,
+   "price": 237.81,
+   "chg": 14.66,
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "yfinance"
   },
   "NYSE:VRT": {
    "name": "버티브 홀딩스",
-   "price": 181.13,
-   "chg": 7.67,
+   "price": 190.33,
+   "chg": 5.08,
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "yfinance"
   },
   "NYSE:IONQ": {
    "name": "아이온큐",
-   "price": 29.97,
-   "chg": 0.71,
+   "price": 33.05,
+   "chg": 10.28,
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "yfinance"
   },
   "NASDAQ:PLUG": {
    "name": "플러그 파워",
-   "price": 1.0,
-   "chg": -0.99,
+   "price": 1.07,
+   "chg": 7.0,
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "yfinance"
   },
   "KRX:455030": {
@@ -374,17 +374,17 @@
   "NYSE:SGOV": {
    "name": "ISHARES 0-3TREASURY BOND",
    "price": 100.58,
-   "chg": 0.01,
+   "chg": 0.0,
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "yfinance"
   },
   "NASDAQ:AUR": {
    "name": "오로라 이노베이션",
-   "price": 3.15,
-   "chg": -5.12,
+   "price": 3.37,
+   "chg": 6.98,
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "yfinance"
   },
   "KRX:329200": {
@@ -397,26 +397,26 @@
   },
   "NASDAQ:RGTI": {
    "name": "리케티 컴퓨팅",
-   "price": 10.42,
-   "chg": -2.53,
+   "price": 11.25,
+   "chg": 7.97,
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "yfinance"
   },
   "NYSE:SMR": {
    "name": "뉴스케일 파워",
-   "price": 2.65,
-   "chg": -2.57,
+   "price": 2.68,
+   "chg": 1.13,
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "yfinance"
   },
   "NASDAQ:QS": {
    "name": "퀀텀스케이프",
-   "price": 2.58,
-   "chg": -0.77,
+   "price": 2.66,
+   "chg": 3.1,
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "yfinance"
   },
   "KRX:0273T0": {
@@ -431,83 +431,83 @@
  "news": {
   "kr": [
    {
-    "title": "30% 빠진 금값, 반등 노린다면…금 ETF 선택법은 - MTN 머니투데이방송",
+    "title": "KB금융지주, KB자산운용 대표이사 후보로 이현경 미래에셋자산운용 부사장 추천 - 데일리팝",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rTUN5UDRXV3FHbEFWSGZCZWRJWFdlMGltdk5FYndkcnV2eGdlUERUOTNGNDk1cUVDV29Ma1dvcUFEaFJQUWN3Ry1KckZ2RnB6WXhWaTFiNWp0YWdiN3Vv?oc=5",
-    "source": "MTN 머니투데이방송",
-    "at": "2026-12-17T06:00:30+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xRGhuTlhaUkY3YzFoaVZkQnRTLVZqX1Rpc2RCdHJlbVY1Q2VwUW9FdEhiaHN4NC1zUFVfWE94S29TUlRnSUtVVmFOa1hzLVBreU5QbnNiRVdwVEZsYmNBYjVmeEhzbmlE?oc=5",
+    "source": "데일리팝",
+    "at": "2026-12-18T08:07:00+09:00",
     "via": "google-rss",
-    "stock": "TIGER KRX금현물",
-    "code": "KRX:0072R0",
+    "stock": "RISE TDF2050액티브 적격",
+    "code": "KRX:442570",
     "today": true
    },
    {
-    "title": "[ETF 시황] 美 반도체 ETF 수익률 상위권 독식…최고 11.58% 상승 - 뉴스핌",
+    "title": "ETF도 조정장 못 피했다…달라진 개미들 ‘투자 지도’ - 데일리안",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HRmFKM2FUakZoQ0RTSzdyNTNRdl9FOExFWUJ3UUR6ejlIR2FEZ0c2QWEzV2FlWEl1RFcySUM1ODdJT3dlSDZZcWE2VnRxNWhod2VzTzJ3cEg5bXVG?oc=5",
-    "source": "뉴스핌",
-    "at": "2026-12-17T16:11:00+09:00",
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQcy1nMVVCc3dPa2dJRXhxNmszQ2I4cnZkV0xZcEJOY2I4ZTZ0NHNfQWtaczZqSFljU01yX1c2Tzc1bmROaFFtN1ZndF96LTZzaWNQTHFaQmR3OV9ZbXFYaFhjUUhxdG9xa0hKN0hXZmNCX19odzlUalcwRmM0YkpOenItNTdnNlpjWjRTQTliUnREUU9xZnhLbk16SkxIaDg4YnBnenJZZlRoSm95VFdRaWdHNDVwck9MaDZQQTdMQVZUam5lZmpFVzMwNVI3a1pDcDZUVmcwM3hSclVsZXBMeTY5X1dVRXBjZmZsZEsyOFdYVkFRa0ZQTC1CZEFBR2FMTjZN?oc=5",
+    "source": "데일리안",
+    "at": "2026-12-18T07:00:00+09:00",
     "via": "google-rss",
-    "stock": "KODEX CD금리액티브(합성)",
-    "code": "KRX:459580",
+    "stock": "TIGER 미국나스닥100",
+    "code": "KRX:133690",
     "today": true
    },
    {
-    "title": "메리츠·하나증권, 합성 ETF 위험노출액 6.2조…전체 절반 - 신아일보",
+    "title": "수억원 ‘예금’ 신고한 공직자…뜯어보니 삼전·닉스 담은 ETF - 매일경제",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pMGx0R1dJTElVZjY2bV9VVUhEZ3o0Rmh2NzUyRjlKTmMtTXZJcWtudjg5dXVVNi1pdDMzREZIbTNnMnEtWHA2ajcxb3c0OTFFVUJndHdCVURsRnBUdklUSFlCNFAxWHZZY2lrbVlRdzc?oc=5",
-    "source": "신아일보",
-    "at": "2026-12-17T05:00:00+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrZXYyVzY4VDFJS0FIMGhqTFY3YU9mbTdXWmZ0RWEwWkNHSFpOWUlFNEpIX2FNQjZhN2dPdUoxUXpJTkgyRnZzSVdxWlhBMVVXU2c?oc=5",
+    "source": "매일경제",
+    "at": "2026-12-18T06:16:12+09:00",
     "via": "google-rss",
-    "stock": "TIGER 미국달러SOFR금리액티브(합성)",
-    "code": "KRX:456610",
+    "stock": "KODEX 삼성전자SK하이닉스채권혼합50",
+    "code": "KRX:0177N0",
     "today": true
    }
   ],
   "us": [
    {
-    "title": "Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns",
-    "summary": "(Updates with Anthropic's response in the seventh paragraph.) Alphabet (GOOG, GOOGL), Meta Platfo",
-    "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-spacex-anthropic-among-ai-081936961.html",
-    "source": "MT Newswires",
-    "at": "2026-12-17T17:19:36+09:00",
+    "title": "CoreWeave Joined QQQ At $118 In June. The Fund Must Sell It Around $47 On Friday",
+    "summary": "Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
+    "link": "https://www.trefis.com/stock/qqq/articles/635630/coreweave-joined-qqq-at-118-in-june-friday-the-fund-must-sell-near-47/2026-12-17",
+    "source": "Trefis",
+    "at": "2026-12-18T00:18:49+09:00",
+    "via": "yfinance",
+    "stock": "INVESCO NASDAQ 100",
+    "code": "NASDAQ:QQQM",
+    "today": true,
+    "title_ko": "CoreWeave Joined QQQ At $118 In June. The Fund Must Sell It Around $47 On Friday",
+    "summary_ko": "Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming."
+   },
+   {
+    "title": "FTC, DOJ tighten antitrust oversight on reverse acquihire transactions",
+    "summary": "Investing.com -- The Federal Trade Commission and the U.S. Department of Justice issued a joint policy statement on Thursday requiring companies to submit certain \"reverse acquihire\" deals for mandatory federal antitrust review. The guidance closes a regulatory loophole that major technology firms, including Amazon.com Inc., Alphabet Inc.’s Google, Meta Platforms Inc., and Microsoft Corp., have increasingly utilized to absorb startup talent and artificial intelligence technology without triggeri",
+    "link": "https://finance.yahoo.com/technology/ai/articles/ftc-doj-tighten-antitrust-oversight-225350075.html",
+    "source": "Investing.com",
+    "at": "2026-12-18T07:53:50+09:00",
     "via": "yfinance",
     "stock": "알파벳 C",
     "code": "NASDAQ:GOOG",
     "today": true,
-    "title_ko": "Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns",
-    "summary_ko": "(Updates with Anthropic's response in the seventh paragraph.) Alphabet (GOOG, GOOGL), Meta Platfo"
+    "title_ko": "FTC, DOJ tighten antitrust oversight on reverse acquihire transactions",
+    "summary_ko": "Investing.com -- The Federal Trade Commission and the U.S. Department of Justice issued a joint policy statement on Thursday requiring companies to submit certain \"reverse acquihire\" deals for mandatory federal antitrust review. The guidance closes a regulatory loophole that major technology firms, including Amazon.com Inc., Alphabet Inc.’s Google, Meta Platforms Inc., and Microsoft Corp., have increasingly utilized to absorb startup talent and artificial intelligence technology without triggeri"
    },
    {
-    "title": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
-    "summary": "A bone toss to the bulls: Nvidia stock has been cut in half seven times before and came back to reach an all-time high.",
-    "link": "https://finance.yahoo.com/markets/stocks/article/history-favors-nvidia-bulls-the-stocks-past-50-drops-all-ended-in-recovery-232154950.html",
-    "source": "Yahoo Finance",
-    "at": "2026-12-17T08:21:54+09:00",
+    "title": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
+    "summary": "Jeetu Patel, Cisco (CSCO) President and Chief Product Officer, joins Yahoo Finance's Deirdre Bosa to break down Nvidia's (NVDA) new revenue-sharing model, arguing it is a smart way to ease data center financing worries and avoid depressing compute prices.",
+    "link": "https://finance.yahoo.com/video/ciscos-jeetu-patel-explains-nvidias-plan-to-rent-chips-abroad-221008350.html",
+    "source": "Yahoo Finance Video",
+    "at": "2026-12-18T07:10:08+09:00",
     "via": "yfinance",
     "stock": "엔비디아",
     "code": "NASDAQ:NVDA",
     "today": true,
-    "title_ko": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
-    "summary_ko": "A bone toss to the bulls: Nvidia stock has been cut in half seven times before and came back to reach an all-time high."
-   },
-   {
-    "title": "Cerebras (CBRS) Shares Take Off 17% as Analyst Goes Bullish",
-    "summary": "Cerebras Systems Inc. (NASDAQ:CBRS) is one of the 10 Stocks Racking Up Double-Digit Gains. Cerebras Systems rallied for a second day on Wednesday, jumping 17.11 percent to close at $127.61 apiece, as investor sentiment was boosted by an investment firm’s bullish coverage for the stock. In a market note, Susquehanna initiated a price target of […]",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/cerebras-cbrs-shares-off-17-042529789.html",
-    "source": "Insider Monkey",
-    "at": "2026-12-17T13:25:29+09:00",
-    "via": "yfinance",
-    "stock": "Advanced Micro Devices Inc",
-    "code": "NASDAQ:AMD",
-    "today": true,
-    "title_ko": "Cerebras (CBRS) Shares Take Off 17% as Analyst Goes Bullish",
-    "summary_ko": "Cerebras Systems Inc. (NASDAQ:CBRS) is one of the 10 Stocks Racking Up Double-Digit Gains. Cerebras Systems rallied for a second day on Wednesday, jumping 17.11 percent to close at $127.61 apiece, as investor sentiment was boosted by an investment firm’s bullish coverage for the stock. In a market note, Susquehanna initiated a price target of […]"
+    "title_ko": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
+    "summary_ko": "Jeetu Patel, Cisco (CSCO) President and Chief Product Officer, joins Yahoo Finance's Deirdre Bosa to break down Nvidia's (NVDA) new revenue-sharing model, arguing it is a smart way to ease data center financing worries and avoid depressing compute prices."
    }
   ]
  },
  "briefing": {
-  "text": "12월 17일 브리핑 · 보유 53종목 중 상승 34, 하락 19\n## 시세\n- 상승: 아스테스 랩스 +10.4%, Advanced Micro Devices Inc +9.3%, 버티브 홀딩스 +7.7%\n- 하락: 오로라 이노베이션 -5.1%, 뉴스케일 파워 -2.6%, 리케티 컴퓨팅 -2.5%\n## 국내 뉴스\n- [TIGER KRX금현물] 30% 빠진 금값, 반등 노린다면…금 ETF 선택법은 - MTN 머니투데이방송\n- [KODEX CD금리액티브(합성)] [ETF 시황] 美 반도체 ETF 수익률 상위권 독식…최고 11.58% 상승 - 뉴스핌\n- [TIGER 미국달러SOFR금리액티브(합성)] 메리츠·하나증권, 합성 ETF 위험노출액 6.2조…전체 절반 - 신아일보\n## 해외 뉴스\n- [알파벳 C] Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns — (Updates with Anthropic's response in the seventh paragraph.) Alphabet (GOOG, GOOGL), Meta\n- [엔비디아] History favors Nvidia bulls: The stock's past 50% drops all ended in recovery — A bone toss to the bulls: Nvidia stock has been cut in half seven times before and came ba\n- [Advanced Micro Devices Inc] Cerebras (CBRS) Shares Take Off 17% as Analyst Goes Bullish — Cerebras Systems Inc.\n투자 판단은 본인 몫입니다.",
+  "text": "12월 18일 브리핑 · 보유 53종목 중 상승 40, 하락 12\n## 시세\n- 상승: 아스테스 랩스 +14.7%, 엔비디아 +11.8%, Advanced Micro Devices Inc +11.6%\n- 하락: ACE 미국30년국채액티브(H) -1.5%, TIGER 미국우주테크 -1.5%, HEM파마 -1.4%\n## 국내 뉴스\n- [RISE TDF2050액티브 적격] KB금융지주, KB자산운용 대표이사 후보로 이현경 미래에셋자산운용 부사장 추천 - 데일리팝\n- [TIGER 미국나스닥100] ETF도 조정장 못 피했다…달라진 개미들 ‘투자 지도’ - 데일리안\n- [KODEX 삼성전자SK하이닉스채권혼합50] 수억원 ‘예금’ 신고한 공직자…뜯어보니 삼전·닉스 담은 ETF - 매일경제\n## 해외 뉴스\n- [INVESCO NASDAQ 100] CoreWeave Joined QQQ At $118 In June. The Fund Must Sell It Around $47 On Friday — Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.\n- [알파벳 C] FTC, DOJ tighten antitrust oversight on reverse acquihire transactions — Investing.com -- The Federal Trade Commission and the U.S.\n- [엔비디아] Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad — Jeetu Patel, Cisco (CSCO) President and Chief Product Officer, joins Yahoo Finance's Deird\n투자 판단은 본인 몫입니다.",
   "by": "template"
  },
  "log": [
