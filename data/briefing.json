@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T08:16:42+09:00",
+ "at": "2026-12-17T17:27:14+09:00",
  "date": "2026-12-17",
  "count": 53,
  "prices": {
@@ -13,82 +13,82 @@
   },
   "KRX:442570": {
    "name": "RISE TDF2050액티브 적격",
-   "price": 15695,
-   "chg": 0.19,
+   "price": 15820,
+   "chg": 0.8,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "KRX:0072R0": {
    "name": "TIGER KRX금현물",
-   "price": 10675,
-   "chg": 0.23,
+   "price": 10640,
+   "chg": -0.33,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "KRX:426030": {
    "name": "TIME 미국나스닥100액브",
-   "price": 34675,
-   "chg": 0.99,
+   "price": 35670,
+   "chg": 2.87,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "KRX:459580": {
    "name": "KODEX CD금리액티브(합성)",
-   "price": 1074715,
-   "chg": 0.01,
+   "price": 1075030,
+   "chg": 0.03,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "KRX:456610": {
    "name": "TIGER 미국달러SOFR금리액티브(합성)",
-   "price": 59275,
-   "chg": 0.66,
+   "price": 59090,
+   "chg": -0.31,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "KRX:161510": {
    "name": "PLUS 고배당주",
-   "price": 20610,
-   "chg": -2.18,
+   "price": 20760,
+   "chg": 0.73,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "KRX:133690": {
    "name": "TIGER 미국나스닥100",
-   "price": 155285,
-   "chg": -0.14,
+   "price": 158265,
+   "chg": 1.92,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "KRX:396500": {
    "name": "TIGER 반도체TOP10",
-   "price": 25040,
-   "chg": 2.96,
+   "price": 25870,
+   "chg": 3.31,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "KRX:0177N0": {
    "name": "KODEX 삼성전자SK하이닉스채권혼합50",
-   "price": 11870,
-   "chg": 1.28,
+   "price": 12030,
+   "chg": 1.35,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "KRX:0183J0": {
    "name": "TIGER 미국우주테크",
-   "price": 5675,
-   "chg": 0.09,
+   "price": 5590,
+   "chg": -1.5,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "NASDAQ:GOOG": {
@@ -101,10 +101,10 @@
   },
   "KRX:453850": {
    "name": "ACE 미국30년국채액티브(H)",
-   "price": 7180,
-   "chg": 0.0,
+   "price": 7070,
+   "chg": -1.53,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "NASDAQ:NVDA": {
@@ -117,10 +117,10 @@
   },
   "KRX:0167A0": {
    "name": "SOL AI반도체TOP2플러스",
-   "price": 12050,
-   "chg": 2.51,
+   "price": 12465,
+   "chg": 3.44,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "NASDAQ:AMD": {
@@ -133,50 +133,50 @@
   },
   "KRX:0041E0": {
    "name": "KODEX 미국S&P500엑티브",
-   "price": 13380,
-   "chg": -0.74,
+   "price": 13545,
+   "chg": 1.23,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "KRX:449170": {
    "name": "TIGER KOFR금리액티브(합성)",
-   "price": 110780,
-   "chg": 0.01,
+   "price": 110810,
+   "chg": 0.03,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "KRX:438080": {
    "name": "ACE S&P500미국채혼합50액티브",
-   "price": 13150,
-   "chg": -0.38,
+   "price": 13190,
+   "chg": 0.3,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "KRX:411060": {
    "name": "ACE KRX금현물",
-   "price": 22325,
-   "chg": 0.13,
+   "price": 22295,
+   "chg": -0.13,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "KRX:0204D0": {
    "name": "KODEX 현대차로보틱스맬류체인TOP3플러스",
-   "price": 4985,
-   "chg": -1.29,
+   "price": 4965,
+   "chg": -0.4,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "KRX:360750": {
    "name": "TIGER 미국S&P500",
-   "price": 23220,
-   "chg": -1.02,
+   "price": 23430,
+   "chg": 0.9,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "NYSE:BWXT": {
@@ -221,18 +221,18 @@
   },
   "KOSDAQ:376270": {
    "name": "HEM파마",
-   "price": 25150,
-   "chg": -2.71,
+   "price": 24750,
+   "chg": -1.59,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "KRX:292150": {
    "name": "TIGER 코리아Top 10",
-   "price": 26230,
-   "chg": 0.98,
+   "price": 26870,
+   "chg": 2.44,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "NYSE:CCJ": {
@@ -245,10 +245,10 @@
   },
   "KRX:471230": {
    "name": "KODEX 국고채10년액티브",
-   "price": 107445,
-   "chg": 0.18,
+   "price": 106840,
+   "chg": -0.56,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "NASDAQ:AVGO": {
@@ -269,50 +269,50 @@
   },
   "KRX:005930": {
    "name": "삼성전자",
-   "price": 174800,
-   "chg": 1.63,
+   "price": 179200,
+   "chg": 2.52,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "KRX:0138Y0": {
    "name": "PLUS 금채권혼합",
-   "price": 9025,
-   "chg": 0.39,
+   "price": 9015,
+   "chg": -0.11,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "KRX:352540": {
    "name": "KODEX 일본부동산리츠(H)",
-   "price": 10580,
-   "chg": -0.42,
+   "price": 10555,
+   "chg": -0.24,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "KRX:487240": {
    "name": "KODEX AI 전력핵심설비",
-   "price": 26615,
-   "chg": 1.74,
+   "price": 27430,
+   "chg": 3.06,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "KRX:446720": {
    "name": "SOL 미국배당다운존스",
-   "price": 12990,
-   "chg": -1.78,
+   "price": 13025,
+   "chg": 0.27,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "KRX:005380": {
    "name": "현대차",
-   "price": 265500,
-   "chg": -1.12,
+   "price": 265000,
+   "chg": -0.19,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "NASDAQ:ALAB": {
@@ -342,33 +342,33 @@
   "NASDAQ:PLUG": {
    "name": "플러그 파워",
    "price": 1.0,
-   "chg": -1.27,
+   "chg": -0.99,
    "cur": "USD",
    "date": "2026-12-16",
    "src": "yfinance"
   },
   "KRX:455030": {
    "name": "KODEX 미국달러SOFR금리액티브(합성)",
-   "price": 11555,
-   "chg": 0.57,
+   "price": 11545,
+   "chg": -0.09,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "KRX:439870": {
    "name": "KODEX 국고채30년액티브",
-   "price": 97435,
-   "chg": -0.37,
+   "price": 96440,
+   "chg": -1.02,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "KRX:195980": {
    "name": "PLUS 신흥국MSCI(합성H)",
-   "price": 12750,
-   "chg": 0.75,
+   "price": 12885,
+   "chg": 1.06,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "NYSE:SGOV": {
@@ -389,10 +389,10 @@
   },
   "KRX:329200": {
    "name": "TIGER 리츠부동산인프라",
-   "price": 3650,
-   "chg": 0.0,
+   "price": 3670,
+   "chg": 0.55,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   },
   "NASDAQ:RGTI": {
@@ -421,10 +421,10 @@
   },
   "KRX:0273T0": {
    "name": "TIGER 미국3개지수액티브",
-   "price": 9720,
-   "chg": -0.77,
+   "price": 9830,
+   "chg": 1.13,
    "cur": "KRW",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "src": "pykrx"
   }
  },
@@ -442,77 +442,75 @@
     "today": true
    },
    {
-    "title": "메리츠·하나증권, 합성 ETF 위험노출액 6.2조…전체 절반 - 신아일보",
+    "title": "[ETF 시황] 美 반도체 ETF 수익률 상위권 독식…최고 11.58% 상승 - 뉴스핌",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pMGx0R1dJTElVZjY2bV9VVUhEZ3o0Rmh2NzUyRjlKTmMtTXZJcWtudjg5dXVVNi1pdDMzREZIbTNnMnEtWHA2ajcxb3c0OTFFVUJndHdCVURsRnBUdklUSFlCNFAxWHZZY2lrbVlRdzc?oc=5",
-    "source": "신아일보",
-    "at": "2026-12-17T05:00:00+09:00",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HRmFKM2FUakZoQ0RTSzdyNTNRdl9FOExFWUJ3UUR6ejlIR2FEZ0c2QWEzV2FlWEl1RFcySUM1ODdJT3dlSDZZcWE2VnRxNWhod2VzTzJ3cEg5bXVG?oc=5",
+    "source": "뉴스핌",
+    "at": "2026-12-17T16:11:00+09:00",
     "via": "google-rss",
     "stock": "KODEX CD금리액티브(합성)",
     "code": "KRX:459580",
     "today": true
    },
    {
-    "title": "한투·한화운용 내년 공통 키워드 'SHEEP'…세부 전략은 달라 - 한스경제",
+    "title": "메리츠·하나증권, 합성 ETF 위험노출액 6.2조…전체 절반 - 신아일보",
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42UEx1NkVnU3Zpc1ViVEExMmtzMGdjdGJIbUJQT1R6ekhhMUJOdndCRkRnSlF3dUZ1NlQ5RGlrOVo1dUw5Sno3TlJHa0hxQnRaYUpMVWE5c3hvNW13MkNqQmpoa0ZJYkNNSW5V0gFvQVVfeXFMTWZqUXRTcVNFaWpGbTdXWERwZHNRUUg1SENmTDBfcy1MMFhqdnI4ZGdaNTdXaHBuUlJHaFBMMU93bmVFdHB5N3hyR1p4aFo1b2JJdFBFaEJVSGoxQ21zanAwNjN4Q0tJalVsTDNMTkZ3?oc=5",
-    "source": "한스경제",
-    "at": "2026-12-17T01:29:22+09:00",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pMGx0R1dJTElVZjY2bV9VVUhEZ3o0Rmh2NzUyRjlKTmMtTXZJcWtudjg5dXVVNi1pdDMzREZIbTNnMnEtWHA2ajcxb3c0OTFFVUJndHdCVURsRnBUdklUSFlCNFAxWHZZY2lrbVlRdzc?oc=5",
+    "source": "신아일보",
+    "at": "2026-12-17T05:00:00+09:00",
     "via": "google-rss",
-    "stock": "PLUS 고배당주",
-    "code": "KRX:161510",
+    "stock": "TIGER 미국달러SOFR금리액티브(합성)",
+    "code": "KRX:456610",
     "today": true
    }
   ],
   "us": [
    {
-    "title": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
-    "summary": "Just five end customers accounted for 50% of Broadcom's net revenue in fiscal 2026, up from 40% a year earlier, according to a new filing.",
-    "link": "https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html",
-    "source": "Yahoo Finance",
-    "at": "2026-12-17T07:35:56+09:00",
+    "title": "Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns",
+    "summary": "(Updates with Anthropic's response in the seventh paragraph.) Alphabet (GOOG, GOOGL), Meta Platfo",
+    "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-spacex-anthropic-among-ai-081936961.html",
+    "source": "MT Newswires",
+    "at": "2026-12-17T17:19:36+09:00",
     "via": "yfinance",
     "stock": "알파벳 C",
     "code": "NASDAQ:GOOG",
     "today": true,
-    "title_ko": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
-    "summary_ko": "Just five end customers accounted for 50% of Broadcom's net revenue in fiscal 2026, up from 40% a year earlier, according to a new filing."
+    "title_ko": "Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns",
+    "summary_ko": "(Updates with Anthropic's response in the seventh paragraph.) Alphabet (GOOG, GOOGL), Meta Platfo"
    },
    {
-    "title": "Cantor Fitzgerald releases 'fact sheet' defending its deals ahead of Lutnick's testimony",
-    "summary": "Cantor Fitzgerald, the financial services empire that Commerce Secretary Howard Lutnick ran for nearly three decades, is expected to feature prominently when he testifies before the Senate Banking Committee on Thursday.",
-    "link": "https://finance.yahoo.com/markets/article/cantor-fitzgerald-releases-fact-sheet-defending-its-deals-ahead-of-lutnicks-testimony-202808988.html",
+    "title": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
+    "summary": "A bone toss to the bulls: Nvidia stock has been cut in half seven times before and came back to reach an all-time high.",
+    "link": "https://finance.yahoo.com/markets/stocks/article/history-favors-nvidia-bulls-the-stocks-past-50-drops-all-ended-in-recovery-232154950.html",
     "source": "Yahoo Finance",
-    "at": "2026-12-17T05:28:08+09:00",
+    "at": "2026-12-17T08:21:54+09:00",
     "via": "yfinance",
     "stock": "엔비디아",
     "code": "NASDAQ:NVDA",
     "today": true,
-    "title_ko": "Cantor Fitzgerald releases 'fact sheet' defending its deals ahead of Lutnick's testimony",
-    "summary_ko": "Cantor Fitzgerald, the financial services empire that Commerce Secretary Howard Lutnick ran for nearly three decades, is expected to feature prominently when he testifies before the Senate Banking Committee on Thursday."
+    "title_ko": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
+    "summary_ko": "A bone toss to the bulls: Nvidia stock has been cut in half seven times before and came back to reach an all-time high."
    },
    {
-    "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
-    "summary": "On Dec. 16, 2026, Nvidia shares climbed as chipmakers rallied on renewed AI momentum, with investors now watching for upcoming earnings guidance.",
-    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/",
-    "source": "Motley Fool",
-    "at": "2026-12-17T07:16:53+09:00",
+    "title": "Cerebras (CBRS) Shares Take Off 17% as Analyst Goes Bullish",
+    "summary": "Cerebras Systems Inc. (NASDAQ:CBRS) is one of the 10 Stocks Racking Up Double-Digit Gains. Cerebras Systems rallied for a second day on Wednesday, jumping 17.11 percent to close at $127.61 apiece, as investor sentiment was boosted by an investment firm’s bullish coverage for the stock. In a market note, Susquehanna initiated a price target of […]",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/cerebras-cbrs-shares-off-17-042529789.html",
+    "source": "Insider Monkey",
+    "at": "2026-12-17T13:25:29+09:00",
     "via": "yfinance",
     "stock": "Advanced Micro Devices Inc",
     "code": "NASDAQ:AMD",
     "today": true,
-    "title_ko": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
-    "summary_ko": "On Dec. 16, 2026, Nvidia shares climbed as chipmakers rallied on renewed AI momentum, with investors now watching for upcoming earnings guidance."
+    "title_ko": "Cerebras (CBRS) Shares Take Off 17% as Analyst Goes Bullish",
+    "summary_ko": "Cerebras Systems Inc. (NASDAQ:CBRS) is one of the 10 Stocks Racking Up Double-Digit Gains. Cerebras Systems rallied for a second day on Wednesday, jumping 17.11 percent to close at $127.61 apiece, as investor sentiment was boosted by an investment firm’s bullish coverage for the stock. In a market note, Susquehanna initiated a price target of […]"
    }
   ]
  },
  "briefing": {
-  "text": "12월 17일 브리핑 · 보유 53종목 중 상승 33, 하락 18\n## 시세\n- 상승: 아스테스 랩스 +10.4%, Advanced Micro Devices Inc +9.3%, 버티브 홀딩스 +7.7%\n- 하락: 오로라 이노베이션 -5.1%, HEM파마 -2.7%, 뉴스케일 파워 -2.6%\n## 국내 뉴스\n- [TIGER KRX금현물] 30% 빠진 금값, 반등 노린다면…금 ETF 선택법은 - MTN 머니투데이방송\n- [KODEX CD금리액티브(합성)] 메리츠·하나증권, 합성 ETF 위험노출액 6.2조…전체 절반 - 신아일보\n- [PLUS 고배당주] 한투·한화운용 내년 공통 키워드 'SHEEP'…세부 전략은 달라 - 한스경제\n## 해외 뉴스\n- [알파벳 C] Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers — Just five end customers accounted for 50% of Broadcom's net revenue in fiscal 2026, up fro\n- [엔비디아] Cantor Fitzgerald releases 'fact sheet' defending its deals ahead of Lutnick's testimony — Cantor Fitzgerald, the financial services empire that Commerce Secretary Howard Lutnick ra\n- [Advanced Micro Devices Inc] Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports — On Dec.\n투자 판단은 본인 몫입니다.",
+  "text": "12월 17일 브리핑 · 보유 53종목 중 상승 34, 하락 19\n## 시세\n- 상승: 아스테스 랩스 +10.4%, Advanced Micro Devices Inc +9.3%, 버티브 홀딩스 +7.7%\n- 하락: 오로라 이노베이션 -5.1%, 뉴스케일 파워 -2.6%, 리케티 컴퓨팅 -2.5%\n## 국내 뉴스\n- [TIGER KRX금현물] 30% 빠진 금값, 반등 노린다면…금 ETF 선택법은 - MTN 머니투데이방송\n- [KODEX CD금리액티브(합성)] [ETF 시황] 美 반도체 ETF 수익률 상위권 독식…최고 11.58% 상승 - 뉴스핌\n- [TIGER 미국달러SOFR금리액티브(합성)] 메리츠·하나증권, 합성 ETF 위험노출액 6.2조…전체 절반 - 신아일보\n## 해외 뉴스\n- [알파벳 C] Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns — (Updates with Anthropic's response in the seventh paragraph.) Alphabet (GOOG, GOOGL), Meta\n- [엔비디아] History favors Nvidia bulls: The stock's past 50% drops all ended in recovery — A bone toss to the bulls: Nvidia stock has been cut in half seven times before and came ba\n- [Advanced Micro Devices Inc] Cerebras (CBRS) Shares Take Off 17% as Analyst Goes Bullish — Cerebras Systems Inc.\n투자 판단은 본인 몫입니다.",
   "by": "template"
  },
  "log": [
-  "구글 뉴스 RSS 실패(RISE TDF2050액티브 적격): not well-formed (invalid token): line 1, column 252",
-  "구글 뉴스 RSS 실패(ACE S&P500미국채혼합50액티브): not well-formed (invalid token): line 1, column 252",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function",
   "번역 실패: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function"
  ]
