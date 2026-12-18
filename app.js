@@ -13,7 +13,7 @@ const CONFIG = window.JASAN_CONFIG || {};
 const ROLES = SET.ROLES, RK = ROLES.map(r => r.k), RM = Object.fromEntries(ROLES.map(r => [r.k, r]));
 const ACCTS = SET.ACCOUNTS, TAXADV = ["ISA", "연금저축", "IRP", "DC/DB"];
 const DEF = SET.PRESETS[SET.DEFAULT_PRESET] ? SET.DEFAULT_PRESET : Object.keys(SET.PRESETS)[0];
-const APP_VERSION = "v26"; // 화면 위에 표시되는 앱 버전. 업데이트가 반영됐는지 확인용
+const APP_VERSION = "v27"; // 화면 위에 표시되는 앱 버전. 업데이트가 반영됐는지 확인용
 const LS = "jasan-v1", FILE = "자산관리_데이터.json";
 const DRIVE = "https://www.googleapis.com/drive/v3", UPLOAD = "https://www.googleapis.com/upload/drive/v3", SHEETS = "https://sheets.googleapis.com/v4/spreadsheets";
 const REFRESH_MIN = Math.max(3, +SET.PRICE_REFRESH_MINUTES || 10);
@@ -103,7 +103,7 @@ function norm(s){
   { const okM = a => (Array.isArray(a) ? a : []).filter(x => x && /^\d{4}-\d{2}$/.test(x.m) && isFinite(+x.v)).map(x => ({ m: x.m, v: +x.v, ...(x.y != null && x.y !== "" && isFinite(+x.y) ? { y: +x.y } : {}) }));
     s.macro = s.macro && typeof s.macro === "object" ? { cli: okM(s.macro.cli), exp: okM(s.macro.exp) } : { // 처음 한 번: 발표 자료로 확인한 값만 넣어 둠
       cli: [{ m: "2025-10", v: 102.5 }],
-      exp: [{ m: "2025-11", v: 27.1, y: 13.3 }, { m: "2026-06", v: 45.3 }, { m: "2026-08", v: 44.7 }, { m: "2026-09", v: 56.3 }] }; } s.tx = (Array.isArray(s.tx) ? s.tx : []).filter(t => t && t.t && t.key); s.off = Array.isArray(s.off) ? s.off.map(String) : []; s.fx = s.fx && typeof s.fx === "object" ? s.fx : {}; s.fxManual = s.fxManual && typeof s.fxManual === "object" ? s.fxManual : {}; s.priceSheet = String(s.priceSheet || ""); s.pricedAt = +s.pricedAt || 0;
+      exp: [{ m: "2025-11", v: 27.1, y: 13.3 }, { m: "2026-06", v: 45.3 }, { m: "2026-08", v: 44.7 }, { m: "2026-09", v: 56.3 }] }; } s.tx = (Array.isArray(s.tx) ? s.tx : []).filter(t => t && t.t && t.key); s.off = Array.isArray(s.off) ? s.off.map(String) : []; s.fx = s.fx && typeof s.fx === "object" ? s.fx : {}; s.fxManual = s.fxManual && typeof s.fxManual === "object" ? s.fxManual : {}; s.fxLock = s.fxLock && typeof s.fxLock === "object" ? s.fxLock : {}; s.fxAt = s.fxAt && typeof s.fxAt === "object" ? s.fxAt : {}; s.fxSrc = s.fxSrc && typeof s.fxSrc === "object" ? s.fxSrc : {}; s.fxHist = Array.isArray(s.fxHist) ? s.fxHist.filter(x => x && x.d && +x.v).slice(-90) : []; s.fxChk = +s.fxChk || 0; s.priceSheet = String(s.priceSheet || ""); s.pricedAt = +s.pricedAt || 0;
   s.snaps = (Array.isArray(s.snaps) ? s.snaps : []).filter(x => x && x.d).map(x => { const o = { d: String(x.d), c: +x.c || 0, v: +x.v || 0 }; if (x.r && typeof x.r === "object") o.r = x.r; if (x.a && typeof x.a === "object") o.a = x.a; if (x.pp) o.pp = 1; return o; });
   s.savedAt = +s.savedAt || 0; return s;
 }
@@ -892,8 +892,8 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden && to
 
 /* ---------- 시세 자동 반영 (내 드라이브의 구글 시트 '자산관리_시세'에서 GOOGLEFINANCE로 현재가를 받아 옴) ---------- */
 let priceTimer = 0, pricing = false;
-// 환율: 구글에서 받은 값 → 예전에 받은 값 → 직접 입력한 값 순서로 씀
-const fxRaw = c => +S.fx[c] || +(S.fxManual || {})[c] || 0;
+// 환율(v27): 직접 고정한 값 → 자동으로 받은 가장 최근 값(구글·환율 API·깃허브 브리핑 중 기준 시각이 가장 늦은 것) → 예전 직접 입력값
+const fxRaw = c => +(S.fxLock || {})[c] || +S.fx[c] || +(S.fxManual || {})[c] || 0;
 const fxOf = cur => !cur || cur === "KRW" ? 1 : cur === "GBX" ? fxRaw("GBP") / 100 : fxRaw(cur);
 function schedulePrices(ms){ clearTimeout(priceTimer); priceTimer = setTimeout(() => refreshPrices(false), ms); }
 setInterval(() => { if (token && !document.hidden && Date.now() - (S.pricedAt || 0) > REFRESH_MIN * 60e3) refreshPrices(false); }, 60e3);
@@ -903,10 +903,7 @@ function priceStatus(){
   if (!n) return setPriceTxt("종목코드와 수량을 넣은 자산은 시세로 평가금액이 자동 계산됩니다.");
   const at = S.pricedAt ? new Date(S.pricedAt).toLocaleString("ko-KR", { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" }) : "";
   const bad = S.holdings.filter(h => h.code && h.perr).length;
-  const usd = fxOf("USD"), src = (S.fxLive || {}).USD ? "구글" : S.fx.USD ? "지난번 값" : (S.fxManual || {}).USD ? "직접 입력" : "";
-  $("fxTxt").textContent = usd ? `원/달러 ${Math.round(usd).toLocaleString("ko-KR")}원 (${src})` : "원/달러 환율 없음";
-  $("fxBox").hidden = !S.holdings.some(h => h.code && h.cur && h.cur !== "KRW") && !usd;
-  if (document.activeElement !== $("fxIn")) $("fxIn").value = (S.fxManual || {}).USD || "";
+  renderFx();
   $("sheetLink").hidden = !S.priceSheet; if (S.priceSheet) $("sheetLink").href = "https://docs.google.com/spreadsheets/d/" + S.priceSheet;
   setPriceTxt(at ? `시세 ${at} 기준 · 종목코드 ${n}개${bad ? ` 중 ${bad}개 시세 없음` : ""} · 최대 20분 지연 · 로그인 중 ${REFRESH_MIN}분마다 자동 갱신` : `종목코드가 있는 자산 ${n}개 · 구글 로그인하면 시세를 받아 옵니다`);
 }
@@ -1192,7 +1189,7 @@ async function refreshPrices(manual){
       P = parse(got); if (got.length >= total && allDone(P)) break;
       setPriceTxt(`시세를 받아 오는 중… (${k + 1})`);
     }
-    S.fxLive = {}; FXS.forEach(c => { const v = fxIn(P, c); if (v > 0) { S.fx[c] = v; S.fxLive[c] = 1; } });
+    S.fxLive = {}; FXS.forEach(c => { const v = fxIn(P, c); if (v > 0) { setFx(c, v, Date.now(), "google"); S.fxLive[c] = 1; } }); fxHistAdd();
     let ok = 0, bad = 0, fxbad = 0, named = 0;
     S.holdings.forEach(h => { if (!h.code) return;
       if (isCash(h)) { const fx = fxOf(h.cur); h.price = 1; h.perr = false; h.fxerr = !(fx > 0); if (h.fxerr) fxbad++; else { h.value = Math.round(h.qty * fx); ok++; } return; }
@@ -1217,10 +1214,72 @@ async function refreshPrices(manual){
   } finally { pricing = false; $("priceBtn").disabled = false; priceStatus(); }
 }
 $("priceBtn").onclick = () => refreshPrices(true);
-$("fxSet").onclick = () => { const v = +$("fxIn").value; if (!(v > 100)) { toast("원/달러 환율을 숫자로 넣으세요 (예: 1380)"); return; }
-  S.fxManual = Object.assign({}, S.fxManual, { USD: v }); if (!(S.fxLive || {}).USD) delete S.fx.USD; // 구글 값이 없을 때는 직접 입력값을 씀
-  S.holdings.forEach(h => { if (h.code && (h.price > 0 || isCash(h)) && h.qty > 0 && h.cur === "USD") { h.value = Math.round(h.qty * h.price * fxOf("USD")); h.fxerr = false; } });
-  touch(); renderHoldings(); renderLive(); toast(`원/달러 ${v.toLocaleString("ko-KR")}원을 적용했습니다`); };
+/* ---------- v27 원/달러 자동 환율 ----------
+   출처 세 곳에서 자동으로 받고, '기준 시각'이 가장 늦은 값을 씀. 바뀌면 달러 자산 평가금액을 바로 다시 계산함.
+   ① 구글 금융(GOOGLEFINANCE, 로그인 중 시세 갱신 때 · 실시간에 가까움)
+   ② ExchangeRate-API 무료판(open.er-api.com, 로그인 없이 하루 1번 갱신) → 실패하면 Frankfurter(유럽중앙은행 기준환율)
+   ③ AI 주식 비서 깃허브 브리핑(yfinance KRW=X, 평일 하루 두 번) */
+const FXSRC = { google: "구글 금융", erapi: "ExchangeRate-API", ecb: "Frankfurter(ECB)", brief: "깃허브 브리핑(yfinance)", lock: "직접 고정" };
+const FX_EVERY = 30 * 60e3;
+let fxBusy = false, fxPopOpen = false;
+function fxInit(){ S.fx = S.fx || {}; S.fxAt = S.fxAt || {}; S.fxSrc = S.fxSrc || {}; S.fxLock = S.fxLock || {}; S.fxHist = Array.isArray(S.fxHist) ? S.fxHist : []; }
+function setFx(c, v, at, src){ fxInit(); v = +v; at = +at || Date.now(); if (!(v > 0)) return false;
+  if (c === "USD" && !(v > 500 && v < 3000)) return false; // 이상한 값 거름
+  const prevAt = +(S.fxAt || {})[c] || 0; if (S.fx[c] && at < prevAt) return false;
+  const changed = Math.abs((+S.fx[c] || 0) - v) > 1e-6; S.fx[c] = v; S.fxAt[c] = at; S.fxSrc[c] = src; return changed; }
+function fxHistAdd(){ fxInit(); const v = fxOf("USD"); if (!(v > 0) || (S.fxLock || {}).USD) return; const d = today(), L = S.fxHist, last = L[L.length - 1];
+  if (last && last.d === d) last.v = +v.toFixed(2); else L.push({ d, v: +v.toFixed(2) }); if (L.length > 90) L.splice(0, L.length - 90); }
+function fxRevalue(){ let n = 0; S.holdings.forEach(h => { if (!h.cur || h.cur === "KRW") return; const fx = fxOf(h.cur); if (!(fx > 0)) return;
+    if (isCash(h)) { h.value = Math.round(h.qty * fx); h.fxerr = false; n++; } else if (h.code && h.price > 0 && h.qty > 0) { h.value = Math.round(h.qty * h.price * fx); h.fxerr = false; n++; } }); return n; }
+function fxCommit(changed){ if (!S.holdings.length || S.sample) { fxHistAdd(); if (changed) { fxRevalue(); renderHoldings(); renderLive(); } else renderFx(); return; } fxHistAdd(); if (changed) { fxRevalue(); touch(); renderHoldings(); renderLive(); } else { persist(); renderFx(); } }
+async function getJSON(u, ms){ const ac = new AbortController(), t = setTimeout(() => ac.abort(), ms || 8000); try { const r = await fetch(u, { cache: "no-store", signal: ac.signal }); return r.ok ? await r.json() : null; } catch (e) { return null; } finally { clearTimeout(t); } }
+async function autoFx(force){ if (fxBusy || !S) return; if (!force && Date.now() - (S.fxChk || 0) < FX_EVERY) return; fxBusy = true; renderFx();
+  let changed = false, got = 0;
+  try {
+    const er = await getJSON("https://open.er-api.com/v6/latest/USD");
+    if (er && er.result === "success" && er.rates && er.rates.KRW) { const at = (+er.time_last_update_unix || 0) * 1000 || Date.now();
+      FXS.forEach(c => { const r = er.rates[c]; if (r > 0) { changed = setFx(c, er.rates.KRW / r, at, "erapi") || changed; } }); got++; }
+    else { const ecb = await getJSON("https://api.frankfurter.dev/v1/latest?from=USD");
+      if (ecb && ecb.rates && ecb.rates.KRW) { const at = Date.parse(ecb.date + "T16:00:00+01:00") || Date.now(), R = Object.assign({ USD: 1 }, ecb.rates);
+        FXS.forEach(c => { const r = R[c]; if (r > 0) changed = setFx(c, R.KRW / r, at, "ecb") || changed; }); got++; } }
+    const b = await getJSON("data/briefing.json?t=" + Date.now(), 6000);
+    if (b && b.fx && b.fx.USD) { changed = setFx("USD", b.fx.USD, Date.parse(b.fx.at) || Date.parse(b.at) || 0, "brief") || changed; got++; }
+  } finally { fxBusy = false; S.fxChk = Date.now(); }
+  if (!got && force) toast("환율을 받아 오지 못했습니다 · 인터넷 연결을 확인하세요");
+  fxCommit(changed); if (force && got) toast(`원/달러 ${fxFmt(fxOf("USD"))}원 · ${FXSRC[S.fxSrc.USD] || ""} 기준으로 맞췄습니다`); }
+const fxFmt = v => (+v || 0).toLocaleString("ko-KR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+function fxAgo(t){ if (!t) return ""; const m = (Date.now() - t) / 60e3; if (m < 1) return "방금"; if (m < 60) return Math.round(m) + "분 전"; const h = m / 60; if (h < 24) return Math.round(h) + "시간 전"; return new Date(t).toLocaleDateString("ko-KR", { month: "numeric", day: "numeric" }); }
+function fxSpark(L, w, h){ if (L.length < 2) return '<div class="note" style="padding:14px 0">며칠 지나면 여기에 환율 흐름이 그려집니다</div>';
+  const v = L.map(x => x.v), lo = Math.min(...v), hi = Math.max(...v), rg = hi - lo || 1, X = i => 4 + i * (w - 8) / (L.length - 1), Y = x => 6 + (h - 12) * (1 - (x - lo) / rg);
+  const d = L.map((x, i) => (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(x.v).toFixed(1)).join(""), up = v[v.length - 1] >= v[0];
+  return `<svg viewBox="0 0 ${w} ${h}" width="100%" height="${h}" aria-label="원/달러 최근 ${L.length}일 흐름"><path d="${d}L${X(L.length - 1)} ${h}L${X(0)} ${h}Z" fill="${up ? "var(--up)" : "var(--down)"}" opacity=".08"/><path d="${d}" fill="none" stroke="${up ? "var(--up)" : "var(--down)"}" stroke-width="1.8" stroke-linejoin="round"/><circle cx="${X(L.length - 1)}" cy="${Y(v[v.length - 1])}" r="3" fill="${up ? "var(--up)" : "var(--down)"}"/></svg><div class="fxrg"><span>${L[0].d.slice(5).replace("-", ".")}</span><span>최저 ${fxFmt(lo)} · 최고 ${fxFmt(hi)}</span><span>오늘</span></div>`; }
+function renderFx(){ const box = $("fxBox"); if (!box || !S) return; fxInit();
+  const usd = fxOf("USD"), lock = +(S.fxLock || {}).USD, need = S.holdings.some(h => h.cur && h.cur !== "KRW");
+  box.hidden = !need && !usd; if (box.hidden) return;
+  const L = S.fxHist, prev = [...L].reverse().find(x => x.d < today()), dlt = usd && prev ? usd - prev.v : null, src = lock ? "lock" : S.fxSrc.USD || "", at = lock ? 0 : +(S.fxAt || {}).USD || 0;
+  const stale = !lock && at && Date.now() - at > 36 * 3600e3, nUsd = S.holdings.filter(h => h.cur && h.cur !== "KRW" && (isCash(h) || (h.price > 0 && h.qty > 0))).length;
+  const chg = dlt == null || Math.abs(dlt) < .05 ? "" : `<em class="${dlt > 0 ? "up" : "dn"}">${dlt > 0 ? "▲" : "▼"}${fxFmt(Math.abs(dlt))}</em>`;
+  $("fxChip").className = "fxchip" + (lock ? " lock" : stale ? " stale" : "");
+  $("fxChip").innerHTML = `<span class="fxk">원/달러</span><b>${usd ? fxFmt(usd) : "—"}</b>${chg}<span class="fxs">${fxBusy ? '<i class="spin"></i>갱신 중' : lock ? "🔒 고정" : usd ? `<i class="dot"></i>자동 · ${fxAgo(at)}` : "받는 중"}</span>`;
+  if (!fxPopOpen) return;
+  const row = k => { const on = src === k; return `<li class="${on ? "on" : ""}"><span>${FXSRC[k]}</span><em>${k === "google" ? "로그인 중 시세 갱신 때" : k === "erapi" ? "하루 1번 · 로그인 불필요" : k === "ecb" ? "평일 하루 1번 (예비)" : "평일 07:52·16:37"}</em>${on ? "<b>사용 중</b>" : ""}</li>`; };
+  $("fxPop").innerHTML = `<div class="fxtop"><div><div class="fxk">원/달러 환율</div><div class="fxbig">${usd ? fxFmt(usd) : "—"}<small>원</small></div>${dlt == null ? "" : `<div class="fxd ${dlt > 0 ? "up" : dlt < 0 ? "dn" : ""}">전일 대비 ${dlt > 0 ? "+" : dlt < 0 ? "−" : ""}${fxFmt(Math.abs(dlt))}원 (${dlt > 0 ? "+" : dlt < 0 ? "−" : ""}${Math.abs(dlt / prev.v * 100).toFixed(2)}%)</div>`}</div><button class="g" id="fxNow" ${fxBusy || lock ? "disabled" : ""}>지금 갱신</button></div>
+    <div class="fxsp">${fxSpark(L.slice(-30), 320, 64)}</div>
+    <div class="fxmeta">${lock ? `<b>직접 고정한 값</b>을 쓰는 중입니다. 자동 환율은 계속 받아 두지만 평가에 쓰지 않습니다.` : at ? `<b>${FXSRC[src] || "자동"}</b> 기준 ${new Date(at).toLocaleString("ko-KR", { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" })}${stale ? ' · <span style="color:var(--warn)">하루 넘게 갱신되지 않음</span>' : ""}` : "아직 받은 환율이 없습니다"}<br>달러 자산 <b>${nUsd}개</b>의 평가금액에 자동 반영 · 30분마다 확인</div>
+    <ul class="fxsrc">${["google", "brief", "erapi", "ecb"].map(row).join("")}</ul>
+    <div class="fxlock"><label class="f">직접 고정 (원)<input id="fxIn" type="number" inputmode="decimal" step="0.1" placeholder="${usd ? fxFmt(usd).replace(/,/g, "") : "예: 1450"}" value="${lock || ""}"></label>${lock ? '<button class="a" id="fxUnlock">자동으로 되돌리기</button>' : '<button class="g" id="fxSet">고정</button>'}</div>
+    <p class="note" style="margin:8px 0 0">자동이 기본입니다. 증권사 환전 환율처럼 특정 값으로 계산하고 싶을 때만 고정하세요. <a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a></p>`; }
+function fxPop(open){ fxPopOpen = open; $("fxPop").hidden = !open; $("fxChip").setAttribute("aria-expanded", open); if (open) renderFx(); }
+document.addEventListener("click", e => { const t = e.target;
+  if (t.closest("#fxChip")) { fxPop(!fxPopOpen); return; }
+  if (t.closest("#fxNow")) { autoFx(true); if (token) refreshPrices(false); return; }
+  if (t.closest("#fxSet")) { const v = +$("fxIn").value; if (!(v > 500 && v < 3000)) { toast("원/달러 환율을 숫자로 넣으세요 (예: 1450)"); return; }
+    S.fxLock = { USD: v }; fxRevalue(); touch(); renderHoldings(); renderLive(); toast(`원/달러 ${fxFmt(v)}원으로 고정했습니다`); return; }
+  if (t.closest("#fxUnlock")) { S.fxLock = {}; fxRevalue(); touch(); renderHoldings(); renderLive(); toast(`자동 환율 ${fxFmt(fxOf("USD"))}원으로 되돌렸습니다`); autoFx(true); return; }
+  if (fxPopOpen && !t.closest("#fxPop")) fxPop(false); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && fxPopOpen) fxPop(false); });
+setInterval(() => { if (!document.hidden) autoFx(false); else if (fxPopOpen) renderFx(); }, 5 * 60e3);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) autoFx(false); });
 $("debugBtn").onclick = () => { const d = $("priceDebug"); d.hidden = !d.hidden; d.textContent = (S.priceDebug && S.priceDebug.length) ? "구글 시트가 돌려준 값 (종목코드 → 현재가 통화)\n" + S.priceDebug.join("\n") : "아직 받아 온 기록이 없습니다. ‘시세 갱신’을 먼저 누르세요."; };
 
 /* ---------- 탭 ---------- */
@@ -1229,7 +1288,7 @@ function route(){ const h = location.hash.slice(1), v = VIEWS.includes(h) ? h : 
 addEventListener("hashchange", route);
 
 $("appVer").textContent = "앱 " + APP_VERSION;
-route(); renderAll(); initGoogle();
+route(); renderAll(); initGoogle(); autoFx(false);
 if ((window.__cfgErr || []).length) toast([...new Set(window.__cfgErr)].join(", ") + "에 오타가 있어 그 파일의 설정을 쓰지 못했습니다. 따옴표·쉼표를 확인하세요");
 else if (!window.JASAN_DEFAULTS) toast("defaults.js를 읽지 못해 최소 기본값으로 실행 중입니다. 깃허브에 defaults.js가 올라갔는지 확인하세요");
 if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});

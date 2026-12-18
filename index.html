@@ -313,6 +313,25 @@ table.hm.mh td{min-width:38px}table.hm tfoot th{color:var(--ink)}
   table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;white-space:normal;color:var(--faint)}.stack td:empty{display:none}
   .divform{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.topr .chip{display:none}.sync span:last-child{display:none}}
 @media(prefers-reduced-motion:no-preference){.trk .pt{transition:left .4s ease}}
+/* v27 자동 환율 */
+.fxw{position:relative;display:inline-flex}
+.fxchip{display:inline-flex;align-items:center;gap:8px;min-height:34px;padding:5px 12px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.fxchip:hover{border-color:var(--faint)}.fxchip .fxk{color:var(--mute)}.fxchip b{font-size:14px}.fxchip em{font-style:normal;font-size:12px;font-weight:600}
+.fxchip .fxs{display:inline-flex;align-items:center;gap:5px;color:var(--faint);font-size:12px;padding-left:8px;border-left:1px solid var(--line)}
+.fxchip .dot{width:7px;height:7px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 22%,transparent)}
+.fxchip.stale .dot{background:var(--warn);box-shadow:none}.fxchip.lock{border-color:var(--navy);}
+.fxchip .spin{width:10px;height:10px;border:2px solid var(--line);border-top-color:var(--acc);border-radius:50%;animation:fxsp .8s linear infinite}@keyframes fxsp{to{transform:rotate(360deg)}}
+.fxchip em.up,.fxd.up{color:var(--up)}.fxchip em.dn,.fxd.dn{color:var(--down)}
+.fxpop{position:absolute;left:0;top:calc(100% + 8px);z-index:45;width:min(360px,calc(100vw - 24px));background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 32px rgba(15,27,51,.16);padding:16px;color:var(--ink);font-size:13px;white-space:normal}
+.fxtop{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.fxtop .fxk{color:var(--mute);font-size:12px}
+.fxbig{font-size:28px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.15}.fxbig small{font-size:14px;font-weight:600;color:var(--mute);margin-left:3px}
+.fxd{font-size:12.5px;font-weight:600;color:var(--mute);margin-top:2px}.fxtop .g{min-height:32px;padding:4px 12px;font-size:12.5px}
+.fxsp{margin:12px 0 6px}.fxrg{display:flex;justify-content:space-between;font-size:11px;color:var(--faint);margin-top:2px}
+.fxmeta{font-size:12.5px;color:var(--mute);line-height:1.6;padding:8px 0;border-top:1px solid var(--line)}
+.fxsrc{list-style:none;margin:0;padding:6px 0;border-top:1px solid var(--line)}.fxsrc li{display:flex;align-items:center;gap:8px;padding:5px 0;color:var(--mute)}.fxsrc li span{flex:1;color:var(--ink)}.fxsrc li em{font-style:normal;font-size:11.5px;color:var(--faint)}
+.fxsrc li b{font-size:11px;color:#fff;background:var(--acc);border-radius:6px;padding:1px 7px}.fxsrc li.on span{font-weight:700}
+.fxlock{display:flex;align-items:flex-end;gap:8px;border-top:1px solid var(--line);padding-top:10px}.fxlock .f{flex:1;margin:0}.fxlock input{min-height:34px}.fxlock button{min-height:34px;padding:5px 12px;font-size:12.5px;white-space:nowrap}
+@media(max-width:600px){.fxpop{position:fixed;left:12px;right:12px;top:auto;bottom:80px;width:auto}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
@@ -353,7 +372,7 @@ table.hm.mh td{min-width:38px}table.hm tfoot th{color:var(--ink)}
   <div class="kpis" id="kpis"></div>
   <div class="insight"><span class="spark"><svg width="14" height="14" viewBox="0 0 24 24" fill="#0f1b33"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg></span><b>요약</b><span id="head">…</span></div>
   <div class="pricebar"><span id="priceTxt">종목코드와 수량을 넣은 자산은 시세로 평가금액이 자동 계산됩니다.</span>
-    <span class="row" id="fxBox" hidden><span id="fxTxt"></span><input id="fxIn" type="number" inputmode="decimal" placeholder="직접 입력" style="width:7.5em;min-height:34px;padding:5px 8px;font-size:13px" aria-label="원/달러 환율 직접 입력"><button class="g" id="fxSet" style="min-height:34px;padding:5px 10px;font-size:13px">환율 적용</button></span>
+    <span class="fxw" id="fxBox" hidden><button class="fxchip" id="fxChip" aria-expanded="false" aria-controls="fxPop" title="원/달러 환율 · 자동 갱신"></button><div class="fxpop" id="fxPop" hidden></div></span>
     <span class="row"><a id="sheetLink" target="_blank" rel="noopener" hidden style="color:var(--mute)">시세표 열기</a><button class="x" id="debugBtn" style="font-size:13px">시세 점검</button><button class="g" id="priceBtn" style="min-height:34px;padding:5px 14px;font-size:13px">시세 갱신</button></span></div>
   <pre id="priceDebug" hidden></pre>
 
@@ -602,10 +621,10 @@ table.hm.mh td{min-width:38px}table.hm tfoot th{color:var(--ink)}
 /* 내 설정 파일(settings.js, config.js)에 오타가 있으면 알려 주기 위한 감시. 파일이 없어도 앱은 기본값으로 작동합니다. */
 window.__cfgErr = []; addEventListener("error", e => { const f = (e.filename || "").split("/").pop(); if (/^(settings|config)\.js/.test(f)) window.__cfgErr.push(f.split("?")[0]); }, true);
 </script>
-<script src="defaults.js?v=26"></script>
+<script src="defaults.js?v=27"></script>
 <script src="settings.js"></script>
 <script src="config.js"></script>
 <script src="https://accounts.google.com/gsi/client" async></script>
-<script src="app.js?v=26"></script>
+<script src="app.js?v=27"></script>
 </body>
 </html>

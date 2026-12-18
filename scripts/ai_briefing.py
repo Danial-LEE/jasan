@@ -319,7 +319,7 @@ def main():
     def ser(a):
         return {**a, "at": a["at"].isoformat() if a.get("at") else None}
 
-    out = {"at": NOW.isoformat(timespec="seconds"), "date": str(TODAY), "count": len(wl), "prices": prices,
+    out = {"at": NOW.isoformat(timespec="seconds"), "date": str(TODAY), "count": len(wl), "prices": prices, "fx": fx_usdkrw(),
            "news": {"kr": [ser(a) for a in kr], "us": [ser(a) for a in us]}, "briefing": {"text": text, "by": by}, "log": LOG[-30:]}
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     with open(os.path.join(ROOT, "data", "briefing.json"), "w", encoding="utf-8") as f:
